@@ -1,9 +1,9 @@
 # Cahier de charges : [Titre du récit]
 
-**Équipe** : [Cristian Mendoza], [Nicolas Cruz]
+**Équipe** : Cristian Mendoza & Nicolas Cruz
 **Thème** : [une cause / un mini-documentaire / une vitrine / un explicatif / une fiction]
-**Brainstorm FigJam** : [https://www.figma.com/board/hfGF2AFf0DgeL8tjV5wnJh/Recherche-du-th%25C3%25A8me-projet-2-Web-5?node-id=0-1&p=f&t=5cyz0EdGk6XPTU8h-0]
-**Storyboard Figma** : [https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0]
+**Brainstorm FigJam** : [Consulter notre Brainstorn Figjam](https://www.figma.com/board/hfGF2AFf0DgeL8tjV5wnJh/Recherche-du-th%25C3%25A8me-projet-2-Web-5?node-id=0-1&p=f&t=5cyz0EdGk6XPTU8h-0)
+**Storyboard Figma** : [Consulter notre Storyboard Figma](https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0)
 
 ## 1. Le concept
 
@@ -13,7 +13,7 @@
 
 ## 2. Le storyboard
 
-https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0
+[Consulter notre Storyboard Figma](https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0)
 
 et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.
 
