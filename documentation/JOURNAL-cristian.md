@@ -1,2 +1,18 @@
+# *Inspirations - Cristian* 
 
-b
+## *Animations*
+
+### *1.* 
+- 
+- 
+-
+
+### *2.* 
+- 
+- 
+-
+
+### *3.* 
+- 
+- 
+-
