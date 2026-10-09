@@ -13,7 +13,9 @@
 
 ## 2. Le storyboard
 
-[Le lien Figma, et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.]
+https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0
+
+et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.
 
 ## 3. Les chapitres
 
