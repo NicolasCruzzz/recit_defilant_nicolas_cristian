@@ -43,13 +43,13 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
-| Média animable 2 : [format] | [Prénom] | Préparation et intégration |
+| Chapitres [1-3] | [Cristian] | Contenu, intégration, animations |
+| Chapitres [4-6] | [Nicolas] | Contenu, intégration, animations |
+| Média animable 1 : [Image en calques (parallaxe)] | [Cristian] | Préparation et intégration |
+| Média animable 2 : [SVG préparé pour GSAP] | [Nicolas] | Préparation et intégration |
 | Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
-| *Fetch* externe et dataviz | [Prénom] | |
-| Chargement des chapitres (JSON) | [Prénom] | |
+| *Fetch* externe et dataviz | [Nicolas] | |
+| Chargement des chapitres (JSON) | [Cristian] | |
 | Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
 
 ## 5. Le modèle de données
