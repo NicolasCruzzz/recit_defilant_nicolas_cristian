@@ -9,13 +9,19 @@
 
 [En 3 à 5 phrases : de quoi parle votre récit, quelle émotion ou quelle idée le visiteur doit retenir, et à qui il s'adresse.]
 
+Notre récit défilant présente l’évolution de Montréal, du début du XXe siècle jusqu’à aujourd’hui, à travers six lieux importants : l’Oratoire Saint-Joseph, le métro, La Ronde, la Biosphère, le Stade olympique et le 1000 de La Gauchetière. Pour chaque lieu, on raconte ses débuts, les moments importants de son histoire et ce qu’il est devenu aujourd’hui. On veut que le visiteur ressente de l’émerveillement en découvrant les grands projets qui ont marqué la ville, un peu de nostalgie en revivant des événements comme l’Expo 67 et les Jeux olympiques de 1976, ainsi que de la fierté en voyant comment ces lieux font encore partie de l’identité de Montréal. Le récit s’adresse autant aux Montréalais qu’aux visiteurs qui s’intéressent à l’histoire et à l’architecture.
+
 **En une phrase** : [votre récit résumé en une seule phrase]
+
+De l’Oratoire Saint-Joseph aux gratte-ciel du centre-ville, six lieux racontent comment Montréal a changé et s’est développée au fil du temps.
 
 ## 2. Le storyboard
 
 [Consulter notre Storyboard Figma](https://www.figma.com/design/40X1LWWh3Cb8p4wuzLi3Gy/nicolas_cristian_cahier_de_charge_582-511MO?node-id=2-449&p=f&t=srgcBV1WtxEc34KK-0)
 
 et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.
+
+Le récit s'ouvre en 1904 sur le mont Royal, avec la chapelle en bois du frère André, puis descend sous terre avec le métro (1962–1966) avant de rejoindre l'île Sainte-Hélène, où l'Expo 67 donne naissance à La Ronde et à la Biosphère. Le point culminant est le chapitre 5, le Stade olympique et les Jeux de 1976, avec l'animation la plus spectaculaire du récit. Il se termine avec le 1000 de La Gauchetière, qui redessine la ligne d'horizon du centre-ville, puis revient au présent.
 
 ## 3. Les chapitres
 
@@ -24,13 +30,12 @@ et 2 ou 3 phrases sur le déroulement général : comment le récit commence, o�
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
 | 1 | [Ex. La forêt s'éveille] | [Ex. On découvre le lieu, au lever du jour] | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | [Prénom] |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
-| 6 | | | | | | |
-| 7 | | | | | | |
-| 8 | | | | | | |
+| 2 | L'Oratoire Saint-Joseph | De la petite chapelle en bois du frère André (1904) au chantier de la grande basilique (1924–1967), puis à la beauté du patrimoine actuelle | Parallaxe du mont Royal : le dôme se révèle au défilement | CSS au défilement | Image en calques (3 plans) | Cristian |
+| 3 | Le métro de Montréal | Les travaux de creusage (1962–1966), l'inauguration des rames MR-63 en 1966, puis les rames AZUR et le réseau étendu | Le train traverse l'écran de gauche à droite dans une section épinglée | GSAP + ScrollTrigger (section épinglée) | Image du train sur fond transparent, image de fond | Cristian |
+| 4 | La Ronde | L'ouverture festive de 1967, l'ère des sensations fortes (1980–2000), puis le parc d'aujourd'hui et son International des Feux | Les trois époques apparaissent (fondu + glissement) en entrant à l'écran | IntersectionObserver | 3 images WebP, une par époque | Cristian |
+| 5 | La Biosphère : la géode qui s'illumine | L'assemblage géodésique de 1967, la renaissance en musée de l'environnement (1995), puis l'icône lumineuse d'aujourd'hui | La géode s'assemble puis s'illumine au fil du défilement | GSAP + ScrollTrigger (scrub) | SVG préparé pour GSAP | Nicolas |
+| 6 | Le Stade olympique : le chantier titanesque | La construction de 1973 à 1976 (Roger Taillibert), l'éclat des Jeux de 1976, puis le stade modernisé avec sa tour inclinée | Fondu enchaîné chantier → Jeux → stade illuminé dans une section épinglée | GSAP + ScrollTrigger (section épinglée) | 3 images WebP (chantier, Jeux, nuit) | Nicolas |
+| 7 | Le 1000 de La Gauchetière : le nouveau skyline | La construction (1988–1992), l'inauguration pour le 350ᵉ de Montréal avec sa patinoire intérieure, puis l'édifice modernisé et relié à la ville souterraine | Le gratte-ciel s'élève depuis le bas de l'écran | CSS au défilement | 2 images WebP | Nicolas |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
