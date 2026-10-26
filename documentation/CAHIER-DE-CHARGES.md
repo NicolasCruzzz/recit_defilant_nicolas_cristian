@@ -1,4 +1,4 @@
-# *CAHIER DE CHARGES : [Titre du récit]*
+# ***CAHIER DE CHARGES : « Montréal en fragments »***
 
 **Équipe** : Cristian Mendoza & Nicolas Cruz<br>
 **Thème** : Mini-documentaire<br>
