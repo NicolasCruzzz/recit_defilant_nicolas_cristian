@@ -20,6 +20,29 @@
 
 ## **_5 questions du premier bloc du projet 1/4_**
 
+1. ***Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)***
+
+   J'ai conceptualiser avec mon coéquipier Cristian. J'ai corriger les fautes de cohérence et de langue.
+
+2. ***Quelle a été ma principale difficulté et comment je l'ai surmontée?***
+
+  
+
+3. ***Qu'est-ce que j'ai appris que je ne savais pas avant?***
+
+
+4. ***Quelle est ma prochaine étape concrète?***
+
+
+5. ***Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?***
+
+
+
+ 
+
+
+## **_5 questions du premier bloc du projet 2/4_**
+
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
    J'ai corrigé les story-boards sur Figma (Touches finales et placements des images en desktop et mobile) avec mon collègue Cristian. J'ai rempli les sections du cahier de charges avec mon coéquipier Cristian. De plus, j'ai fait l'arborescence du base avec mon coéquipier Nicolas.

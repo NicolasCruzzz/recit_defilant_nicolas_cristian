@@ -52,6 +52,8 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | *Fetch* externe et *dataviz* | Nicolas | Appel à l'API et intégration soit au chapitre 2 ou 3 tout dépendamment des données trouvées |
 | Chargement des chapitres (JSON) | Cristian | Fichier « chapitres.json » et « fetch() » |
 | Structure commune (HTML, CSS de base, mise en page) | En équipe | Structure du site scrollytelling, styles de base, formats responsive |
+| Extention GSAP choisie | En équipe | |
+
 
 ## **5. Le modèle de données**
 
