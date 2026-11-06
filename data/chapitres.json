@@ -1,0 +1,8 @@
+[
+  { "id": "ch-01", "titre": "Chapitre 1", "auteur": "Cristian" },
+  { "id": "ch-02", "titre": "Chapitre 2", "auteur": "Cristian" },
+  { "id": "ch-03", "titre": "Chapitre 3", "auteur": "Cristian" },
+  { "id": "ch-04", "titre": "Chapitre 4", "auteur": "Nicolas" },
+  { "id": "ch-05", "titre": "Chapitre 5", "auteur": "Nicolas" },
+  { "id": "ch-06", "titre": "Chapitre 6", "auteur": "Nicolas" }
+]
