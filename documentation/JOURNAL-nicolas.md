@@ -10,15 +10,13 @@
 
 ### **_2._**
 
-- lien 2 (https://www.scoutmotors.com/)
--
--
+- Lien 2 (https://codepen.io/isladjan/pen/abdyPBw)
+- Déplacement du paysage(ciel et forêt) réuitiliable dans plusieurs chapitres du projet.
 
 ### **_3._**
 
-- Lien 3 (https://www.scoutmotors.com/)
--
--
+- Lien 3 (https://codepen.io/ksenia-k/pen/wvEMqNR)
+- Animation pour l'incendie de la biosphère du jean-drapeau
 
 ## **_5 questions du premier bloc du projet 1/4_**
 
