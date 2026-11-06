@@ -2,23 +2,53 @@
 
 ## **_Animations_**
 
-### **_1._**
+### **_1._ Apparition dynamique des cartes modales au défilement**
 
--
--
--
+- Source lien : [The pudding](https://pudding.cool/2026/07/essential-words/)
 
-### **_2._**
+#### Regard de développeur
 
--
--
--
+- Des cartes textuelles apparaissent et disparaissent de façon fluide selon la position exacte du défilement.
+
+#### Techniques du projet
+
+- Un calque supérieur géré par « ScrollTrigger » ou « IntersectionObserver » anime l'apparition de la modale en fondu.
+
+#### Emprunt et application au projet
+
+- Je vais emprunter ce système pour afficher les textes d'histoire dans mes chapitres sur l'Oratoire, le Métro de Montréal et le Stade Olympique. 
+
+### **_2._ Parallaxe multi-calques en profondeur**
+
+- Source lien : [Firewatch](https://www.firewatchgame.com)
+
+#### Regard de développeur
+
+- Les différents calques du paysage se déplacent à des différentes vitesses quand on fait le défilement, ça crée un effet d'immersion et de profondeur 3D.
+
+#### Techniques du projet
+
+- Découpage en calques d'images transparentes (z-index) animées en vertical via « GSAP » + « ScrollTrigger » ou « CSS » au défilement (ex. transform: translateY).
+
+#### Emprunt et application au projet
+
+- Je prendrai cet effet pour faire monter le calque du premier plan (les arbres) par-dessus le Stade Olympique et la Biosphère au défilement pour la transition entre les scènes.
 
 ### **_3._**
 
--
--
--
+- Source lien : [Pixel Space](https://www.joshworth.com/dev/pixelspace/pixelspace_solarsystem.html)
+
+#### Regard de développeur
+
+- Le défilement vertical de la page contrôle un déplacement horizontal fluide des éléments et d'une ligne temporelle interactive.
+
+#### Techniques du projet
+
+- Utilisation de « GSAP » + « ScrollTrigger » pour lier la position du scroll vertical à une translation horizontale (transform: translateX) des médias.
+
+#### Emprunt et application au projet
+
+- Je vais prendre cette animation pour faire traverser dynamiquement de gauche à droite la machine à creuser et les wagons de métro dans le chapitre 2 qui appartient au Métro de Montréal.
 
 ## **_5 questions du premier bloc du projet 1/4_**
 
