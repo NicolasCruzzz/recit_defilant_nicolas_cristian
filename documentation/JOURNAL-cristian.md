@@ -50,6 +50,8 @@
 
 - Je vais prendre cette animation pour faire traverser dynamiquement de gauche à droite la machine à creuser et les wagons de métro dans le chapitre 2 qui appartient au Métro de Montréal.
 
+# Questions des blocs du projet
+
 ## **_5 questions du premier bloc du projet 1/4_**
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
