@@ -18,34 +18,35 @@
 - Lien 3 (https://codepen.io/ksenia-k/pen/wvEMqNR)
 - Animation pour l'incendie de la biosphère du jean-drapeau
 
+# Questions des blocs du projet
+
 ## **_5 questions du premier bloc du projet 1/4_**
 
-1. ***Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)***
+1.  **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
-   J'ai conceptualiser avec mon coéquipier Cristian. J'ai corriger les fautes de cohérence et de langue.
+    J'ai conceptualiser avec mon coéquipier Cristian. J'ai corriger les fautes de cohérence et de langue dans le cahier de charges. (exemple de commit: "changement cahier de charges", "ajout du lien figma dans le cachier de charges", "Update JOURNAL-nicolas.md", "add files via upload", etc)
 
-2. ***Quelle a été ma principale difficulté et comment je l'ai surmontée?***
+2.  **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
 
-  
+    Ma principale difficulté était d'assurer la cohérence entre les chaque élément de la conception du projet. J'ai surmonté cette difficultée avec une bonne entente et des décisions concrètes avec mon coéquipier Cristian. De plus, Cristian et moi avons utilisé l'IA pour générer le média. C'étais long, mais on a persévéré pour avoir le résultat voulu
 
-3. ***Qu'est-ce que j'ai appris que je ne savais pas avant?***
+3.  **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
 
+    Moi j'ai rien appris. J'ai seulement renforcer mes apprentissages antérieurs.
 
-4. ***Quelle est ma prochaine étape concrète?***
+4.  **_Quelle est ma prochaine étape concrète?_**
 
+    Faire ma branche pour commencer un code fonctionnel.
 
-5. ***Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?***
+5.  **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
-
-
- 
-
+    J'essayais de générer les générations défectueuses de Cristian en écrivant un autre prompt. Parfois, Cristian me passait ses générations par l'IA pour que je puisse mettre un fond transparent.
 
 ## **_5 questions du premier bloc du projet 2/4_**
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
-   J'ai corrigé les story-boards sur Figma (Touches finales et placements des images en desktop et mobile) avec mon collègue Cristian. J'ai rempli les sections du cahier de charges avec mon coéquipier Cristian. De plus, j'ai fait l'arborescence du base avec mon coéquipier Nicolas.
+   J'ai corrigé les story-boards sur Figma (Touches finales et placements des images en desktop et mobile) avec mon collègue Cristian. J'ai rempli les sections du cahier de charges avec mon coéquipier Cristian. De plus, j'ai fait l'arborescence du base avec mon coéquipier Cristian. (exemple de commit: "initialisation de la nomenclature de base")
 
 2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
 
@@ -62,3 +63,25 @@
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
    Non, je n'ai pas utilisé l'IA pour créer le média, mais j'ai influencer les prompts de mon coéquipier Cristian et parfois je retirais le fond des images générées par Cristian. J'ai appris à corriger les prompts et à découper les images générées par l'IA.
+
+## **_5 questions du premier bloc du projet 3/4_**
+
+1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
+
+
+
+2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
+
+
+
+3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
+
+
+
+4. **_Quelle est ma prochaine étape concrète?_**
+
+
+
+5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
+
+
