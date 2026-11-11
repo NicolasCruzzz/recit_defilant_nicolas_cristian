@@ -1,3 +1,5 @@
+/* Responsables du fichier style.css (commun): Christian Mendoza et Nicolas Cruz */
+
 /* Import des feuilles de style par chapitre */
 @import url('commun.css');
 @import url('chapitres/ch-01.css');

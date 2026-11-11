@@ -1,3 +1,5 @@
+// Responsables du fichier main.js (commun): Christian Mendoza et Nicolas Cruz 
+
 // Enregistrement unique de ScrollTrigger
 gsap.registerPlugin(ScrollTrigger);
 
