@@ -1,8 +1,432 @@
 [
-  { "id": "ch-01", "titre": "Chapitre 1", "auteur": "Cristian" },
-  { "id": "ch-02", "titre": "Chapitre 2", "auteur": "Cristian" },
-  { "id": "ch-03", "titre": "Chapitre 3", "auteur": "Cristian" },
-  { "id": "ch-04", "titre": "Chapitre 4", "auteur": "Nicolas" },
-  { "id": "ch-05", "titre": "Chapitre 5", "auteur": "Nicolas" },
-  { "id": "ch-06", "titre": "Chapitre 6", "auteur": "Nicolas" }
+  {
+    "id": "oratoire_chapitre_1",
+    "numero": 1,
+    "responsable": "Christian",
+    "titre": "L’Oratoire Saint-Joseph",
+    "scenes": [
+      {
+        "id": "contenu_scene_1",
+        "images": [
+          {
+            "id": "petite_chapelle",
+            "src": "/assets/images/chapitre_1/scene_1/petite_chapelle_scene_1.webp",
+            "alt": "La petite chapelle de l’Oratoire Saint-Joseph"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE SAINT-JOSEPH",
+          "sousTitre": "Scène 01 : La petite chapelle",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_2",
+        "images": [
+          {
+            "id": "chantier_oratoire",
+            "src": "/assets/images/chapitre_1/scene_2/chantier_oratoire_st_joseph_scene_2.webp",
+            "alt": "Le chantier de l'Oratoire Saint-Joseph"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE SAINT-JOSEPH",
+          "sousTitre": "Scène 02 : Le chantier",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_3",
+        "images": [
+          {
+            "id": "actuel_oratoire",
+            "src": "/assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_scene_3.webp",
+            "alt": "L'actuel Oratoire Saint-Joseph"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE SAINT-JOSEPH",
+          "sousTitre": "Scène 03 : La beauté du patrimoine",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "metro_montreal_chapitre_2",
+    "numero": 2,
+    "responsable": "Christian",
+    "titre": "Le métro de Montréal (stm)",
+    "scenes": [
+      {
+        "id": "contenu_scene_4",
+        "images": [
+          {
+            "id": "machine_tunnel",
+            "src": "/assets/images/chapitre_2/scene_4/machine_tunnel_scene_4.webp",
+            "alt": "La machine du tunnel du métro de Montréal"
+          },
+          {
+            "id": "disque_machine",
+            "src": "/assets/images/chapitre_2/scene_4/disque_machine_scene_4.webp",
+            "alt": "Le disque de la machine du tunnel du métro de Montréal"
+          },
+          {
+            "id": "roue_machine",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_scene_4.webp",
+            "alt": "La roue de la machine du tunnel du métro de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MONTRÉAL (STM)",
+          "sousTitre": "Scène 04 : Les travaux du tunnel",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_5",
+        "images": [
+          {
+            "id": "wagon_mr_63",
+            "src": "/assets/images/chapitre_2/scene_5/metro_wagon_mr_63_scene_5.webp",
+            "alt": "Le wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_mr_63",
+            "src": "/assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_scene_5.webp",
+            "alt": "La roue du wagon MR-63 du métro de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MONTRÉAL (STM)",
+          "sousTitre": "Scène 05 : L'inauguration des MR-63",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_6",
+        "images": [
+          {
+            "id": "wagon_azur",
+            "src": "/assets/images/chapitre_2/scene_6/metro_wagon_azur_scene_6.webp",
+            "alt": "Le wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_azur",
+            "src": "/assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_scene_6.webp",
+            "alt": "La roue du wagon AZUR du métro de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MONTRÉAL (STM)",
+          "sousTitre": "Scène 06 : Les nouveaux wagons AZUR",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "la_ronde_chapitre_3",
+    "numero": 3,
+    "responsable": "Nicolas",
+    "titre": "La Ronde (Six Flags)",
+    "scenes": [
+      {
+        "id": "contenu_scene_7",
+        "images": [
+          {
+            "id": "wagons_train",
+            "src": "/assets/images/chapitre_3/scene_7/wagons_train_scene_7.webp",
+            "alt": "Les wagons du train de La Ronde"
+          },
+          {
+            "id": "rails_train",
+            "src": "/assets/images/chapitre_3/scene_7/rails_train_scene_7.webp",
+            "alt": "Les rails du train de La Ronde"
+          },
+          {
+            "id": "grande_roue_complete",
+            "src": "/assets/images/chapitre_3/scene_7/grande_roue_complete_scene_7.webp",
+            "alt": "La grande roue complète de La Ronde"
+          },
+          {
+            "id": "structure_grande_roue",
+            "src": "/assets/images/chapitre_3/scene_7/structure_grande_roue_scene_7.webp",
+            "alt": "La structure de la grande roue de La Ronde"
+          },
+          {
+            "id": "cabines_grande_roue",
+            "src": "/assets/images/chapitre_3/scene_7/cabines_grande_roue_scene_7.webp",
+            "alt": "Les cabines de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_roue_metallique",
+            "src": "/assets/images/chapitre_3/scene_7/grande_roue_metallique_scene_7.webp",
+            "alt": "La grande roue métallique de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_tour",
+            "src": "/assets/images/chapitre_3/scene_7/grande_tour_scene_7.webp",
+            "alt": "La grande tour de La Ronde"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 07 : L'ouverture festive",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_8",
+        "images": [
+          {
+            "id": "montagne_russe",
+            "src": "/assets/images/chapitre_3/scene_8/montagne_russe_scene_8.webp",
+            "alt": "La montagne russe de La Ronde"
+          },
+          {
+            "id": "bateau_pirate",
+            "src": "/assets/images/chapitre_3/scene_8/bateau_pirate_scene_8.webp",
+            "alt": "Le bateau pirate de La Ronde"
+          },
+          {
+            "id": "structure_bateau_pirate",
+            "src": "/assets/images/chapitre_3/scene_8/structure_bateau_pirate_scene_8.webp",
+            "alt": "La structure du bateau pirate de La Ronde"
+          },
+          {
+            "id": "grande_roue_complete",
+            "src": "/assets/images/chapitre_3/scene_8/grande_roue_complete_scene_8.webp",
+            "alt": "La grande roue complète de La Ronde"
+          },
+          {
+            "id": "structure_grande_roue",
+            "src": "/assets/images/chapitre_3/scene_8/structure_grande_roue_scene_8.webp",
+            "alt": "La structure de la grande roue de La Ronde"
+          },
+          {
+            "id": "cabines_grande_roue",
+            "src": "/assets/images/chapitre_3/scene_8/cabines_grande_roue_scene_8.webp",
+            "alt": "Les cabines de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_roue_metallique",
+            "src": "/assets/images/chapitre_3/scene_8/grande_roue_metallique_scene_8.webp",
+            "alt": "La grande roue métallique de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_tour",
+            "src": "/assets/images/chapitre_3/scene_8/grande_tour_scene_8.webp",
+            "alt": "La grande tour de La Ronde"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 08 : L'arrivée des manèges géants",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_9",
+        "images": [
+          {
+            "id": "goliath",
+            "src": "/assets/images/chapitre_3/scene_9/goliath_scene_9.webp",
+            "alt": "Le goliath de La Ronde"
+          },
+          {
+            "id": "disque_titan",
+            "src": "/assets/images/chapitre_3/scene_9/disque_titan_scene_9.webp",
+            "alt": "Le disque du titan de La Ronde"
+          },
+          {
+            "id": "structure_titan",
+            "src": "/assets/images/chapitre_3/scene_9/structure_titan_scene_9.webp",
+            "alt": "La structure du titan de La Ronde"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 09 : Les nouvelles manèges d'aujourd'hui",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "biosphere_de_mtl_chapitre_4",
+    "numero": 4,
+    "responsable": "Nicolas",
+    "titre": "L’Oratoire Saint-Joseph",
+    "scenes": [
+      {
+        "id": "contenu_scene_10",
+        "images": [
+          {
+            "id": "chantier_biosphere",
+            "src": "/assets/images/chapitre_4/scene_10/chantier_biosphere_scene_10.webp",
+            "alt": "Le chantier de la biosphère de la ville de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 10 : L'assamblage de la structure",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_11",
+        "images": [
+          {
+            "id": "incendie_biosphere",
+            "src": "/assets/images/chapitre_4/scene_11/incendie_biosphere_scene_11.webp",
+            "alt": "L'incendie de la biosphère de la ville de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 11 : L'incendie de la structure",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_12",
+        "images": [
+          {
+            "id": "actuelle_biosphere_illuminee",
+            "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_illuminee_scene_12.webp",
+            "alt": "L'actuelle biosphère illuminée de la ville de Montréal"
+          },
+          {
+            "id": "actuelle_biosphere",
+            "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_scene_12.webp",
+            "alt": "L'actuelle biosphère de la ville de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 12 : La biosphère d'aujourd'hui",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "stade_olympique_mtl_chapitre_5",
+    "numero": 5,
+    "responsable": "Christian",
+    "titre": "Le Stade Olympique de Montréal",
+    "scenes": [
+      {
+        "id": "contenu_scene_13",
+        "images": [
+          {
+            "id": "chantier_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_13/",
+            "alt": "Le chantier du stade olympique de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 13 : La construction du stade",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_14",
+        "images": [
+          {
+            "id": "incendie_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_14/",
+            "alt": "L'incendie du stade olympique de la ville de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 14 : L'inauguration du stade",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_15",
+        "images": [
+          {
+            "id": "actuel_stade_olympique_illumine",
+            "src": "/assets/images/chapitre_5/scene_15/",
+            "alt": "L'actuel stade olympique illuminé de Montréal"
+          },
+          {
+            "id": "actuel_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_15/",
+            "alt": "L'actuel stade olympique de Montréal"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 15 : Le stade d'aujourd'hui",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "edifice_le_1000_de_la_gauchetiere_chapitre_6",
+    "numero": 6,
+    "responsable": "Nicolas",
+    "titre": "L'édifice le 1000 de la Gauchetière",
+    "scenes": [
+      {
+        "id": "contenu_scene_16",
+        "images": [
+          {
+            "id": "chantier_le_1000_de_la_gauchetiere",
+            "src": "/assets/images/chapitre_6/scene_16/chantier_le_1000_de_la_gauchetiere_scene_16.webp",
+            "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 16 :La construction de l'édifice",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_17",
+        "images": [
+          {
+            "id": "inauguration_le_1000_de_la_gauchetiere",
+            "src": "/assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
+            "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 17 : L'inauguration de l'édifice",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      },
+      {
+        "id": "contenu_scene_18",
+        "images": [
+          {
+            "id": "actuel_le_1000_de_la_gauchetiere",
+            "src": "/assets/images/chapitre_6/scene_18/actuel_le_1000_de_la_gauchetiere_scene_18.webp",
+            "alt": "L'actuel édifice le 1000 de la Gauchetière"
+          }
+        ],
+        "modale": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 18 : L'édifice d'aujourd'hui",
+          "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Duis aute irure dolor in reprehenderit in voluptate velit."
+        }
+      }
+    ]
+  }
 ]
+
+
