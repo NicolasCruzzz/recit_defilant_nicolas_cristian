@@ -325,9 +325,14 @@
         "id": "contenu_scene_13",
         "images": [
           {
-            "id": "chantier_stade_olympique",
-            "src": "/assets/images/chapitre_5/scene_13/",
-            "alt": "Le chantier du stade olympique de Montréal"
+            "id": "chantier_gris_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_13/chantier_gris_stade_olympique_scene_13.webp",
+            "alt": "Le chantier gris du stade olympique de Montréal"
+          },
+          {
+            "id": "chantier_couleur_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_13/chantier_couleur_stade_olympique_scene_13.webp",
+            "alt": "Le chantier en couleur du stade olympique de Montréal"
           }
         ],
         "modale": {
@@ -340,9 +345,9 @@
         "id": "contenu_scene_14",
         "images": [
           {
-            "id": "incendie_stade_olympique",
-            "src": "/assets/images/chapitre_5/scene_14/",
-            "alt": "L'incendie du stade olympique de la ville de Montréal"
+            "id": "inauguration_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_14/inauguration_stade_olympique_scene_14.webp",
+            "alt": "L'inauguration du stade olympique de la ville de Montréal"
           }
         ],
         "modale": {
@@ -356,12 +361,12 @@
         "images": [
           {
             "id": "actuel_stade_olympique",
-            "src": "/assets/images/chapitre_5/scene_15/",
+            "src": "/assets/images/chapitre_5/scene_15/actuel_stade_olympique_scene_15.webp",
             "alt": "L'actuel stade olympique de Montréal"
           },
           {
             "id": "actuel_stade_olympique_illumine",
-            "src": "/assets/images/chapitre_5/scene_15/",
+            "src": "/assets/images/chapitre_5/scene_15/actuel_stade_olympique_illumine_scene_15.webp",
             "alt": "L'actuel stade olympique illuminé de Montréal"
           }
         ],
