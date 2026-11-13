@@ -296,14 +296,14 @@
         "id": "contenu_scene_12",
         "images": [
           {
-            "id": "actuelle_biosphere_illuminee",
-            "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_illuminee_scene_12.webp",
-            "alt": "L'actuelle biosphère illuminée de la ville de Montréal"
-          },
-          {
             "id": "actuelle_biosphere",
             "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_scene_12.webp",
             "alt": "L'actuelle biosphère de la ville de Montréal"
+          },
+          {
+            "id": "actuelle_biosphere_illuminee",
+            "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_illuminee_scene_12.webp",
+            "alt": "L'actuelle biosphère illuminée de la ville de Montréal"
           }
         ],
         "modale": {
@@ -355,14 +355,14 @@
         "id": "contenu_scene_15",
         "images": [
           {
-            "id": "actuel_stade_olympique_illumine",
-            "src": "/assets/images/chapitre_5/scene_15/",
-            "alt": "L'actuel stade olympique illuminé de Montréal"
-          },
-          {
             "id": "actuel_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_15/",
             "alt": "L'actuel stade olympique de Montréal"
+          },
+          {
+            "id": "actuel_stade_olympique_illumine",
+            "src": "/assets/images/chapitre_5/scene_15/",
+            "alt": "L'actuel stade olympique illuminé de Montréal"
           }
         ],
         "modale": {
