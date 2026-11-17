@@ -17,6 +17,10 @@
   /* --- FOND SOUTERRAIN --- */
   /* Couleur souterrain */
   --fond-souterrain: #73572B;
+
+  /* --- FOND DE LA MODALE --- */
+  /* Couleur de fond de la modale */
+  --fond-modale: rgba(255, 255, 255, 0.85);
 }
 
 
