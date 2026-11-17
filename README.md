@@ -1,7 +1,7 @@
 # *Récit - Défilant*
 
 - **Équipe** : 
-    - Cristian Mendoza
+    - Christian Mendoza
         - Adresse courriel académique : 2289684@cmontmorency.qc.ca
     - Nicolas Cruz
         - Adresse courriel académique : 2363567@cmontmorency.qc.ca
