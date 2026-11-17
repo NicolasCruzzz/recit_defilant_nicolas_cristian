@@ -5,13 +5,13 @@
 :root {
   /* LES TROIS DÉGRADÉS DE CIEL */
   /* 1. Ciel chaleureux */
-  --ciel-chaleureux: linear-gradient(to bottom, #F5EBE6 0%, #C68B59 100%);
+  --fond-ciel-chaleureux: linear-gradient(to bottom, #F5EBE6 0%, #C68B59 100%);
 
   /* 2. Ciel doux  */
-  --ciel-doux: linear-gradient(to bottom, #F9F4E2 0%, #9E8C70 100%);
+  --fond-ciel-doux: linear-gradient(to bottom, #F9F4E2 0%, #9E8C70 100%);
 
   /* 3. Ciel lumineux */
-  --ciel-lumineux: linear-gradient(to bottom, #E3F5FF 0%, #03BADC 100%);
+  --fond-ciel-lumineux: linear-gradient(to bottom, #E3F5FF 0%, #03BADC 100%);
 
 
   /* --- FOND SOUTERRAIN --- */
@@ -21,6 +21,15 @@
   /* --- FOND DE LA MODALE --- */
   /* Couleur de fond de la modale */
   --fond-modale: rgba(255, 255, 255, 0.85);
+
+
+  /* --- COULEURS DES TEXTES --- */
+  /* Couleur du Titre modale */
+  --couleur-titre-modale: #000000;
+  /* Couleur du Sous-titre modale */
+  --couleur-sous-titre-modale: #000000;
+  /* Couleur de la Description modale */
+  --couleur-description-modale: #000000;
 }
 
 
@@ -53,52 +62,6 @@
   font-style: normal;
 }
 
-/* Styles globaux de base */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* Style du corps de la page */
-body {
-  font-family: 'Raleway', sans-serif;
-  background-color: #111;
-  color: #fff;
-  overflow-x: hidden;
-}
-
-/* Dimensions des chapitres */
-.chapitre {
-  min-height: 100vh;
-  padding: 4rem 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-/* STYLES DE LA MODALE */
-
-/* Titre de la modale (Bold - 700) */
-.modale-titre {
-  font-family: 'Raleway', sans-serif;
-  font-weight: 700;
-}
-
-/* Sous-titre de la modale (SemiBold - 600) */
-.modale-sous-titre {
-  font-family: 'Raleway', sans-serif;
-  font-weight: 600;
-}
-
-/* Description de la modale (Regular - 400) */
-.modale-description {
-  font-family: 'Raleway', sans-serif;
-  font-weight: 400;
-}
-
-
 /* STYLES GLOBAUX DE BASE */
 
 *,
@@ -111,8 +74,8 @@ body {
 
 body {
   font-family: 'Raleway', sans-serif;
-  background-color: #111;
-  color: #fff;
+  background-color: #FFFFFF;
+  color: #000000;
   overflow-x: hidden;
 }
 
@@ -147,25 +110,4 @@ body {
   height: auto;
 }
 
-/* CARTES DE TEXTE (MODALES) */
 
-/* Positionnement relatif pour permettre le positionnement absolu des éléments enfants */
-.carte-texte {
-  position: relative;
-}
-
-/* Titre Modale, Bold (700) */
-.carte-titre {
-  font-weight: 700;
-}
-
-/* Sous-titre Modale, SemiBold (600) */
-.carte-sous-titre {
-  font-weight: 600;
-}
-
-/* Description Modale, Regular (400) */
-.carte-description {
-  font-weight: 400;
-  line-height: 1.5;
-}

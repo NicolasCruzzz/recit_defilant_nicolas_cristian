@@ -3,6 +3,9 @@
 /* Styles communs */
 @import url("./commun.css");
 
+/* Styles des composants */
+@import url("./composants/carte_modale.css");
+
 /* Styles propres à chaque chapitre */
 @import url("./chapitres/chapitre1.css");
 @import url("./chapitres/chapitre2.css");

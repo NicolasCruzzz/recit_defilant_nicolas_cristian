@@ -42,6 +42,11 @@
             "id": "actuel_oratoire",
             "src": "/assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_scene_3.webp",
             "alt": "L'actuel Oratoire Saint-Joseph"
+          },
+          {
+            "id": "actuel_oratoire_illuminee",
+            "src": "/assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_illumine_scene_3.webp",
+            "alt": "L'actuel Oratoire Saint-Joseph illuminé"
           }
         ],
         "modale": {

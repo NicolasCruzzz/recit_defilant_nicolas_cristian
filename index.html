@@ -44,22 +44,11 @@
           </div>
 
           <!-- Carte de texte visible dans la scène -->
-          <article class="carte-texte">
-            <h2 class="carte-titre">
-              {{ scene.modale.titre }}
-            </h2>
-
-            <h3
-              :id="scene.id + '-sous-titre'"
-              class="carte-sous-titre"
-            >
-              {{ scene.modale.sousTitre }}
-            </h3>
-
-            <p class="carte-description">
-              {{ scene.modale.description }}
-            </p>
-          </article>
+          <!-- Carte réutilisable avec les textes de cette scène -->
+          <carte-modale
+            :contenu="scene.modale"
+            :id-titre="scene.id + '-sous-titre'"
+          ></carte-modale>
         </section>
       </section>
     </main>
@@ -69,10 +58,10 @@
     </noscript>
 
     <!-- Librairies CDN -->
-      <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
     <!-- Script js -->
-      <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
