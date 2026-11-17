@@ -75,7 +75,6 @@
     J'ai rédigé les prompts pour que l'IA sorte un style cartoon 2d uniforme, ce qui m'a pris beaucoup de temps, mais j'ai appris à bien uniformiser l'esthétique visuelle des images pour ce projet.
 
 
-
 ## **_5 questions du premier bloc du projet 2/4_**
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
@@ -97,3 +96,23 @@
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
    J'ai rédigé les prompts pour que l'IA sorte un style vectoriel cartoon 2d uniforme, ce qui m'a pris beaucoup de temps, mais j'ai appris à bien uniformiser l'esthétique visuelle des images pour ce projet.
+
+
+## **_5 questions du premier bloc du projet 3/4_**
+
+1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
+
+
+
+2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
+
+
+
+3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
+
+
+4. **_Quelle est ma prochaine étape concrète?_**
+
+
+
+5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
