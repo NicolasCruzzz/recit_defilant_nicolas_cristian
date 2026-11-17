@@ -80,20 +80,20 @@
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
-   J'ai créé les images des lieux de Montréal avec l'IA. Aussi, j'ai amélioré les story-boards sur Figma (Touches finales et placements des images en desktop et mobile). J'ai rédigé la section 7 de cachier de charges (l'inventaire des médias) et j'ai rempli les sections du cahier de charges avec mon coéquipier Nicolas. De plus, j'ai généré, au moins le tiers, des images de ses chapitres avec l'IA. 
+   J'ai refait les images des lieux de Montréal avec l'IA pour que tout le style visuel soit pareil. Aussi, j'ai amélioré les story-boards sur Figma (Touches finales et placements des images en desktop et mobile). J'ai rédigé la section « Crédits des médias » (l'inventaire des médias) dans le README.
 
 2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
 
-   La grosse difficulté était de trouver le bon sujet, alors on a remplacé l'histoire fictive qu'on avait, par un mini-documentaire sur des lieux réels et iconiques de Montréal.
+   La grosse difficulté était en vrai la génération des images avec l'IA, c'était compliqué faire une sorte que par exemple tous les stades olympiques aient la même taille et formes, pareil pour les autres images. Mais c'est reussi avec plusieurs prompts qur je faissais sur ChatGpt. Sinon, l'autre difficulté était la création du fichier JSON, vu qu'on voulait que ça soit très organisé, ça a pris trop de lignes de codes, mais après une section, c'était juste copier, coller et modifier pour minimiser le temps de code. 
 
 3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
 
-   J'ai appris que la dataviz sert à intégrer de vraies données chiffrées, et que Vue.js permet de gérer facilement la pagination.
+   J'ai appris que Vue.js permet de gérer facilement la pagination. Sinon j'ai appris aussi à faire une bonne strcuture par section dans le fichier JSON pour chacun des chapitres et scènes de notre projet. 
 
 4. **_Quelle est ma prochaine étape concrète?_**
 
-   Je vais continuer à générer des images avec Gemini et optimiser les images WebP et SVG, puis commencer à coder ma partie des chapitres.
+   Je vais continuer à générer des images manquantes avec ChatGpt, puis commencer à coder ma partie des chapitres.
 
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
-   J'ai rédigé les prompts pour que l'IA sorte un style cartoon 2d uniforme, ce qui m'a pris beaucoup de temps, mais j'ai appris à bien uniformiser l'esthétique visuelle des images pour ce projet.
+   J'ai rédigé les prompts pour que l'IA sorte un style vectoriel cartoon 2d uniforme, ce qui m'a pris beaucoup de temps, mais j'ai appris à bien uniformiser l'esthétique visuelle des images pour ce projet.
