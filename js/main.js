@@ -1,14 +1,28 @@
 // Responsables du fichier main.js (commun): Christian Mendoza et Nicolas Cruz 
 
-// Enregistrement unique de ScrollTrigger
-gsap.registerPlugin(ScrollTrigger);
+// Charger les données du fichier JSON et les afficher dans le HTML avec Vue.
+const { createApp } = Vue;
 
-// Import des scripts par chapitre
-import './chapitres/ch-01.js';
-import './chapitres/ch-02.js';
-import './chapitres/ch-03.js';
-import './chapitres/ch-04.js';
-import './chapitres/ch-05.js';
-import './chapitres/ch-06.js';
+createApp({
+  data() {
+    return {
+      chapitres: [],
+    };
+  },
 
-console.log('GSAP et ScrollTrigger initialisés.');
+  async mounted() {
+    try {
+      // Charger le fichier JSON
+      const reponse = await fetch("./data/data.json");
+
+      if (!reponse.ok) {
+        throw new Error("Impossible de charger le fichier JSON.");
+      }
+
+      // Donner les données à Vue
+      this.chapitres = await reponse.json();
+    } catch (erreur) {
+      console.error("Erreur de chargement :", erreur);
+    }
+  },
+}).mount("#app");
