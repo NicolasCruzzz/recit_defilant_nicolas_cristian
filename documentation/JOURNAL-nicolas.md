@@ -68,20 +68,20 @@
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
-
+   J'ai assurer la cohérence des images et du code avec mon collègue Cristian sur la banche main. Ensuite, on j'ai fais les descriptions des 18 modales "commit: "Ajout texte modales". Je l'ai fait dans ma branche "nicolas" et ensuite j'ai fusioné avec la branche main. Une fois que Cristian a fini d'ajouter les images, nous avons fusionné la branche "cristian" pour commencer le placement des images et les animations.
 
 2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
 
-
+   Placer toutes les nombreuses images et faire les animations.
 
 3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
 
-
+   J'ai appris à utiliser vue.js pour pouvoir l'intégrer dans le bloc 4.
 
 4. **_Quelle est ma prochaine étape concrète?_**
 
-
+   Finir le placement des images et de faire un animation par scène.s
 
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
-
+   Non, mon coéquipier Cristian est responsable des médias générés par ChatGPT.
