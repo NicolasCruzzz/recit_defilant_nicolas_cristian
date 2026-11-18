@@ -730,6 +730,11 @@
             "alt": "Le nuage 4 de la scène 16"
           },
           {
+            "id": "skyline_montreal_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/skyline_mtl_scene_16.webp",
+            "alt": "Le skyline de Montréal de la scène 16"
+          },
+          {
             "id": "chantier_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_16/chantier_le_1000_de_la_gauchetiere_scene_16.webp",
             "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
@@ -766,6 +771,11 @@
             "alt": "Le nuage 4 de la scène 17"
           },
           {
+            "id": "skyline_montreal_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/skyline_mtl_scene_17.webp",
+            "alt": "Le skyline de Montréal de la scène 17"
+          },
+          {
             "id": "inauguration_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
             "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
@@ -800,6 +810,11 @@
             "id": "nuage_4_scene_18",
             "src": "/assets/images/chapitre_6/scene_18/nuage_4_scene_18.webp",
             "alt": "Le nuage 4 de la scène 18"
+          },
+          {
+            "id": "skyline_montreal_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/skyline_mtl_scene_18.webp",
+            "alt": "Le skyline de Montréal de la scène 18"
           },
           {
             "id": "actuel_le_1000_de_la_gauchetiere",
