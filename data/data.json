@@ -7,6 +7,7 @@
     "scenes": [
       {
         "id": "contenu_scene_1",
+        "fond": "chaleureux",
         "images": [
           {
             "id": "petite_chapelle",
@@ -22,6 +23,7 @@
       },
       {
         "id": "contenu_scene_2",
+        "fond": "doux",
         "images": [
           {
             "id": "chantier_oratoire",
@@ -37,6 +39,7 @@
       },
       {
         "id": "contenu_scene_3",
+        "fond": "lumineux",
         "images": [
           {
             "id": "actuel_oratoire",
@@ -66,6 +69,7 @@
     "scenes": [
       {
         "id": "contenu_scene_4",
+        "fond": "souterrain",
         "images": [
           {
             "id": "machine_tunnel",
@@ -91,6 +95,7 @@
       },
       {
         "id": "contenu_scene_5",
+        "fond": "souterrain",
         "images": [
           {
             "id": "wagon_mr_63",
@@ -111,6 +116,7 @@
       },
       {
         "id": "contenu_scene_6",
+        "fond": "souterrain",
         "images": [
           {
             "id": "wagon_azur",
@@ -140,6 +146,7 @@
     "scenes": [
       {
         "id": "contenu_scene_7",
+        "fond":"chaleureux",
         "images": [
           {
             "id": "wagons_train",
@@ -185,6 +192,7 @@
       },
       {
         "id": "contenu_scene_8",
+        "fond":"doux",
         "images": [
           {
             "id": "montagne_russe",
@@ -235,6 +243,7 @@
       },
       {
         "id": "contenu_scene_9",
+        "fond": "lumineux",
         "images": [
           {
             "id": "goliath",
@@ -269,6 +278,7 @@
     "scenes": [
       {
         "id": "contenu_scene_10",
+        "fond": "chaleureux",
         "images": [
           {
             "id": "chantier_biosphere",
@@ -284,6 +294,7 @@
       },
       {
         "id": "contenu_scene_11",
+        "fond": "doux",
         "images": [
           {
             "id": "incendie_biosphere",
@@ -299,6 +310,7 @@
       },
       {
         "id": "contenu_scene_12",
+        "fond": "lumineux",
         "images": [
           {
             "id": "actuelle_biosphere",
@@ -328,6 +340,7 @@
     "scenes": [
       {
         "id": "contenu_scene_13",
+        "fond": "chaleureux",
         "images": [
           {
             "id": "chantier_gris_stade_olympique",
@@ -348,6 +361,7 @@
       },
       {
         "id": "contenu_scene_14",
+        "fond": "doux",
         "images": [
           {
             "id": "inauguration_stade_olympique",
@@ -363,6 +377,7 @@
       },
       {
         "id": "contenu_scene_15",
+        "fond": "lumineux",
         "images": [
           {
             "id": "actuel_stade_olympique",
@@ -392,6 +407,7 @@
     "scenes": [
       {
         "id": "contenu_scene_16",
+        "fond": "chaleureux",
         "images": [
           {
             "id": "chantier_le_1000_de_la_gauchetiere",
@@ -407,6 +423,7 @@
       },
       {
         "id": "contenu_scene_17",
+        "fond": "doux",
         "images": [
           {
             "id": "inauguration_le_1000_de_la_gauchetiere",
@@ -422,6 +439,7 @@
       },
       {
         "id": "contenu_scene_18",
+        "fond": "lumineux",
         "images": [
           {
             "id": "actuel_le_1000_de_la_gauchetiere",

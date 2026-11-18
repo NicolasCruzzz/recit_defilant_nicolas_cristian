@@ -87,20 +87,20 @@ body {
 }
 
 
-/* SCÈNES */
-
+/* Cadre de chaque scène */
 .scene {
   position: relative;
   width: 100%;
   min-height: 100vh;
   min-height: 100svh;
+  isolation: isolate;
 }
 
-/* ILLUSTRATIONS DES SCÈNES */
-
+/* Illustrations au-dessus du fond */
 .scene-illustration {
   position: relative;
   width: 100%;
+  z-index: 1;
 }
 
 /* Base commune des images des scènes */

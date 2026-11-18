@@ -1,0 +1,30 @@
+/* Responsables du fichier fonds.css (commun): Christian Mendoza et Nicolas Cruz */
+
+/* Dimensions communes aux quatre fonds.
+   Chaque fond remplit entièrement sa scène. */
+.fond-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Ciel chaleureux */
+.fond-chaleureux {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Ciel doux */
+.fond-doux {
+  background: var(--fond-ciel-doux);
+}
+
+/* Ciel lumineux */
+.fond-lumineux {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* Fond souterrain */
+.fond-souterrain {
+  background: var(--fond-souterrain);
+}

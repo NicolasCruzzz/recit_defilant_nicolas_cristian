@@ -3,6 +3,7 @@
 /* Apparence commune de toutes les cartes */
 .carte-texte {
   position: relative;
+  z-index: 2;
   width: min(600px, 100%);
   padding: 10px;
   border-radius: 15px;

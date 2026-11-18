@@ -31,6 +31,18 @@
           ]"
           :aria-labelledby="scene.id + '-sous-titre'"
         >
+          <!-- Fond choisi dans les données de la scène -->
+          <fond-chaleureux v-if="scene.fond === 'chaleureux'"></fond-chaleureux>
+
+          <!-- Fond choisi dans les données de la scène -->
+          <fond-doux v-else-if="scene.fond === 'doux'"></fond-doux>
+
+          <!-- Fond choisi dans les données de la scène -->
+          <fond-lumineux v-else-if="scene.fond === 'lumineux'"></fond-lumineux>
+
+          <fond-souterrain
+            v-else-if="scene.fond === 'souterrain'"
+          ></fond-souterrain>
           <!-- Éléments visuels de la scène -->
           <div class="scene-illustration">
             <img

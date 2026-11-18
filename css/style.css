@@ -4,6 +4,7 @@
 @import url("./commun.css");
 
 /* Styles des composants */
+@import url("./composants/fonds.css");
 @import url("./composants/carte_modale.css");
 
 /* Styles propres à chaque chapitre */

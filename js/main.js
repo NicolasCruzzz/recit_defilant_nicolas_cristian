@@ -1,15 +1,25 @@
 // Responsables du fichier main.js (commun): Christian Mendoza et Nicolas Cruz 
 
-// Importer le composant des cartes.
+// Importation de la carte modale.
 import CarteModale from "./composants/carte_modale.js";
+
+// Importation des quatre fonds.
+import {
+  FondChaleureux,
+  FondDoux,
+  FondLumineux,
+  FondSouterrain,
+} from "./composants/fonds.js";
 
 const { createApp } = Vue;
 
-// Charger le JSON et afficher les chapitres avec Vue.
 createApp({
-  // Rendre le composant disponible dans le HTML.
   components: {
     CarteModale,
+    FondChaleureux,
+    FondDoux,
+    FondLumineux,
+    FondSouterrain,
   },
 
   data() {
@@ -20,7 +30,7 @@ createApp({
 
   async mounted() {
     try {
-      // Charger le fichier JSON.
+        // Charger le fichier JSON.
       const reponse = await fetch("./data/data.json");
 
       if (!reponse.ok) {
