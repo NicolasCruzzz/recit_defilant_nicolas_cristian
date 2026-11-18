@@ -180,6 +180,46 @@
             "id": "roue_machine",
             "src": "/assets/images/chapitre_2/scene_4/roue_machine_scene_4.webp",
             "alt": "La roue de la machine du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_1_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_1_scene_4.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_2_scene_4.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_3_scene_4.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_4_scene_4.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_5_scene_4.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_6_scene_4.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_7_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_7_scene_4.webp",
+            "alt": "Le ensemble de roches 7 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_8_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_8_scene_4.webp",
+            "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
           }
         ],
         "modale": {
@@ -221,6 +261,36 @@
             "id": "roue_wagon_mr_63",
             "src": "/assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_scene_5.webp",
             "alt": "La roue du wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_1_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_1_scene_5.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_2_scene_5.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_3_scene_5.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_4_scene_5.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_5_scene_5.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_6_scene_5.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
           }
         ],
         "modale": {
@@ -262,6 +332,36 @@
             "id": "roue_wagon_azur",
             "src": "/assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_scene_6.webp",
             "alt": "La roue du wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_1_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_1_scene_6.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_2_scene_6.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_3_scene_6.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_4_scene_6.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_5_scene_6.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/ensemble_roches_6_scene_6.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
           }
         ],
         "modale": {
