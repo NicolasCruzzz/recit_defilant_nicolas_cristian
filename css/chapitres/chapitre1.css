@@ -276,12 +276,12 @@
   z-index: 2;
 }
 
-/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */ PAS LE FAIRE POUR LE MOMENT.
-/*@media (max-width: 834px) {
+/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
+@media (max-width: 834px) {
+    
+}
 
-}*/
-
-/* FORMAT MOBILE — RESPONSIVE 375 × 702 */
-/*@media (max-width: 375px) {
-
+/* FORMAT MOBILE - RESPONSIVE 375 x 782 */
+@media (max-width: 375px) {
+    
 }
