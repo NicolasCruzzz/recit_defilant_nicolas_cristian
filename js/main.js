@@ -13,6 +13,7 @@ import {
 
 const { createApp } = Vue;
 
+// Création de l’application Vue.
 createApp({
   components: {
     CarteModale,
@@ -22,17 +23,20 @@ createApp({
     FondSouterrain,
   },
 
+  // Données du fichier JSON.
   data() {
     return {
       chapitres: [],
     };
   },
 
+  // Chargement du fichier JSON.
   async mounted() {
     try {
         // Charger le fichier JSON.
       const reponse = await fetch("./data/data.json");
 
+      // Vérifier si la réponse est correcte.
       if (!reponse.ok) {
         throw new Error("Impossible de charger le fichier JSON.");
       }

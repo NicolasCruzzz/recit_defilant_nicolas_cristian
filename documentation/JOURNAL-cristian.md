@@ -102,17 +102,20 @@
 
 1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
 
-
+J'ai modifié le html, car avant on chargeait les données depuis notre index.html. Donc on a décidé finalement de charger le tout depuis le JSON, alors j'ai adapté notre index par rapport à notre fichier JSON. J'ai aidé à faire les variables (couleurs) et les declarations pour la typographie qu'on utilisera dans le site. Pis j'ai aussi aidé à faire les composants d'arrière plan et le composant des cartes modales pour chaque scène.
 
 2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
 
-
+C'était de modifier le html, ça a pris un peu de temps de le remodifier. Mais on a fait de recherches pour minimiser ce code là. 
 
 3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
 
 
+
 4. **_Quelle est ma prochaine étape concrète?_**
 
-
+Continuer à coder chacun de mes chapitres, finir les placements et tailles de mes éléments et ensuite commencer avec les animations. 
 
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
+
+L'IA je l'ai utilisé pour continuer à faire d'autres modifications dans certaines images. 
