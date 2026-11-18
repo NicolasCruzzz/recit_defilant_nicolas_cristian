@@ -2,14 +2,88 @@
 
 /* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
 
+#contenu_scene_5 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
 
+/* Conteneur principal des illustrations de la scène 5 */
+#contenu_scene_5 .scene-illustration {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+/* Masquer les nuages s'ils ont été ajoutés par erreur dans le JSON pour une scène souterraine */
+#contenu_scene_5 .nuage_1_scene_5,
+#contenu_scene_5 .nuage_2_scene_5,
+#contenu_scene_5 .nuage_3_scene_5,
+#contenu_scene_5 .nuage_4_scene_5 {
+  display: none;
+}
+
+/* Positionnement du wagon MR-63 */
+#contenu_scene_5 .wagon_mr_63 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%; /* Ajustable selon la taille réelle de l'image */
+  max-width: 1200px;
+  z-index: 2;
+}
+
+/* Positionnement de la roue par-dessus le wagon */
+/* (À ajuster précisément avec les pourcentages top/left selon le dessin du wagon) */
+#contenu_scene_5 .roue_wagon_mr_63 {
+  position: absolute;
+  top: 65%;
+  left: 45%;
+  width: 5%; /* Ajustable */
+  z-index: 3;
+}
+
+/* 
+  Positionnement de la carte modale 
+  Consigne du storyboard : "Dans une modale en bas à droite"
+*/
+#contenu_scene_5 .carte-texte {
+  position: absolute;
+  bottom: 5%;
+  right: 5%;
+  margin: 0;
+}
 
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
 @media (max-width: 834px) {
+  #contenu_scene_5 .wagon_mr_63 {
+    width: 120%; /* Le wagon prend plus de place sur tablette */
+  }
 
+  /* La modale s'ajuste pour laisser de la place */
+  #contenu_scene_5 .carte-texte {
+    bottom: 10%;
+    right: 5%;
+    width: 60%;
+  }
 }
 
 /* FORMAT MOBILE — IPHONE 18 PRO : 402 × 874 */
 @media (max-width: 402px) {
+  #contenu_scene_5 .wagon_mr_63 {
+    width: 200%; /* Le wagon déborde de l'écran pour l'effet de passage */
+    top: 40%;
+  }
 
+  /* Sur mobile, on la centre souvent en bas ou en haut pour la lisibilité */
+  #contenu_scene_5 .carte-texte {
+    bottom: 5%;
+    right: 50%;
+    transform: translateX(50%);
+    width: 90%;
+  }
 }
