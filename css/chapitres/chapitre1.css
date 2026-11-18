@@ -184,7 +184,97 @@
 
 /* SCENE 3 | ACTUEL ORATOIRE ST-JOSEPH */
 
+/* La scène 3 remplit l'écran de l'ordinateur. */
+.scene-3 {
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+}
 
+/* Le conteneur des illustrations remplit la scène 3. */
+.scene-3 .scene-illustration {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Positionnement des images dans la scène 3. */
+.scene-3 .scene-image {
+  position: absolute;
+  display: block;
+  max-width: none;
+  height: auto;
+}
+
+/* Montagne du Mont-Royal de la scène 3. */
+.scene-3 .montagne_mont_royal_scene_3 {
+  width: 120%;
+  left: 50%;
+  bottom: -45%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* Oratoire actuel et sa version illuminée, les images ont les mêmes dimensions et même position. */
+.scene-3 .actuel_oratoire,
+.scene-3 .actuel_oratoire_illuminee {
+  width: auto;
+  height: 50%;
+  left: 50%;
+  bottom: 45%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Version illuminée masquée en attendant la suite (les animations). */
+.scene-3 .actuel_oratoire_illuminee {
+  visibility: hidden;
+}
+
+/* Nuage 1 de la scène 3. */
+.scene-3 .nuage_1_scene_3 {
+  width: 18%;
+  left: 5%;
+  top: 9%;
+  z-index: 3;
+}
+
+/* Nuage 2 de la scène 3. */
+.scene-3 .nuage_2_scene_3 {
+  width: 19%;
+  left: 16%;
+  top: 30%;
+  z-index: 3;
+}
+
+/* Nuage 3 de la scène 3. */
+.scene-3 .nuage_3_scene_3 {
+  width: 18%;
+  left: 62%;
+  top: 7%;
+  z-index: 3;
+}
+
+/* Nuage 4 de la scène 3. */
+.scene-3 .nuage_4_scene_3 {
+  width: 13%;
+  right: 8%;
+  top: 29%;
+  z-index: 3;
+}
+
+/* Carte Modale de la scène 3. */
+.scene-3 .carte-texte {
+  position: absolute;
+  left: 4%;
+  bottom: 7%;
+  width: 44%;
+  max-width: 640px;
+  z-index: 2;
+}
 
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
 @media (max-width: 834px) {
