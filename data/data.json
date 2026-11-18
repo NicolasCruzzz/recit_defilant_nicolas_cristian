@@ -10,6 +10,26 @@
         "fond": "chaleureux",
         "images": [
           {
+            "id": "nuage_1_scene_1",
+            "src": "/assets/images/chapitre_1/scene_1/nuage_1_scene_1.webp",
+            "alt": "Le nuage 1 de la scène 1"
+          },
+          {
+            "id": "nuage_2_scene_1",
+            "src": "/assets/images/chapitre_1/scene_1/nuage_2_scene_1.webp",
+            "alt": "Le nuage 2 de la scène 1"
+          },
+          {
+            "id": "nuage_3_scene_1",
+            "src": "/assets/images/chapitre_1/scene_1/nuage_3_scene_1.webp",
+            "alt": "Le nuage 3 de la scène 1"
+          },
+          {
+            "id": "nuage_4_scene_1",
+            "src": "/assets/images/chapitre_1/scene_1/nuage_4_scene_1.webp",
+            "alt": "Le nuage 4 de la scène 1"
+          },
+          {
             "id": "petite_chapelle",
             "src": "/assets/images/chapitre_1/scene_1/petite_chapelle_scene_1.webp",
             "alt": "La petite chapelle de l’Oratoire Saint-Joseph"
@@ -26,6 +46,26 @@
         "fond": "doux",
         "images": [
           {
+            "id": "nuage_1_scene_2",
+            "src": "/assets/images/chapitre_1/scene_2/nuage_1_scene_2.webp",
+            "alt": "Le nuage 1 de la scène 2"
+          },
+          {
+            "id": "nuage_2_scene_2",
+            "src": "/assets/images/chapitre_1/scene_2/nuage_2_scene_2.webp",
+            "alt": "Le nuage 2 de la scène 2"
+          },
+          {
+            "id": "nuage_3_scene_2",
+            "src": "/assets/images/chapitre_1/scene_2/nuage_3_scene_2.webp",
+            "alt": "Le nuage 3 de la scène 2"
+          },
+          {
+            "id": "nuage_4_scene_2",
+            "src": "/assets/images/chapitre_1/scene_2/nuage_4_scene_2.webp",
+            "alt": "Le nuage 4 de la scène 2"
+          },
+          {
             "id": "chantier_oratoire",
             "src": "/assets/images/chapitre_1/scene_2/chantier_oratoire_st_joseph_scene_2.webp",
             "alt": "Le chantier de l'Oratoire Saint-Joseph"
@@ -41,6 +81,26 @@
         "id": "contenu_scene_3",
         "fond": "lumineux",
         "images": [
+          {
+            "id": "nuage_1_scene_3",
+            "src": "/assets/images/chapitre_1/scene_3/nuage_1_scene_3.webp",
+            "alt": "Le nuage 1 de la scène 3"
+          },
+          {
+            "id": "nuage_2_scene_3",
+            "src": "/assets/images/chapitre_1/scene_3/nuage_2_scene_3.webp",
+            "alt": "Le nuage 2 de la scène 3"
+          },
+          {
+            "id": "nuage_3_scene_3",
+            "src": "/assets/images/chapitre_1/scene_3/nuage_3_scene_3.webp",
+            "alt": "Le nuage 3 de la scène 3"
+          },
+          {
+            "id": "nuage_4_scene_3",
+            "src": "/assets/images/chapitre_1/scene_3/nuage_4_scene_3.webp",
+            "alt": "Le nuage 4 de la scène 3"
+          },
           {
             "id": "actuel_oratoire",
             "src": "/assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_scene_3.webp",
@@ -72,6 +132,26 @@
         "fond": "souterrain",
         "images": [
           {
+            "id": "nuage_1_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/nuage_1_scene_4.webp",
+            "alt": "Le nuage 1 de la scène 4"
+          },
+          {
+            "id": "nuage_2_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/nuage_2_scene_4.webp",
+            "alt": "Le nuage 2 de la scène 4"
+          },
+          {
+            "id": "nuage_3_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/nuage_3_scene_4.webp",
+            "alt": "Le nuage 3 de la scène 4"
+          },
+          {
+            "id": "nuage_4_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/nuage_4_scene_4.webp",
+            "alt": "Le nuage 4 de la scène 4"
+          },
+          {
             "id": "machine_tunnel",
             "src": "/assets/images/chapitre_2/scene_4/machine_tunnel_scene_4.webp",
             "alt": "La machine du tunnel du métro de Montréal"
@@ -98,6 +178,26 @@
         "fond": "souterrain",
         "images": [
           {
+            "id": "nuage_1_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/nuage_1_scene_5.webp",
+            "alt": "Le nuage 1 de la scène 5"
+          },
+          {
+            "id": "nuage_2_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/nuage_2_scene_5.webp",
+            "alt": "Le nuage 2 de la scène 5"
+          },
+          {
+            "id": "nuage_3_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/nuage_3_scene_5.webp",
+            "alt": "Le nuage 3 de la scène 5"
+          },
+          {
+            "id": "nuage_4_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/nuage_4_scene_5.webp",
+            "alt": "Le nuage 4 de la scène 5"
+          },
+          {
             "id": "wagon_mr_63",
             "src": "/assets/images/chapitre_2/scene_5/metro_wagon_mr_63_scene_5.webp",
             "alt": "Le wagon MR-63 du métro de Montréal"
@@ -118,6 +218,26 @@
         "id": "contenu_scene_6",
         "fond": "souterrain",
         "images": [
+          {
+            "id": "nuage_1_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/nuage_1_scene_6.webp",
+            "alt": "Le nuage 1 de la scène 6"
+          },
+          {
+            "id": "nuage_2_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/nuage_2_scene_6.webp",
+            "alt": "Le nuage 2 de la scène 6"
+          },
+          {
+            "id": "nuage_3_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/nuage_3_scene_6.webp",
+            "alt": "Le nuage 3 de la scène 6"
+          },
+          {
+            "id": "nuage_4_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/nuage_4_scene_6.webp",
+            "alt": "Le nuage 4 de la scène 6"
+          },
           {
             "id": "wagon_azur",
             "src": "/assets/images/chapitre_2/scene_6/metro_wagon_azur_scene_6.webp",
@@ -148,6 +268,26 @@
         "id": "contenu_scene_7",
         "fond": "chaleureux",
         "images": [
+          {
+            "id": "nuage_1_scene_7",
+            "src": "/assets/images/chapitre_3/scene_7/nuage_1_scene_7.webp",
+            "alt": "Le nuage 1 de la scène 7"
+          },
+          {
+            "id": "nuage_2_scene_7",
+            "src": "/assets/images/chapitre_3/scene_7/nuage_2_scene_7.webp",
+            "alt": "Le nuage 2 de la scène 7"
+          },
+          {
+            "id": "nuage_3_scene_7",
+            "src": "/assets/images/chapitre_3/scene_7/nuage_3_scene_7.webp",
+            "alt": "Le nuage 3 de la scène 7"
+          },
+          {
+            "id": "nuage_4_scene_7",
+            "src": "/assets/images/chapitre_3/scene_7/nuage_4_scene_7.webp",
+            "alt": "Le nuage 4 de la scène 7"
+          },
           {
             "id": "wagons_train",
             "src": "/assets/images/chapitre_3/scene_7/wagons_train_scene_7.webp",
@@ -194,6 +334,26 @@
         "id": "contenu_scene_8",
         "fond": "doux",
         "images": [
+          {
+            "id": "nuage_1_scene_8",
+            "src": "/assets/images/chapitre_3/scene_8/nuage_1_scene_8.webp",
+            "alt": "Le nuage 1 de la scène 8"
+          },
+          {
+            "id": "nuage_2_scene_8",
+            "src": "/assets/images/chapitre_3/scene_8/nuage_2_scene_8.webp",
+            "alt": "Le nuage 2 de la scène 8"
+          },
+          {
+            "id": "nuage_3_scene_8",
+            "src": "/assets/images/chapitre_3/scene_8/nuage_3_scene_8.webp",
+            "alt": "Le nuage 3 de la scène 8"
+          },
+          {
+            "id": "nuage_4_scene_8",
+            "src": "/assets/images/chapitre_3/scene_8/nuage_4_scene_8.webp",
+            "alt": "Le nuage 4 de la scène 8"
+          },
           {
             "id": "montagne_russe",
             "src": "/assets/images/chapitre_3/scene_8/montagne_russe_scene_8.webp",
@@ -246,6 +406,26 @@
         "fond": "lumineux",
         "images": [
           {
+            "id": "nuage_1_scene_9",
+            "src": "/assets/images/chapitre_3/scene_9/nuage_1_scene_9.webp",
+            "alt": "Le nuage 1 de la scène 9"
+          },
+          {
+            "id": "nuage_2_scene_9",
+            "src": "/assets/images/chapitre_3/scene_9/nuage_2_scene_9.webp",
+            "alt": "Le nuage 2 de la scène 9"
+          },
+          {
+            "id": "nuage_3_scene_9",
+            "src": "/assets/images/chapitre_3/scene_9/nuage_3_scene_9.webp",
+            "alt": "Le nuage 3 de la scène 9"
+          },
+          {
+            "id": "nuage_4_scene_9",
+            "src": "/assets/images/chapitre_3/scene_9/nuage_4_scene_9.webp",
+            "alt": "Le nuage 4 de la scène 9"
+          },
+          {
             "id": "goliath",
             "src": "/assets/images/chapitre_3/scene_9/goliath_scene_9.webp",
             "alt": "Le goliath de La Ronde"
@@ -281,6 +461,26 @@
         "fond": "chaleureux",
         "images": [
           {
+            "id": "nuage_1_scene_10",
+            "src": "/assets/images/chapitre_4/scene_10/nuage_1_scene_10.webp",
+            "alt": "Le nuage 1 de la scène 10"
+          },
+          {
+            "id": "nuage_2_scene_10",
+            "src": "/assets/images/chapitre_4/scene_10/nuage_2_scene_10.webp",
+            "alt": "Le nuage 2 de la scène 10"
+          },
+          {
+            "id": "nuage_3_scene_10",
+            "src": "/assets/images/chapitre_4/scene_10/nuage_3_scene_10.webp",
+            "alt": "Le nuage 3 de la scène 10"
+          },
+          {
+            "id": "nuage_4_scene_10",
+            "src": "/assets/images/chapitre_4/scene_10/nuage_4_scene_10.webp",
+            "alt": "Le nuage 4 de la scène 10"
+          },
+          {
             "id": "chantier_biosphere",
             "src": "/assets/images/chapitre_4/scene_10/chantier_biosphere_scene_10.webp",
             "alt": "Le chantier de la biosphère de la ville de Montréal"
@@ -297,6 +497,26 @@
         "fond": "doux",
         "images": [
           {
+            "id": "nuage_1_scene_11",
+            "src": "/assets/images/chapitre_4/scene_11/nuage_1_scene_11.webp",
+            "alt": "Le nuage 1 de la scène 11"
+          },
+          {
+            "id": "nuage_2_scene_11",
+            "src": "/assets/images/chapitre_4/scene_11/nuage_2_scene_11.webp",
+            "alt": "Le nuage 2 de la scène 11"
+          },
+          {
+            "id": "nuage_3_scene_11",
+            "src": "/assets/images/chapitre_4/scene_11/nuage_3_scene_11.webp",
+            "alt": "Le nuage 3 de la scène 11"
+          },
+          {
+            "id": "nuage_4_scene_11",
+            "src": "/assets/images/chapitre_4/scene_11/nuage_4_scene_11.webp",
+            "alt": "Le nuage 4 de la scène 11"
+          },
+          {
             "id": "incendie_biosphere",
             "src": "/assets/images/chapitre_4/scene_11/incendie_biosphere_scene_11.webp",
             "alt": "L'incendie de la biosphère de la ville de Montréal"
@@ -312,6 +532,26 @@
         "id": "contenu_scene_12",
         "fond": "lumineux",
         "images": [
+          {
+            "id": "nuage_1_scene_12",
+            "src": "/assets/images/chapitre_4/scene_12/nuage_1_scene_12.webp",
+            "alt": "Le nuage 1 de la scène 12"
+          },
+          {
+            "id": "nuage_2_scene_12",
+            "src": "/assets/images/chapitre_4/scene_12/nuage_2_scene_12.webp",
+            "alt": "Le nuage 2 de la scène 12"
+          },
+          {
+            "id": "nuage_3_scene_12",
+            "src": "/assets/images/chapitre_4/scene_12/nuage_3_scene_12.webp",
+            "alt": "Le nuage 3 de la scène 12"
+          },
+          {
+            "id": "nuage_4_scene_12",
+            "src": "/assets/images/chapitre_4/scene_12/nuage_4_scene_12.webp",
+            "alt": "Le nuage 4 de la scène 12"
+          },
           {
             "id": "actuelle_biosphere",
             "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_scene_12.webp",
@@ -343,6 +583,26 @@
         "fond": "chaleureux",
         "images": [
           {
+            "id": "nuage_1_scene_13",
+            "src": "/assets/images/chapitre_5/scene_13/nuage_1_scene_13.webp",
+            "alt": "Le nuage 1 de la scène 13"
+          },
+          {
+            "id": "nuage_2_scene_13",
+            "src": "/assets/images/chapitre_5/scene_13/nuage_2_scene_13.webp",
+            "alt": "Le nuage 2 de la scène 13"
+          },
+          {
+            "id": "nuage_3_scene_13",
+            "src": "/assets/images/chapitre_5/scene_13/nuage_3_scene_13.webp",
+            "alt": "Le nuage 3 de la scène 13"
+          },
+          {
+            "id": "nuage_4_scene_13",
+            "src": "/assets/images/chapitre_5/scene_13/nuage_4_scene_13.webp",
+            "alt": "Le nuage 4 de la scène 13"
+          },
+          {
             "id": "chantier_gris_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_13/chantier_gris_stade_olympique_scene_13.webp",
             "alt": "Le chantier gris du stade olympique de Montréal"
@@ -364,6 +624,26 @@
         "fond": "doux",
         "images": [
           {
+            "id": "nuage_1_scene_14",
+            "src": "/assets/images/chapitre_5/scene_14/nuage_1_scene_14.webp",
+            "alt": "Le nuage 1 de la scène 14"
+          },
+          {
+            "id": "nuage_2_scene_14",
+            "src": "/assets/images/chapitre_5/scene_14/nuage_2_scene_14.webp",
+            "alt": "Le nuage 2 de la scène 14"
+          },
+          {
+            "id": "nuage_3_scene_14",
+            "src": "/assets/images/chapitre_5/scene_14/nuage_3_scene_14.webp",
+            "alt": "Le nuage 3 de la scène 14"
+          },
+          {
+            "id": "nuage_4_scene_14",
+            "src": "/assets/images/chapitre_5/scene_14/nuage_4_scene_14.webp",
+            "alt": "Le nuage 4 de la scène 14"
+          },
+          {
             "id": "inauguration_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_14/inauguration_stade_olympique_scene_14.webp",
             "alt": "L'inauguration du stade olympique de la ville de Montréal"
@@ -379,6 +659,26 @@
         "id": "contenu_scene_15",
         "fond": "lumineux",
         "images": [
+          {
+            "id": "nuage_1_scene_15",
+            "src": "/assets/images/chapitre_5/scene_15/nuage_1_scene_15.webp",
+            "alt": "Le nuage 1 de la scène 15"
+          },
+          {
+            "id": "nuage_2_scene_15",
+            "src": "/assets/images/chapitre_5/scene_15/nuage_2_scene_15.webp",
+            "alt": "Le nuage 2 de la scène 15"
+          },
+          {
+            "id": "nuage_3_scene_15",
+            "src": "/assets/images/chapitre_5/scene_15/nuage_3_scene_15.webp",
+            "alt": "Le nuage 3 de la scène 15"
+          },
+          {
+            "id": "nuage_4_scene_15",
+            "src": "/assets/images/chapitre_5/scene_15/nuage_4_scene_15.webp",
+            "alt": "Le nuage 4 de la scène 15"
+          },
           {
             "id": "actuel_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_15/actuel_stade_olympique_scene_15.webp",
@@ -410,6 +710,31 @@
         "fond": "chaleureux",
         "images": [
           {
+            "id": "nuage_1_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/nuage_1_scene_16.webp",
+            "alt": "Le nuage 1 de la scène 16"
+          },
+          {
+            "id": "nuage_2_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/nuage_2_scene_16.webp",
+            "alt": "Le nuage 2 de la scène 16"
+          },
+          {
+            "id": "nuage_3_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/nuage_3_scene_16.webp",
+            "alt": "Le nuage 3 de la scène 16"
+          },
+          {
+            "id": "nuage_4_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/nuage_4_scene_16.webp",
+            "alt": "Le nuage 4 de la scène 16"
+          },
+          {
+            "id": "skyline_montreal_scene_16",
+            "src": "/assets/images/chapitre_6/scene_16/skyline_mtl_scene_16.webp",
+            "alt": "Le skyline de Montréal de la scène 16"
+          },
+          {
             "id": "chantier_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_16/chantier_le_1000_de_la_gauchetiere_scene_16.webp",
             "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
@@ -426,6 +751,31 @@
         "fond": "doux",
         "images": [
           {
+            "id": "nuage_1_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/nuage_1_scene_17.webp",
+            "alt": "Le nuage 1 de la scène 17"
+          },
+          {
+            "id": "nuage_2_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/nuage_2_scene_17.webp",
+            "alt": "Le nuage 2 de la scène 17"
+          },
+          {
+            "id": "nuage_3_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/nuage_3_scene_17.webp",
+            "alt": "Le nuage 3 de la scène 17"
+          },
+          {
+            "id": "nuage_4_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/nuage_4_scene_17.webp",
+            "alt": "Le nuage 4 de la scène 17"
+          },
+          {
+            "id": "skyline_montreal_scene_17",
+            "src": "/assets/images/chapitre_6/scene_17/skyline_mtl_scene_17.webp",
+            "alt": "Le skyline de Montréal de la scène 17"
+          },
+          {
             "id": "inauguration_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
             "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
@@ -441,6 +791,31 @@
         "id": "contenu_scene_18",
         "fond": "lumineux",
         "images": [
+          {
+            "id": "nuage_1_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/nuage_1_scene_18.webp",
+            "alt": "Le nuage 1 de la scène 18"
+          },
+          {
+            "id": "nuage_2_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/nuage_2_scene_18.webp",
+            "alt": "Le nuage 2 de la scène 18"
+          },
+          {
+            "id": "nuage_3_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/nuage_3_scene_18.webp",
+            "alt": "Le nuage 3 de la scène 18"
+          },
+          {
+            "id": "nuage_4_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/nuage_4_scene_18.webp",
+            "alt": "Le nuage 4 de la scène 18"
+          },
+          {
+            "id": "skyline_montreal_scene_18",
+            "src": "/assets/images/chapitre_6/scene_18/skyline_mtl_scene_18.webp",
+            "alt": "Le skyline de Montréal de la scène 18"
+          },
           {
             "id": "actuel_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_18/actuel_le_1000_de_la_gauchetiere_scene_18.webp",
