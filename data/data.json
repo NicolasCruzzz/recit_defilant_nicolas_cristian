@@ -33,6 +33,11 @@
             "id": "petite_chapelle",
             "src": "/assets/images/chapitre_1/scene_1/petite_chapelle_scene_1.webp",
             "alt": "La petite chapelle de l’Oratoire Saint-Joseph"
+          },
+          {
+            "id": "montagne_mont_royal_scene_1",
+            "src": "/assets/images/chapitre_1/scene_1/montagne_mont_royal_scene_1.webp",
+            "alt": "La montagne du Mont-Royal de la scène 1"
           }
         ],
         "modale": {
@@ -69,6 +74,11 @@
             "id": "chantier_oratoire",
             "src": "/assets/images/chapitre_1/scene_2/chantier_oratoire_st_joseph_scene_2.webp",
             "alt": "Le chantier de l'Oratoire Saint-Joseph"
+          },
+          {
+            "id": "montagne_mont_royal_scene_2",
+            "src": "/assets/images/chapitre_1/scene_2/montagne_mont_royal_scene_2.webp",
+            "alt": "La montagne du Mont-Royal de la scène 2"
           }
         ],
         "modale": {
@@ -110,6 +120,11 @@
             "id": "actuel_oratoire_illuminee",
             "src": "/assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_illumine_scene_3.webp",
             "alt": "L'actuel Oratoire Saint-Joseph illuminé"
+          },
+          {
+            "id": "montagne_mont_royal_scene_3",
+            "src": "/assets/images/chapitre_1/scene_3/montagne_mont_royal_scene_3.webp",
+            "alt": "La montagne du Mont-Royal de la scène 3"
           }
         ],
         "modale": {
