@@ -182,6 +182,36 @@
             "alt": "La roue de la machine du tunnel du métro de Montréal"
           },
           {
+            "id": "rails_metro_1_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/rails_metro_1_scene_4.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_2_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/rails_metro_2_scene_4.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_3_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/rails_metro_3_scene_4.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_4_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/rails_metro_4_scene_4.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_5_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/rails_metro_5_scene_4.webp",
+            "alt": "Les rails du métro 5 de Montréal de la scène 4"
+          },
+          {
+            "id": "tunnel_metro_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/tunnel_metro_scene_4.webp",
+            "alt": "Le tunnel du métro de Montréal de la scène 4"
+          },
+          {
             "id": "ensemble_roches_1_scene_4",
             "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_1_scene_4.webp",
             "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
@@ -263,6 +293,36 @@
             "alt": "La roue du wagon MR-63 du métro de Montréal"
           },
           {
+            "id": "rails_metro_1_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/rails_metro_1_scene_5.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_2_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/rails_metro_2_scene_5.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_3_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/rails_metro_3_scene_5.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_4_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/rails_metro_4_scene_5.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_5_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/rails_metro_5_scene_5.webp",
+            "alt": "Les rails du métro 5 de Montréal de la scène 5"
+          },
+          {
+            "id": "tunnel_metro_scene_5",
+            "src": "/assets/images/chapitre_2/scene_5/tunnel_metro_scene_5.webp",
+            "alt": "Le tunnel du métro de Montréal de la scène 5"
+          },
+          {
             "id": "ensemble_roches_1_scene_5",
             "src": "/assets/images/chapitre_2/scene_5/ensemble_roches_1_scene_5.webp",
             "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
@@ -327,6 +387,36 @@
             "id": "wagon_azur",
             "src": "/assets/images/chapitre_2/scene_6/metro_wagon_azur_scene_6.webp",
             "alt": "Le wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "rails_metro_1_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/rails_metro_1_scene_6.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_2_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/rails_metro_2_scene_6.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_3_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/rails_metro_3_scene_6.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_4_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/rails_metro_4_scene_6.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_5_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/rails_metro_5_scene_6.webp",
+            "alt": "Les rails du métro 5 de Montréal de la scène 6"
+          },
+          {
+            "id": "tunnel_metro_scene_6",
+            "src": "/assets/images/chapitre_2/scene_6/tunnel_metro_scene_6.webp",
+            "alt": "Le tunnel du métro de Montréal de la scène 6"
           },
           {
             "id": "roue_wagon_azur",
