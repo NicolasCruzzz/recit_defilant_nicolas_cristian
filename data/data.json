@@ -527,6 +527,11 @@
             "id": "grande_tour",
             "src": "/assets/images/chapitre_3/scene_7/grande_tour_scene_7.webp",
             "alt": "La grande tour de La Ronde"
+          },
+          {
+            "id": "petit_panorama_foret_scene_7",
+            "src": "/assets/images/chapitre_3/scene_7/petit_panorama_foret_scene_7.webp",
+            "alt": "Le petit panorama de la forêt de La Ronde de la scène 7"
           }
         ],
         "modale": {
@@ -644,6 +649,11 @@
             "id": "structure_titan",
             "src": "/assets/images/chapitre_3/scene_9/structure_titan_scene_9.webp",
             "alt": "La structure du titan de La Ronde"
+          },
+          {
+            "id": "grand_panorama_foret_scene_9",
+            "src": "/assets/images/chapitre_3/scene_9/grand_panorama_foret_scene_9.webp",
+            "alt": "Le grand panorama de la forêt de La Ronde de la scène 9"
           }
         ],
         "modale": {
@@ -689,6 +699,11 @@
             "id": "chantier_biosphere",
             "src": "/assets/images/chapitre_4/scene_10/chantier_biosphere_scene_10.webp",
             "alt": "Le chantier de la biosphère de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_10",
+            "src": "/assets/images/chapitre_4/scene_10/grand_panorama_foret_automne_scene_10.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 10"
           }
         ],
         "modale": {
@@ -725,6 +740,11 @@
             "id": "incendie_biosphere",
             "src": "/assets/images/chapitre_4/scene_11/incendie_biosphere_scene_11.webp",
             "alt": "L'incendie de la biosphère de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_11",
+            "src": "/assets/images/chapitre_4/scene_11/grand_panorama_foret_automne_scene_11.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 11"
           }
         ],
         "modale": {
@@ -766,6 +786,11 @@
             "id": "actuelle_biosphere_illuminee",
             "src": "/assets/images/chapitre_4/scene_12/actuelle_biosphere_illuminee_scene_12.webp",
             "alt": "L'actuelle biosphère illuminée de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_12",
+            "src": "/assets/images/chapitre_4/scene_12/grand_panorama_foret_automne_scene_12.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 12"
           }
         ],
         "modale": {
@@ -816,6 +841,11 @@
             "id": "chantier_couleur_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_13/chantier_couleur_stade_olympique_scene_13.webp",
             "alt": "Le chantier en couleur du stade olympique de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_13",
+            "src": "/assets/images/chapitre_5/scene_13/grand_panorama_foret_scene_13.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 13"
           }
         ],
         "modale": {
@@ -852,6 +882,11 @@
             "id": "inauguration_stade_olympique",
             "src": "/assets/images/chapitre_5/scene_14/inauguration_stade_olympique_scene_14.webp",
             "alt": "L'inauguration du stade olympique de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_14",
+            "src": "/assets/images/chapitre_5/scene_14/grand_panorama_foret_scene_14.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 14"
           }
         ],
         "modale": {
@@ -893,6 +928,11 @@
             "id": "actuel_stade_olympique_illumine",
             "src": "/assets/images/chapitre_5/scene_15/actuel_stade_olympique_illumine_scene_15.webp",
             "alt": "L'actuel stade olympique illuminé de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_15",
+            "src": "/assets/images/chapitre_5/scene_15/grand_panorama_foret_scene_15.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 15"
           }
         ],
         "modale": {
