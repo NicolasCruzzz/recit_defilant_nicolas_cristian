@@ -177,6 +177,56 @@
             "alt": "La roue 4 de la machine du tunnel du métro de Montréal de la scène 4"
           },
           {
+            "id": "roue_machine_5_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_5_scene_4.webp",
+            "alt": "La roue 5 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_6_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_6_scene_4.webp",
+            "alt": "La roue 6 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_7_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_7_scene_4.webp",
+            "alt": "La roue 7 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_8_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_8_scene_4.webp",
+            "alt": "La roue 8 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_9_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_9_scene_4.webp",
+            "alt": "La roue 9 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_10_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_10_scene_4.webp",
+            "alt": "La roue 10 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_11_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_11_scene_4.webp",
+            "alt": "La roue 11 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_12_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_12_scene_4.webp",
+            "alt": "La roue 12 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_13_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_13_scene_4.webp",
+            "alt": "La roue 13 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_14_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/roue_machine_14_scene_4.webp",
+            "alt": "La roue 14 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
             "id": "rails_metro_1_scene_4",
             "src": "/assets/images/chapitre_2/scene_4/rails_metro_1_scene_4.webp",
             "alt": "Les rails du métro 1 de Montréal de la scène 4"
@@ -195,11 +245,6 @@
             "id": "rails_metro_4_scene_4",
             "src": "/assets/images/chapitre_2/scene_4/rails_metro_4_scene_4.webp",
             "alt": "Les rails du métro 4 de Montréal de la scène 4"
-          },
-          {
-            "id": "rails_metro_5_scene_4",
-            "src": "/assets/images/chapitre_2/scene_4/rails_metro_5_scene_4.webp",
-            "alt": "Les rails du métro 5 de Montréal de la scène 4"
           },
           {
             "id": "tunnel_metro_scene_4",
@@ -245,6 +290,11 @@
             "id": "ensemble_roches_8_scene_4",
             "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_8_scene_4.webp",
             "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_9_scene_4",
+            "src": "/assets/images/chapitre_2/scene_4/ensemble_roches_9_scene_4.webp",
+            "alt": "Le ensemble de roches 9 du tunnel du métro de Montréal"
           }
         ],
         "modale": {
