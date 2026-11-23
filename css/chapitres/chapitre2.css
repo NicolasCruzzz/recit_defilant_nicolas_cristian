@@ -29,7 +29,7 @@
   height: auto;
 }
 
-/* Tunnel du métro de la scène 5 */
+/* Tunnel du métro de la scène 5. */
 .scene-5 .tunnel_metro_scene_5 {
   top: 17%;
   left: -1;
@@ -41,7 +41,7 @@
   z-index: 1;
 }
 
-/* Roches du haut, de gauche à droite. Chaque gorupe de roches ocoupe environ un tiers de la largeur de la scène. Là je emts object-fit: contain qui garde l'aspect ratio de l'image. */
+/* Roches du haut, de gauche à droite. Chaque gorupe de roches ocoupe environ un tiers de la largeur de la scène. Là je mets "object-fit: contain" qui garde l'aspect ratio de l'image. */
 .scene-5 .ensemble_roches_1_scene_5 {
   top: 1.5%;
   left: 0;
@@ -69,7 +69,7 @@
   z-index: 2;
 }
 
-/* Roches du bas, de gauche à droite. Je reprends les mêmes positions horizontales. Mais avec le bottom je place la rangée à 1.5% du bas de la scène. */
+/* Roches du bas, de gauche à droite. Je reprends les mêmes positions horizontales. Mais avec le "bottom" je place la rangée à 1.5% du bas de la scène. */
 .scene-5 .ensemble_roches_4_scene_5 {
   bottom: 1.5%;
   left: 0;
@@ -97,7 +97,7 @@
   z-index: 2;
 }
 
-/* Quatre images de rails côte à côte, cahcun occupe 25% de la largeur de la scène. */
+/* Quatre images de rails côte à côte, chacun occupe 25% de la largeur de la scène. */
 .scene-5 .rails_metro_1_scene_5 {
   bottom: 24.5%;
   left: 0;
@@ -184,6 +184,182 @@
 }
 
 /* SCÈNE 6 | LES NOUVEAUX WAGONS AZUR */
+
+/* La scène 6 remplit l'écran (hauteur de l'ordinateur), et coupe les images qui dépassent. */
+.scene-6 {
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Le conteneur des illustrations remplit toute la scène 6. Je mets inset: 0 pour le remplir complètement. */
+.scene-6 .scene-illustration {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Positionnement des images dans la scène 6. */
+.scene-6 .scene-image {
+  position: absolute;
+  max-width: none;
+  height: auto;
+}
+
+/* Tunnel du métro de la scène 6. */
+.scene-6 .tunnel_metro_scene_6 {
+  top: 17%;
+  left: 0;
+  width: 100%;
+  height: 62%;
+  transform: scale(1.08);
+  transform-origin: left center;
+  object-fit: fill;
+  z-index: 1;
+}
+
+/* Roches du haut. Chaque groupe occupe environ un tiers de la largeur. Là je mets "object-fit: contain" qui garde l'aspect ratio de l'image. */
+.scene-6 .ensemble_roches_1_scene_6 {
+  top: 1.5%;
+  left: 0;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.scene-6 .ensemble_roches_2_scene_6 {
+  top: 1.5%;
+  left: 33.33%;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.scene-6 .ensemble_roches_3_scene_6 {
+  top: 1.5%;
+  left: 66.67%;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Roches du bas. Je reprends les mêmes positions horizontales. Mais avec le "bottom" je place la rangée à 1.5% du bas de la scène. */
+.scene-6 .ensemble_roches_4_scene_6 {
+  bottom: 1.5%;
+  left: 0;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.scene-6 .ensemble_roches_5_scene_6 {
+  bottom: 1.5%;
+  left: 33.33%;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.scene-6 .ensemble_roches_6_scene_6 {
+  bottom: 1.5%;
+  left: 66.67%;
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Quatre images de rails côte à côte, chacun occupe 25% de la largeur de la scène. */
+.scene-6 .rails_metro_1_scene_6 {
+  bottom: 24.5%;
+  left: 0;
+  width: 25%;
+  z-index: 3;
+}
+
+.scene-6 .rails_metro_2_scene_6 {
+  bottom: 24.5%;
+  left: 25%;
+  width: 25%;
+  z-index: 3;
+}
+
+.scene-6 .rails_metro_3_scene_6 {
+  bottom: 24.5%;
+  left: 50%;
+  width: 25%;
+  z-index: 3;
+}
+
+.scene-6 .rails_metro_4_scene_6 {
+  bottom: 24.5%;
+  left: 75%;
+  width: 25%;
+  z-index: 3;
+}
+
+/* Le wagon AZUR de la scène 6. Ce wagon est devant les rails. */
+.scene-6 .wagon_azur {
+  left: 50%;
+  bottom: 28%;
+  width: 88%;
+  max-height: 36%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+/* Les quatre roues ont la même taille et sont à la même hauteur.*/
+.scene-6 .roue_wagon_azur_metro_1_scene_6,
+.scene-6 .roue_wagon_azur_metro_2_scene_6,
+.scene-6 .roue_wagon_azur_metro_3_scene_6,
+.scene-6 .roue_wagon_azur_metro_4_scene_6 {
+  top: 65%;
+  width: 4.5%;
+  translate: -50% -50%;
+  scale: 1.4;
+  z-index: 5;
+}
+
+/* Roue 1. La plus à gauche. */
+.scene-6 .roue_wagon_azur_metro_1_scene_6 {
+  left: 28.4%;
+}
+
+/* Roue 2. La deuxième du côté gauche. */
+.scene-6 .roue_wagon_azur_metro_2_scene_6 {
+  left: 34.05%;
+}
+
+/* Roue 3. La troisième du côté gauche. */
+.scene-6 .roue_wagon_azur_metro_3_scene_6 {
+  left: 68.5%;
+}
+
+/* Roue 4, La plus à droite. */
+.scene-6 .roue_wagon_azur_metro_4_scene_6 {
+  left: 74.13%;
+}
+
+/* Carte modale en haut à droite. */
+.scene-6 .carte-texte {
+  position: absolute;
+  top: 7%;
+  right: 4%;
+  left: auto;
+  bottom: auto;
+  width: 44%;
+  max-width: 640px;
+  transform: none;
+  z-index: 2;
+}
 
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
 @media (max-width: 834px) {
