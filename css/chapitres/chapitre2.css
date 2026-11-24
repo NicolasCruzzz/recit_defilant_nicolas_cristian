@@ -103,32 +103,29 @@
 }
 
 /* Chaque image de rail occupe un quart de la scène. */
-.scene-4 .rails_metro_1_scene_4 {
+.scene-4 .rails_metro_1_scene_4,
+.scene-4 .rails_metro_2_scene_4,
+.scene-4 .rails_metro_3_scene_4,
+.scene-4 .rails_metro_4_scene_4 {
   bottom: 24.5%;
-  left: 0;
   width: 25%;
   z-index: 3;
+}
+
+.scene-4 .rails_metro_1_scene_4 {
+  left: 0;
 }
 
 .scene-4 .rails_metro_2_scene_4 {
-  bottom: 24.5%;
   left: 25%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-4 .rails_metro_3_scene_4 {
-  bottom: 24.5%;
   left: 50%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-4 .rails_metro_4_scene_4 {
-  bottom: 24.5%;
   left: 75%;
-  width: 25%;
-  z-index: 3;
 }
 
 /* Le tunnelier de la scène 6. Cette machine est centréedevant les rails. */
@@ -158,11 +155,11 @@
 .scene-4 .roue_machine_12_scene_4,
 .scene-4 .roue_machine_13_scene_4,
 .scene-4 .roue_machine_14_scene_4 {
-  bottom: 29.9%;
-  width: 2.65%;
+  bottom: 33.77%;
+  width: 2.67%;
   translate: -50% 50%;
   z-index: 6;
-  display: none;
+  opacity: 0.9;
 }
 
 /* Les roues 4 à 9 sont plus grandes que les autres. */
@@ -172,68 +169,68 @@
 .scene-4 .roue_machine_7_scene_4,
 .scene-4 .roue_machine_8_scene_4,
 .scene-4 .roue_machine_9_scene_4 {
-  bottom: 30.2%;
+  bottom: 33.99%;
   width: 3.2%;
   translate: -50% 50%;
   z-index: 6;
-  display: none;
+  opacity: 0.9;
 }
 
 /* Position de chaque roue, de gauche à droite. */
 .scene-4 .roue_machine_1_scene_4 {
-  left: 21.9%;
+  left: 22.83%;
 }
 
 .scene-4 .roue_machine_2_scene_4 {
-  left: 26.5%;
+  left: 27.23%;
 }
 
 .scene-4 .roue_machine_3_scene_4 {
-  left: 28.9%;
+  left: 29.60%;
 }
 
 .scene-4 .roue_machine_4_scene_4 {
-  left: 36.6%;
+  left: 37.09%;
 }
 
 .scene-4 .roue_machine_5_scene_4 {
-  left: 39.7%;
+  left: 40.1%;
 }
 
 .scene-4 .roue_machine_6_scene_4 {
-  left: 43%;
+  left: 43.3%;
 }
 
 .scene-4 .roue_machine_7_scene_4 {
-  left: 48.3%;
+  left: 48.4%;
 }
 
 .scene-4 .roue_machine_8_scene_4 {
-  left: 51.6%;
+  left: 51.5%;
 }
 
 .scene-4 .roue_machine_9_scene_4 {
-  left: 54.7%;
+  left: 54.5%;
 }
 
 .scene-4 .roue_machine_10_scene_4 {
-  left: 57.8%;
+  left: 57.58%;
 }
 
 .scene-4 .roue_machine_11_scene_4 {
-  left: 60.4%;
+  left: 60.14%;
 }
 
 .scene-4 .roue_machine_12_scene_4 {
-  left: 63.1%;
+  left: 62.65%;
 }
 
 .scene-4 .roue_machine_13_scene_4 {
-  left: 65.7%;
+  left: 65.15%;
 }
 
 .scene-4 .roue_machine_14_scene_4 {
-  left: 68.3%;
+  left: 67.69%;
 }
 
 /* Carte modale en haut à droite. */
@@ -331,32 +328,29 @@
 }
 
 /* Quatre images de rails côte à côte, chacun occupe 25% de la largeur de la scène. */
-.scene-5 .rails_metro_1_scene_5 {
+.scene-5 .rails_metro_1_scene_5,
+.scene-5 .rails_metro_2_scene_5,
+.scene-5 .rails_metro_3_scene_5,
+.scene-5 .rails_metro_4_scene_5 {
   bottom: 24.5%;
-  left: 0;
   width: 25%;
   z-index: 3;
+}
+
+.scene-5 .rails_metro_1_scene_5 {
+  left: 0;
 }
 
 .scene-5 .rails_metro_2_scene_5 {
-  bottom: 24.5%;
   left: 25%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-5 .rails_metro_3_scene_5 {
-  bottom: 24.5%;
   left: 50%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-5 .rails_metro_4_scene_5 {
-  bottom: 24.5%;
   left: 75%;
-  width: 25%;
-  z-index: 3;
 }
 
 /* Wagon MR-63 de la scène 5. Ce wagon est devant les rails. */
@@ -502,32 +496,29 @@
 }
 
 /* Quatre images de rails côte à côte, chacun occupe 25% de la largeur de la scène. */
-.scene-6 .rails_metro_1_scene_6 {
+.scene-6 .rails_metro_1_scene_6,
+.scene-6 .rails_metro_2_scene_6,
+.scene-6 .rails_metro_3_scene_6,
+.scene-6 .rails_metro_4_scene_6 {
   bottom: 24.5%;
-  left: 0;
   width: 25%;
   z-index: 3;
+}
+
+.scene-6 .rails_metro_1_scene_6 {
+  left: 0;
 }
 
 .scene-6 .rails_metro_2_scene_6 {
-  bottom: 24.5%;
   left: 25%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-6 .rails_metro_3_scene_6 {
-  bottom: 24.5%;
   left: 50%;
-  width: 25%;
-  z-index: 3;
 }
 
 .scene-6 .rails_metro_4_scene_6 {
-  bottom: 24.5%;
   left: 75%;
-  width: 25%;
-  z-index: 3;
 }
 
 /* Le wagon AZUR de la scène 6. Ce wagon est devant les rails. */
