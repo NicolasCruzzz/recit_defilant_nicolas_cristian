@@ -557,6 +557,11 @@
             "id": "petit_panorama_foret_scene_7",
             "src": "/assets/images/chapitre_3/scene_7/petit_panorama_foret_scene_7.webp",
             "alt": "Le petit panorama de la forêt de La Ronde de la scène 7"
+          },
+          {
+            "id": "sol_la_ronde_ouverture",
+            "src": "/assets/images/chapitre_3/scene_7/sol_la_ronde_ouverture.webp",
+            "alt": "Le sol de La Ronde à l'ouverture"
           }
         ],
         "modale": {
@@ -628,6 +633,11 @@
             "id": "grande_tour",
             "src": "/assets/images/chapitre_3/scene_8/grande_tour_scene_8.webp",
             "alt": "La grande tour de La Ronde"
+          },
+          {
+            "id": "sol_la_ronde_expansion",
+            "src": "/assets/images/chapitre_3/scene_8/sol_la_ronde_expansion.webp",
+            "alt": "Le sol de La Ronde à l'expansion"
           }
         ],
         "modale": {
@@ -679,6 +689,11 @@
             "id": "grand_panorama_foret_scene_9",
             "src": "/assets/images/chapitre_3/scene_9/grand_panorama_foret_scene_9.webp",
             "alt": "Le grand panorama de la forêt de La Ronde de la scène 9"
+          },
+          {
+            "id": "sol_la_ronde_actuelle",
+            "src": "/assets/images/chapitre_3/scene_9/sol_la_ronde_actuelle.webp",
+            "alt": "Le sol de La Ronde actuelle"
           }
         ],
         "modale": {
@@ -729,6 +744,11 @@
             "id": "grand_panorama_foret_automne_scene_10",
             "src": "/assets/images/chapitre_4/scene_10/grand_panorama_foret_automne_scene_10.webp",
             "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 10"
+          },
+          {
+            "id": "sol_biosphere_chantier",
+            "src": "/assets/images/chapitre_4/scene_10/sol_biosphere_chantier.webp",
+            "alt": "Le sol de la biosphère en chantier de la ville de Montréal"
           }
         ],
         "modale": {
@@ -770,6 +790,11 @@
             "id": "grand_panorama_foret_automne_scene_11",
             "src": "/assets/images/chapitre_4/scene_11/grand_panorama_foret_automne_scene_11.webp",
             "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 11"
+          },
+          {
+            "id": "sol_biosphere_incendie",
+            "src": "/assets/images/chapitre_4/scene_11/sol_biosphere_incendie.webp",
+            "alt": "Le sol de la biosphère en incendie de la ville de Montréal"
           }
         ],
         "modale": {
@@ -816,6 +841,11 @@
             "id": "grand_panorama_foret_automne_scene_12",
             "src": "/assets/images/chapitre_4/scene_12/grand_panorama_foret_automne_scene_12.webp",
             "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 12"
+          },
+          {
+            "id": "sol_biosphere_actuelle",
+            "src": "/assets/images/chapitre_4/scene_12/sol_biosphere_actuelle.webp",
+            "alt": "Le sol de la biosphère actuelle de la ville de Montréal"
           }
         ],
         "modale": {
@@ -871,6 +901,11 @@
             "id": "grand_panorama_foret_scene_13",
             "src": "/assets/images/chapitre_5/scene_13/grand_panorama_foret_scene_13.webp",
             "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 13"
+          },
+          {
+            "id": "sol_stade_chantier",
+            "src": "/assets/images/chapitre_5/scene_13/sol_stade_chantier.webp",
+            "alt": "Le sol du stade en chantier de la ville de Montréal"
           }
         ],
         "modale": {
@@ -912,6 +947,11 @@
             "id": "grand_panorama_foret_scene_14",
             "src": "/assets/images/chapitre_5/scene_14/grand_panorama_foret_scene_14.webp",
             "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 14"
+          },
+          {
+            "id": "sol_stade_inauguration",
+            "src": "/assets/images/chapitre_5/scene_14/sol_stade_inauguration.webp",
+            "alt": "Le sol du stade à l'inauguration de la ville de Montréal"
           }
         ],
         "modale": {
@@ -958,6 +998,11 @@
             "id": "grand_panorama_foret_scene_15",
             "src": "/assets/images/chapitre_5/scene_15/grand_panorama_foret_scene_15.webp",
             "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 15"
+          },
+          {
+            "id": "sol_stade_actuel",
+            "src": "/assets/images/chapitre_5/scene_15/sol_stade_actuel.webp",
+            "alt": "Le sol du stade actuel de la ville de Montréal"
           }
         ],
         "modale": {
@@ -1008,6 +1053,11 @@
             "id": "chantier_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_16/chantier_le_1000_de_la_gauchetiere_scene_16.webp",
             "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_construction",
+            "src": "/assets/images/chapitre_6/scene_16/sol_le_1000_construction.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière en construction"
           }
         ],
         "modale": {
@@ -1049,6 +1099,11 @@
             "id": "inauguration_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
             "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_inauguration",
+            "src": "/assets/images/chapitre_6/scene_17/sol_le_1000_inauguration.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière à l'inauguration"
           }
         ],
         "modale": {
@@ -1090,6 +1145,11 @@
             "id": "actuel_le_1000_de_la_gauchetiere",
             "src": "/assets/images/chapitre_6/scene_18/actuel_le_1000_de_la_gauchetiere_scene_18.webp",
             "alt": "L'actuel édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_actuel",
+            "src": "/assets/images/chapitre_6/scene_18/sol_le_1000_actuel.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière à l'actuel"
           }
         ],
         "modale": {
