@@ -4,16 +4,40 @@
 
 /* SCÈNE 7 | L'OUVERTURE FESTIVE */
 
-
+/* Carte Modale de la scène 7 */
+.scene-7 .carte-texte {
+  position: absolute;
+  right: 4%;
+  bottom: 7%;
+  width: 44%;
+  max-width: 640px;
+  z-index: 2;
+}
 
 
 /* SCÈNE 8 | L'ARRIVÉE DES MANÈGES GÉANTS */
 
-
-
+/* Carte Modale de la scène 8 */
+.scene-8 .carte-texte {
+  position: absolute;
+  left: 4%;
+  bottom: 7%;
+  width: 44%;
+  max-width: 640px;
+  z-index: 2;
+}
 
 /* SCÈNE 9 | LES NOUVEAUX MANÈGES D'AUJOURD'HUI */
 
+/* Carte Modale de la scène 9 */
+.scene-9 .carte-texte {
+  position: absolute;
+  right: 4%;
+  bottom: 7%;
+  width: 44%;
+  max-width: 640px;
+  z-index: 2;
+}
 
 
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
