@@ -6,6 +6,7 @@
 
 /* La scène 4 remplit l'écran et coupe les images qui dépassent. */
 .scene-4 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -250,6 +251,7 @@
 
 /* La scène 5 remplit l'écran (hauteur de l'ordinateur). Je mets un overflow: hidden pour éviter les débordements. */
 .scene-5 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -414,6 +416,7 @@
 
 /* La scène 6 remplit l'écran (hauteur de l'ordinateur), et coupe les images qui dépassent. */
 .scene-6 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;

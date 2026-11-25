@@ -6,6 +6,7 @@
 
 /* La scène 1 remplit l'écran de l'ordinateur. */
 .scene-1 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -96,6 +97,7 @@
 
 /* La scène 2 remplit l'écran de l'ordinateur. */
 .scene-2 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -184,6 +186,7 @@
 
 /* La scène 3 remplit l'écran de l'ordinateur. */
 .scene-3 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
