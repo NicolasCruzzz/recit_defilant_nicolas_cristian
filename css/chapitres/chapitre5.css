@@ -47,7 +47,7 @@
   z-index: 4;
 }
 
-/* Stade olympique en construction de la scène 13. */
+/* Stade olympique en construction de la scène 13. Masqué en attendant. */
 .scene-13 .construction_couleur_stade_olympique {
   width: auto;
   height: 60%;
@@ -256,7 +256,7 @@
   z-index: 4;
 }
 
-/* Stade olympique en construction de la scène 15. */
+/* Stade olympique en construction de la scène 15. Masqué en attendant.*/
 .scene-15 .actuel_stade_olympique {
   width: auto;
   height: 60%;

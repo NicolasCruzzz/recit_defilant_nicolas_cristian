@@ -146,7 +146,7 @@
   z-index: 5;
 }
 
-/* Les 14 roues ont la même taille et sont à la même hauteur. Sauf les roues 4 à 9 */
+/* Les 14 roues ont la même taille et sont à la même hauteur. Sauf les roues 4 à 9. */
 .scene-4 .roue_machine_1_scene_4,
 .scene-4 .roue_machine_2_scene_4,
 .scene-4 .roue_machine_3_scene_4,

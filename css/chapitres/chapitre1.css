@@ -29,7 +29,7 @@
   height: auto;
 }
 
-/* Montagne du Mont-Royal de la scène 1 */
+/* Montagne du Mont-Royal de la scène 1. */
 .scene-1 .montagne_mont_royal_scene_1 {
   width: 120%;
   left: 50%;
@@ -38,7 +38,7 @@
   z-index: 1;
 }
 
-/* Petite chapelle de la scène 1 */
+/* Petite chapelle de la scène 1. */
 .scene-1 .petite_chapelle {
   width: auto;
   height: 50%;
@@ -48,7 +48,7 @@
   z-index: 2;
 }
 
-/* Ensemble des nuages de la scène 1 */
+/* Ensemble des nuages de la scène 1. */
 
 /* Nuage 1 de la scène 1. */
 .scene-1 .nuage_1_scene_1 {
@@ -82,7 +82,7 @@
   z-index: 3;
 }
 
-/* Carte Modale de la scène 1 */
+/* Carte Modale de la scène 1. */
 .scene-1 .carte-texte {
   position: absolute;
   left: 4%;
@@ -128,7 +128,7 @@
   z-index: 1;
 }
 
-/* Chantier de l'oratoire de la scène 2 */
+/* Chantier de l'oratoire de la scène 2. */
 .scene-2 .chantier_oratoire {
   width: auto;
   height: 50%;
@@ -170,7 +170,7 @@
   z-index: 3;
 }
 
-/* Carte Modale de la scène 2 */
+/* Carte Modale de la scène 2. */
 .scene-2 .carte-texte {
   position: absolute;
   right: 4%;
@@ -216,9 +216,8 @@
   z-index: 1;
 }
 
-/* Oratoire actuel et sa version illuminée, les images ont les mêmes dimensions et même position. */
-.scene-3 .actuel_oratoire,
-.scene-3 .actuel_oratoire_illuminee {
+/* Oratoire actuel de la scène 3. */
+.scene-3 .actuel_oratoire {
   width: auto;
   height: 50%;
   left: 50%;
@@ -227,9 +226,15 @@
   z-index: 2;
 }
 
-/* Version illuminée masquée en attendant la suite (les animations). */
+/* Oratoire actuel illuminé de la scène 3. Masqué en attendant. */
 .scene-3 .actuel_oratoire_illuminee {
-  visibility: hidden;
+  width: auto;
+  height: 50%;
+  left: 50%;
+  bottom: 45%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: none;
 }
 
 /* Nuage 1 de la scène 3. */
