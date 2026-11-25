@@ -8,7 +8,7 @@
   padding: 30px;
   border-radius: 15px;
   background-color: var(--fond-modale);
-  font-family: 'Raleway', sans-serif;
+  font-family: "Raleway", sans-serif;
 }
 
 /* Titre */
@@ -37,4 +37,34 @@
   font-size: 16px;
   font-weight: 400;
   line-height: 1.5;
+  text-align: justify;
+}
+
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Toutes les cartes de scène passent en haut, avec des marges égales. */
+  #app .scene .carte-texte {
+    position: absolute;
+    top: 3%;
+    bottom: auto;
+    left: 6%;
+    right: 6%;
+    width: auto;
+    max-width: none;
+    padding: 20px;
+    transform: none;
+  }
+
+  #app .scene .carte-titre {
+    font-size: 18px;
+  }
+
+  #app .scene .carte-sous-titre {
+    font-size: 16px;
+  }
+
+  #app .scene .carte-description {
+    font-size: 14px;
+  }
 }

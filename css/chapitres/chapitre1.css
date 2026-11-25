@@ -6,10 +6,11 @@
 
 /* La scène 1 remplit l'écran de l'ordinateur. */
 .scene-1 {
-    height: 100vh;
-    height: 100svh;
-    min-height: 0;
-    overflow: hidden;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
 }
 
 /* Le conteneur des illustrations remplit la scène 1. */
@@ -29,7 +30,7 @@
   height: auto;
 }
 
-/* Montagne du Mont-Royal de la scène 1 */
+/* Montagne du Mont-Royal de la scène 1. */
 .scene-1 .montagne_mont_royal_scene_1 {
   width: 120%;
   left: 50%;
@@ -38,7 +39,7 @@
   z-index: 1;
 }
 
-/* Petite chapelle de la scène 1 */
+/* Petite chapelle de la scène 1. */
 .scene-1 .petite_chapelle {
   width: auto;
   height: 50%;
@@ -48,7 +49,7 @@
   z-index: 2;
 }
 
-/* Ensemble des nuages de la scène 1 */
+/* Ensemble des nuages de la scène 1. */
 
 /* Nuage 1 de la scène 1. */
 .scene-1 .nuage_1_scene_1 {
@@ -82,7 +83,7 @@
   z-index: 3;
 }
 
-/* Carte Modale de la scène 1 */
+/* Carte Modale de la scène 1. */
 .scene-1 .carte-texte {
   position: absolute;
   left: 4%;
@@ -96,6 +97,7 @@
 
 /* La scène 2 remplit l'écran de l'ordinateur. */
 .scene-2 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -128,7 +130,7 @@
   z-index: 1;
 }
 
-/* Chantier de l'oratoire de la scène 2 */
+/* Chantier de l'oratoire de la scène 2. */
 .scene-2 .chantier_oratoire {
   width: auto;
   height: 50%;
@@ -170,7 +172,7 @@
   z-index: 3;
 }
 
-/* Carte Modale de la scène 2 */
+/* Carte Modale de la scène 2. */
 .scene-2 .carte-texte {
   position: absolute;
   right: 4%;
@@ -184,6 +186,7 @@
 
 /* La scène 3 remplit l'écran de l'ordinateur. */
 .scene-3 {
+  width: 100%;
   height: 100vh;
   height: 100svh;
   min-height: 0;
@@ -216,8 +219,7 @@
   z-index: 1;
 }
 
-/* Oratoire actuel et sa version illuminée, les images ont les mêmes dimensions et même position. */
-.scene-3 .actuel_oratoire,
+/* Oratoire actuel illuminé de la scène 3. Masqué en attendant. */
 .scene-3 .actuel_oratoire_illuminee {
   width: auto;
   height: 50%;
@@ -225,11 +227,17 @@
   bottom: 45%;
   transform: translateX(-50%);
   z-index: 2;
+  display: none;
 }
 
-/* Version illuminée masquée en attendant la suite (les animations). */
-.scene-3 .actuel_oratoire_illuminee {
-  visibility: hidden;
+/* Oratoire actuel de la scène 3. */
+.scene-3 .actuel_oratoire {
+  width: auto;
+  height: 50%;
+  left: 50%;
+  bottom: 45%;
+  transform: translateX(-50%);
+  z-index: 2;
 }
 
 /* Nuage 1 de la scène 3. */
@@ -276,10 +284,158 @@
 
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
 @media (max-width: 834px) {
-    
 }
 
-/* FORMAT MOBILE - RESPONSIVE 375 x 782 */
-@media (max-width: 375px) {
-    
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  
+  /* SCENE 1 | LA PETITE CHAPELLE */
+
+  /* Montagne du Mont-Royal de la scène 1. */
+  .scene-1 .montagne_mont_royal_scene_1 {
+    width: 100%;
+    height: 27%;
+    bottom: -8%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.8);
+    transform-origin: center bottom;
+  }
+
+  /* Petite chapelle de la scène 1. */
+  .scene-1 .petite_chapelle {
+    height: 25%;
+    bottom: 27%;
+  }
+
+  /* Ensemble des nuages de la scène 1. */
+
+  /* Nuage 1 de la scène 1. */
+  .scene-1 .nuage_1_scene_1 {
+    width: 27%;
+    left: 7%;
+    top: 32%;
+  }
+
+  /* Nuage 2 de la scène 1. */
+  .scene-1 .nuage_2_scene_1 {
+    width: 28%;
+    left: 21%;
+    top: 46%;
+  }
+
+  /* Nuage 3 de la scène 1. */
+  .scene-1 .nuage_3_scene_1 {
+    width: 27%;
+    left: 51%;
+    top: 31%;
+  }
+
+  /* Nuage 4 de la scène 1. */
+  .scene-1 .nuage_4_scene_1 {
+    width: 20%;
+    right: 11%;
+    top: 45%;
+  }
+
+  /* SCENE 2 | CHANTIER DE L'ORATOIRE ST-JOSEPH */
+
+  /* Montagne du Mont-Royal de la scène 2. */
+  .scene-2 .montagne_mont_royal_scene_2 {
+    width: 100%;
+    height: 27%;
+    bottom: -8%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.8);
+    transform-origin: center bottom;
+  }
+
+  /* Chantier de l'oratoire de la scène 2. */
+  .scene-2 .chantier_oratoire {
+    height: 25%;
+    bottom: 27%;
+    left: 49.5%;
+  }
+
+  /* Ensemble des nuages de la scène 2. */
+
+  /* Nuage 1 de la scène 2. */
+  .scene-2 .nuage_1_scene_2 {
+    width: 27%;
+    left: 7%;
+    top: 32%;
+  }
+
+  /* Nuage 2 de la scène 2. */
+  .scene-2 .nuage_2_scene_2 {
+    width: 28%;
+    left: 21%;
+    top: 46%;
+  }
+
+  /* Nuage 3 de la scène 2. */
+  .scene-2 .nuage_3_scene_2 {
+    width: 27%;
+    left: 51%;
+    top: 31%;
+  }
+
+  /* Nuage 4 de la scène 2. */
+  .scene-2 .nuage_4_scene_2 {
+    width: 20%;
+    right: 11%;
+    top: 45%;
+  }
+
+  /* SCENE 3 | ACTUEL ORATOIRE ST-JOSEPH */
+
+  /* Montagne du Mont-Royal de la scène 3. */
+  .scene-3 .montagne_mont_royal_scene_3 {
+    width: 100%;
+    height: 27%;
+    bottom: -8%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.8);
+    transform-origin: center bottom;
+  }
+
+  /* Oratoire actuel de la scène 3. */
+  .scene-3 .actuel_oratoire {
+    height: 25%;
+    bottom: 27.2%;
+    left: 49.5%;
+  }
+
+  /* Ensemble des nuages de la scène 3. */
+
+  /* Nuage 1 de la scène 3. */
+  .scene-3 .nuage_1_scene_3 {
+    width: 27%;
+    left: 7%;
+    top: 32%;
+  }
+
+  /* Nuage 2 de la scène 3. */
+  .scene-3 .nuage_2_scene_3 {
+    width: 28%;
+    left: 21%;
+    top: 46%;
+  }
+
+  /* Nuage 3 de la scène 3. */
+  .scene-3 .nuage_3_scene_3 {
+    width: 27%;
+    left: 51%;
+    top: 31%;
+  }
+
+  /* Nuage 4 de la scène 3. */
+  .scene-3 .nuage_4_scene_3 {
+    width: 20%;
+    right: 11%;
+    top: 45%;
+  }
 }
