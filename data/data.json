@@ -698,7 +698,7 @@
         ],
         "modale": {
           "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
-          "sousTitre": "Scène 09 : Les nouvelles manèges d'aujourd'hui",
+          "sousTitre": "Scène 09 : Les nouveaux manèges d'aujourd'hui",
           "description": "Aujourd'hui, le parc propose des attractions extrêmes de calibre mondial. Des manèges colossaux comme le Goliath et le Titan dominent désormais le ciel. Ces impressionnantes structures modernes propulsent l'expérience des visiteurs vers de nouveaux sommets."
         }
       }
@@ -709,7 +709,7 @@
     "id": "biosphere_de_mtl_chapitre_4",
     "numero": 4,
     "responsable": "Nicolas",
-    "titre": "L’Oratoire Saint-Joseph",
+    "titre": "La biosphère de Montréal",
     "scenes": [
       {
         "id": "contenu_scene_10",
@@ -753,7 +753,7 @@
         ],
         "modale": {
           "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
-          "sousTitre": "Scène 10 : L'assamblage de la structure",
+          "sousTitre": "Scène 10 : L'assemblage de la structure",
           "description": "Conçue pour l'Expo 67, la Biosphère a nécessité l'assemblage minutieux d'un immense dôme géodésique en acier. Ce chantier audacieux a représenté un véritable défi d'ingénierie pour l'époque. La structure novatrice est rapidement devenue un symbole architectural marquant de Montréal."
         }
       },
@@ -888,14 +888,14 @@
             "alt": "Le nuage 4 de la scène 13"
           },
           {
-            "id": "chantier_gris_stade_olympique",
-            "src": "/assets/images/chapitre_5/scene_13/chantier_gris_stade_olympique_scene_13.webp",
-            "alt": "Le chantier gris du stade olympique de Montréal"
+            "id": "construction_grise_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_13/construction_grise_stade_olympique_scene_13.webp",
+            "alt": "La construction gris du stade olympique de Montréal"
           },
           {
-            "id": "chantier_couleur_stade_olympique",
-            "src": "/assets/images/chapitre_5/scene_13/chantier_couleur_stade_olympique_scene_13.webp",
-            "alt": "Le chantier en couleur du stade olympique de Montréal"
+            "id": "construction_couleur_stade_olympique",
+            "src": "/assets/images/chapitre_5/scene_13/construction_couleur_stade_olympique_scene_13.webp",
+            "alt": "La contruction en couleur du stade olympique de Montréal"
           },
           {
             "id": "grand_panorama_foret_scene_13",
@@ -903,9 +903,9 @@
             "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 13"
           },
           {
-            "id": "sol_stade_chantier",
-            "src": "/assets/images/chapitre_5/scene_13/sol_stade_chantier.webp",
-            "alt": "Le sol du stade en chantier de la ville de Montréal"
+            "id": "sol_stade_construction",
+            "src": "/assets/images/chapitre_5/scene_13/sol_stade_construction.webp",
+            "alt": "Le sol du stade en construction de la ville de Montréal"
           }
         ],
         "modale": {
@@ -1062,7 +1062,7 @@
         ],
         "modale": {
           "titre": "CHAPITRE 06 | LE 1000",
-          "sousTitre": "Scène 16 :La construction de l'édifice",
+          "sousTitre": "Scène 16 : La construction de l'édifice",
           "description": "Érigé au début des années 1990, le 1000 de La Gauchetière a redessiné le ciel du centre-ville. Sa construction a repoussé les limites pour atteindre la hauteur maximale permise par le mont Royal. Ce chantier colossal a ainsi donné naissance au plus haut gratte-ciel de la métropole."
         }
       },
