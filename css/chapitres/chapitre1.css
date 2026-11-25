@@ -216,16 +216,6 @@
   z-index: 1;
 }
 
-/* Oratoire actuel de la scène 3. */
-.scene-3 .actuel_oratoire {
-  width: auto;
-  height: 50%;
-  left: 50%;
-  bottom: 45%;
-  transform: translateX(-50%);
-  z-index: 2;
-}
-
 /* Oratoire actuel illuminé de la scène 3. Masqué en attendant. */
 .scene-3 .actuel_oratoire_illuminee {
   width: auto;
@@ -235,6 +225,16 @@
   transform: translateX(-50%);
   z-index: 2;
   display: none;
+}
+
+/* Oratoire actuel de la scène 3. */
+.scene-3 .actuel_oratoire {
+  width: auto;
+  height: 50%;
+  left: 50%;
+  bottom: 45%;
+  transform: translateX(-50%);
+  z-index: 2;
 }
 
 /* Nuage 1 de la scène 3. */
