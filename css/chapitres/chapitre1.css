@@ -798,6 +798,185 @@
   }
 }
 
+/* SCENE 3 (ANIMATIONS AU DÉFILEMENT)| L'ACTUEL ORATOIRE */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
+
+/* Le décor part agrandi et revient à sa taille normale. */
+@keyframes dezoom-actuel-oratoire {
+  from {
+    transform: scale(var(--zoom-depart));
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Les nuages partent agrandis et reprennent leur place. */
+@keyframes ecarter-nuages-actuel-oratoire {
+  from {
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+
+  to {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* La carte arrive de la gauche après le dézoom et devient visible. */
+@keyframes entree-carte-actuel-oratoire {
+  from {
+    transform: translateX(-100vw);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* J'active le bloc si le navigateur prend en charge l'animation au défilement. */
+@supports (animation-timeline: view()) and
+  (animation-range: contain 0% contain 100%) {
+  /* La scène reste fixe si l'utilisateur préfère réduire les mouvements. */
+  @media (prefers-reduced-motion: no-preference) {
+    /* La scène donne l'espace pour défiler et crée la timeline. */
+    .scene-3 {
+      /* Je donne trois hauteurs d'écran à la scène pour laisser défiler. */
+      height: 300dvh;
+      /* Je coupe ce qui dépasse pour que le décor puisse rester collé. */
+      overflow: clip;
+      /* Les animations suivent le défilement de cette scène. */
+      view-timeline-name: --scene-actuel-oratoire;
+
+      /* Une seule case pour superposer les éléments. */
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+
+      /* Zoom de départ et position verticale de son centre. */
+      --zoom-depart: 1.85;
+      --centre-actuel-oratoire-y: 31%;
+    }
+
+    /* Je place le fond, le décor et la carte dans la même case. */
+    .scene-3 > * {
+      grid-area: 1 / 1;
+    }
+
+    /* Le fond et le décor restent collés en haut pendant le défilement. */
+    .scene-3 > :not(.carte-texte) {
+      position: sticky;
+      inset: 0 auto auto 0;
+      align-self: start;
+      width: 100%;
+      height: 100dvh;
+    }
+
+    /* Le décor dézoome autour de l'actuel oratoire jusqu'à 69 %. */
+    .scene-3 > .scene-illustration {
+      transform-origin: 50% var(--centre-actuel-oratoire-y);
+      animation: dezoom-actuel-oratoire linear both;
+      animation-timeline: --scene-actuel-oratoire;
+      animation-range: contain 0% contain 69%;
+    }
+
+    /* Les quatre nuages bougent en même temps que le dézoom. */
+    .scene-3 .nuage_1_scene_3,
+    .scene-3 .nuage_2_scene_3,
+    .scene-3 .nuage_3_scene_3,
+    .scene-3 .nuage_4_scene_3 {
+      animation: ecarter-nuages-actuel-oratoire linear both;
+      animation-timeline: --scene-actuel-oratoire;
+      animation-range: contain 0% contain 69%;
+    }
+
+    /* Je règle le départ (position et taille) de chaque nuage autour de l'actuel oratoire. */
+    .scene-3 .nuage_1_scene_3 {
+      --nuage-x: calc(36vw - 9.2dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.1;
+    }
+
+    .scene-3 .nuage_2_scene_3 {
+      --nuage-x: calc(24.5vw - 6.3dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    .scene-3 .nuage_3_scene_3 {
+      --nuage-x: calc(-21vw + 9.2dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    .scene-3 .nuage_4_scene_3 {
+      --nuage-x: calc(-34vw + 6.3dvh);
+      --nuage-y: calc(11dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    /* La carte entre à partir de 77 % et se place en bas à gauche après le dézoom. */
+    #app #contenu_scene_3 > .carte-texte {
+      position: sticky;
+      inset: auto auto 7dvh 4%;
+      align-self: end;
+      justify-self: start;
+      margin: 0 0 7dvh 4%;
+      animation: entree-carte-actuel-oratoire linear both;
+      animation-timeline: --scene-actuel-oratoire;
+      animation-range: contain 77% contain 100%;
+    }
+
+    /* SCENE 3 (ANIMATIONS AU DÉFILEMENT)| L'ACTUEL ORATOIRE */
+    /* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+    @media (max-width: 440px) {
+      /* Sur mobile, le zoom part de plus près et son centre est plus bas. */
+      .scene-3 {
+        --zoom-depart: 2.21;
+        --centre-actuel-oratoire-y: 60%;
+      }
+
+      /* Je règle le départ du nuage 1, 2, 3 et 4 pour le format mobile. */
+
+      .scene-3 .nuage_1_scene_3 {
+        --nuage-x: calc(29.5vw - 4.6dvh);
+        --nuage-y: calc(27.7dvh - 50%);
+        --nuage-taille: 2.5;
+      }
+
+      .scene-3 .nuage_2_scene_3 {
+        --nuage-x: calc(15vw - 3.1dvh);
+        --nuage-y: calc(23.5dvh - 50%);
+        --nuage-taille: 2.6;
+      }
+
+      .scene-3 .nuage_3_scene_3 {
+        --nuage-x: calc(-14.5vw + 4.6dvh);
+        --nuage-y: calc(27.4dvh - 50%);
+        --nuage-taille: 2.8;
+      }
+
+      .scene-3 .nuage_4_scene_3 {
+        --nuage-x: calc(-27.5vw + 3.1dvh);
+        --nuage-y: calc(20.9dvh - 50%);
+        --nuage-taille: 2.5;
+      }
+
+      /* Sur mobile, la carte se place en haut avec 6 % de chaque côté. */
+      #app #contenu_scene_3 > .carte-texte {
+        inset: 3dvh auto auto 6%;
+        align-self: start;
+        width: 88%;
+        margin: 3dvh 0 0 6%;
+      }
+    }
+  }
+}
+
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
 /* Je ne fais pas de format tablette pour l'instant, car je n'ai pas encore testé le site sur un iPad. Je vais d'abord m'assurer que le site fonctionne bien sur ordinateur et mobile.
 @media (max-width: 834px) {
