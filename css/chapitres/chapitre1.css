@@ -186,7 +186,6 @@
 /* J'active le bloc si le navigateur prend en charge l'animation au défilement. */
 @supports (animation-timeline: view()) and
   (animation-range: contain 0% contain 100%) {
-  
   /* La scène reste fixe si l'utilisateur préfère réduire les mouvements. */
   @media (prefers-reduced-motion: no-preference) {
     /* La scène donne l'espace pour défiler et crée la timeline. */
@@ -281,15 +280,13 @@
     /* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
 
     @media (max-width: 440px) {
-
       /* Sur mobile, le zoom part de plus près et son centre est plus bas. */
       .scene-1 {
         --zoom-depart: 2.21;
         --centre-petite-chapelle-y: 60%;
       }
 
-      /* Je règle le départ du nuage 1, 2, 3 et 4 pour le format mobile. */
-
+      /* J'ajuste le départ des nuages pour le format mobile. */
       .scene-1 .nuage_1_scene_1 {
         --nuage-x: calc(29.5vw - 4.6dvh);
         --nuage-y: calc(27.7dvh - 50%);
@@ -314,7 +311,7 @@
         --nuage-taille: 2.5;
       }
 
-       /* Sur mobile, la carte se place en haut avec 6 % de chaque côté. */
+      /* Sur mobile, la carte se place en haut avec 6 % de chaque côté. */
       #app #contenu_scene_1 > .carte-texte {
         inset: 3dvh auto auto 6%;
         align-self: start;
@@ -419,7 +416,6 @@
 /* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
 
 @media (max-width: 440px) {
-
   /* Montagne du Mont-Royal de la scène 2. */
   .scene-2 .montagne_mont_royal_scene_2 {
     width: 100%;
@@ -466,6 +462,185 @@
     width: 20%;
     right: 11%;
     top: 45%;
+  }
+}
+
+/* SCENE 2 (ANIMATIONS AU DÉFILEMENT) | LE CHANTIER DE L'ORATOIRE */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
+
+/* Le décor part agrandi et revient à sa taille normale. */
+@keyframes dezoom-chantier-oratoire {
+  from {
+    transform: scale(var(--zoom-depart));
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Les nuages partent agrandis et reprennent leur place. */
+@keyframes ecarter-nuages-chantier-oratoire {
+  from {
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+
+  to {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* La carte glisse de la droite et devient visible. */
+@keyframes entree-carte-chantier-oratoire {
+  from {
+    transform: translateX(100vw);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* J'active le bloc si le navigateur prend en charge l'animation au défilement. */
+@supports (animation-timeline: view()) and
+  (animation-range: contain 0% contain 100%) {
+  /* La scène reste fixe si l'utilisateur préfère réduire les mouvements. */
+  @media (prefers-reduced-motion: no-preference) {
+    /* La scène donne l'espace pour défiler et crée la timeline. */
+    .scene-2 {
+      /* Je donne trois hauteurs d'écran à la scène pour laisser défiler. */
+      height: 300dvh;
+      /* Je coupe ce qui dépasse pour que le décor puisse rester collé. */
+      overflow: clip;
+      /* Les animations suivent le défilement de cette scène. */
+      view-timeline-name: --scene-chantier-oratoire;
+
+       /* Une seule case pour superposer les éléments. */
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+
+      /* Zoom de départ et position verticale de son centre. */
+      --zoom-depart: 1.85;
+      --centre-chantier-oratoire-y: 31%;
+    }
+
+    /* Je place le fond, le décor et la carte dans la même case. */
+    .scene-2 > * {
+      grid-area: 1 / 1;
+    }
+
+    /* Le fond et le décor restent collés en haut pendant le défilement. */
+    .scene-2 > :not(.carte-texte) {
+      position: sticky;
+      inset: 0 auto auto 0;
+      align-self: start;
+      width: 100%;
+      height: 100dvh;
+    }
+
+    /* Le décor dézoome autour de la petite chapelle jusqu'à 69 %. */
+    .scene-2 > .scene-illustration {
+      transform-origin: 50% var(--centre-chantier-oratoire-y);
+      animation: dezoom-chantier-oratoire linear both;
+      animation-timeline: --scene-chantier-oratoire;
+      animation-range: contain 0% contain 69%;
+    }
+
+    /* Les quatre nuages bougent en même temps que le dézoom. */
+    .scene-2 .nuage_1_scene_2,
+    .scene-2 .nuage_2_scene_2,
+    .scene-2 .nuage_3_scene_2,
+    .scene-2 .nuage_4_scene_2 {
+      animation: ecarter-nuages-chantier-oratoire linear both;
+      animation-timeline: --scene-chantier-oratoire;
+      animation-range: contain 0% contain 69%;
+    }
+
+    /* Je règle le départ (position et taille) de chaque nuage autour du chantier de l'Oratoire. */
+    .scene-2 .nuage_1_scene_2 {
+      --nuage-x: calc(36vw - 9.2dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.1;
+    }
+
+    .scene-2 .nuage_2_scene_2 {
+      --nuage-x: calc(24.5vw - 6.3dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    .scene-2 .nuage_3_scene_2 {
+      --nuage-x: calc(-21vw + 9.2dvh);
+      --nuage-y: calc(18dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    .scene-2 .nuage_4_scene_2 {
+      --nuage-x: calc(-34vw + 6.3dvh);
+      --nuage-y: calc(11dvh - 50%);
+      --nuage-taille: 2.2;
+    }
+
+    /* La carte entre à 77 % et s'arrête en bas à droite après le dézoom. */
+    #app #contenu_scene_2 > .carte-texte {
+      position: sticky;
+      inset: auto 4% 7dvh auto;
+      align-self: end;
+      justify-self: end;
+      margin: 0 4% 7dvh 0;
+      animation: entree-carte-chantier-oratoire linear both;
+      animation-timeline: --scene-chantier-oratoire;
+      animation-range: contain 77% contain 100%;
+    }
+
+    /* SCENE 2 (ANIMATIONS AU DÉFILEMENT) | LE CHANTIER DE L'ORATOIRE */
+    /* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+    @media (max-width: 440px) {
+      /* Sur mobile, le zoom part de plus près et son centre est plus bas. */
+      .scene-2 {
+        --zoom-depart: 2.21;
+        --centre-chantier-oratoire-y: 60%;
+      }
+
+      /* J'ajuste le départ des nuages pour le format mobile. */
+      .scene-2 .nuage_1_scene_2 {
+        --nuage-x: calc(29.5vw - 4.6dvh);
+        --nuage-y: calc(27.7dvh - 50%);
+        --nuage-taille: 2.5;
+      }
+
+      .scene-2 .nuage_2_scene_2 {
+        --nuage-x: calc(15vw - 3.1dvh);
+        --nuage-y: calc(23.5dvh - 50%);
+        --nuage-taille: 2.6;
+      }
+
+      .scene-2 .nuage_3_scene_2 {
+        --nuage-x: calc(-14.5vw + 4.6dvh);
+        --nuage-y: calc(27.4dvh - 50%);
+        --nuage-taille: 2.8;
+      }
+
+      .scene-2 .nuage_4_scene_2 {
+        --nuage-x: calc(-27.5vw + 3.1dvh);
+        --nuage-y: calc(20.9dvh - 50%);
+        --nuage-taille: 2.5;
+      }
+
+      /* La carte se place en haut avec 6 % de chaque côté. */
+      #app #contenu_scene_2 > .carte-texte {
+        inset: 3dvh auto auto 6%;
+        align-self: start;
+        justify-self: start;
+        width: 88%;
+        margin: 3dvh 0 0 6%;
+      }
+    }
   }
 }
 
@@ -574,7 +749,6 @@
 /* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
 
 @media (max-width: 440px) {
-
   /* Montagne du Mont-Royal de la scène 3. */
   .scene-3 .montagne_mont_royal_scene_3 {
     width: 100%;
