@@ -1,5 +1,5 @@
 // Responsable du chapitre 1 (js): Christian Mendoza
-
+/* Je garde ce code pour référence, mais je ne l'appelle plus pour l'instant dans main.js. J'essaie de faire le même résultat avec CSS au défilement.
 export async function animerChapitre1() {
   // Je cherche la scène 1 et je vérifie que GSAP est chargé.
   const scene = document.querySelector(".scene-1");
@@ -122,4 +122,4 @@ export async function animerChapitre1() {
       "+=0.35"
     );
   });
-}
+} */

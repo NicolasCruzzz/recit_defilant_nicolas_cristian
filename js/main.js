@@ -2,8 +2,10 @@
 
 // Importation de la carte modale.
 import CarteModale from "./composants/carte_modale.js";
+
+/*Je garde ce code de coté pour référence, mais je ne l'appelle plus pour l'instant dans main.js. J'essaie de faire le même résultat avec CSS au défilement.
 // Importation de la fonction d'animation du chapitre 1.
-import { animerChapitre1 } from "./chapitres/chapitre1.js";
+import { animerChapitre1 } from "./chapitres/chapitre1.js"; */
 
 // On importe les quatre fonds des scènes.
 import {
@@ -52,10 +54,11 @@ createApp({
     // On attend que Vue ait ajouté les scènes à la page.
     await this.$nextTick();
 
+    /*Je garde ce code pour référence, mais je ne l'appelle plus pour l'instant dans main.js. J'essaie de faire le même résultat avec CSS au défilement.
     // On enregistre ScrollTrigger avant de lancer le chapitre 1.
     if (window.gsap && window.ScrollTrigger) {
       window.gsap.registerPlugin(window.ScrollTrigger);
       await animerChapitre1();
-    }
+    }*/
   },
 }).mount("#app");
