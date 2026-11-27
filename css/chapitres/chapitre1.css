@@ -518,7 +518,7 @@
       /* Les animations suivent le défilement de cette scène. */
       view-timeline-name: --scene-chantier-oratoire;
 
-       /* Une seule case pour superposer les éléments. */
+      /* Une seule case pour superposer les éléments. */
       display: grid;
       grid-template-columns: 1fr;
       grid-template-rows: 1fr;
@@ -758,6 +758,13 @@
     object-position: center bottom;
     transform: translateX(-50%) scale(1.8);
     transform-origin: center bottom;
+  }
+
+  /* Oratoire actuel illuminé de la scène 3. Masqué en attendant. */
+  .scene-3 .actuel_oratoire_illuminee {
+    height: 25%;
+    bottom: 27.2%;
+    left: 49.5%;
   }
 
   /* Oratoire actuel de la scène 3. */
@@ -1042,28 +1049,38 @@
 
     /* Je réutilise le dézoom à l'envers de 71 % à 89 % pour revenir au plan rapproché. */
     #oratoire_chapitre_1 > :is(.scene-1, .scene-2) > .scene-illustration {
-      animation: var(--animation-zoom) linear both,
+      animation:
+        var(--animation-zoom) linear both,
         var(--animation-zoom) linear reverse forwards;
       animation-timeline: var(--timeline-scene), var(--timeline-scene);
-      animation-range: var(--plage-dezoom), contain 71% contain 89%;
+      animation-range:
+        var(--plage-dezoom),
+        contain 71% contain 89%;
     }
 
     /* Les nuages s'écartent puis se referment pendant le retour du zoom. */
     #oratoire_chapitre_1 > :is(.scene-1, .scene-2) img[class*="nuage_"] {
-      animation: var(--animation-nuages) linear both,
+      animation:
+        var(--animation-nuages) linear both,
         var(--animation-nuages) linear reverse forwards;
       animation-timeline: var(--timeline-scene), var(--timeline-scene);
-      animation-range: var(--plage-dezoom), contain 71% contain 89%;
+      animation-range:
+        var(--plage-dezoom),
+        contain 71% contain 89%;
     }
 
     /* Les cartes ressortent par leur côté d'entrée de 65 % à 70 % avant le zoom. */
-    #app #oratoire_chapitre_1
+    #app
+      #oratoire_chapitre_1
       > :is(#contenu_scene_1, #contenu_scene_2)
       > .carte-texte {
-      animation: var(--animation-carte) linear both,
+      animation:
+        var(--animation-carte) linear both,
         var(--animation-carte) linear reverse forwards;
       animation-timeline: var(--timeline-scene), var(--timeline-scene);
-      animation-range: var(--plage-carte), contain 65% contain 70%;
+      animation-range:
+        var(--plage-carte),
+        contain 65% contain 70%;
     }
 
     /* La scène 3 reprend ses animations après le deuxième fondu. */
