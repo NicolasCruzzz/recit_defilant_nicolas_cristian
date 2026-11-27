@@ -1,8 +1,7 @@
 /* Responsable du chapitre 5 (css): Christian Mendoza */
 
+/* SCÈNE 13 (POSITIONNEMENT DES ÉLÉMENTS) | LA CONSTRUCTION DU STADE */
 /* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
-
-/* SCÈNE 13 | LA CONSTRUCTION DU STADE */
 
 /* La scène 13 remplit l'écran et coupe les images qui dépassent. */
 .scene-13 {
@@ -113,7 +112,77 @@
   z-index: 5;
 }
 
-/* SCÈNE 14 | LA INAUGURATION DU STADE */
+/* SCÈNE 13 (POSITIONNEMENT DES ÉLÉMENTS) | LA CONSTRUCTION DU STADE */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Sol du stade en construction de la scène 13. */
+  .scene-13 .sol_stade_construction {
+    width: 100%;
+    height: 27%;
+    bottom: -8%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.8);
+    transform-origin: center bottom;
+  }
+
+  /* Grand panorama de la forêt de la scène 13. */
+  .scene-13 .grand_panorama_foret_scene_13 {
+    width: 100%;
+    height: 27%;
+    bottom: -6.1%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.4);
+    transform-origin: center bottom;
+  }
+
+  /* Stade olympique en construction de la scène 13. Masqué en attendant. */
+  .scene-13 .construction_couleur_stade_olympique {
+    height: 25%;
+    bottom: 28.95%;
+  }
+
+  /* Stade olympique en construction grise de la scène 13. */
+  .scene-13 .construction_grise_stade_olympique {
+    height: 25%;
+    bottom: 28.95%;
+  }
+
+  /* Ensemble des nuages de la scène 13. */
+
+  /* Nuage 1 de la scène 13. */
+  .scene-13 .nuage_1_scene_13 {
+    width: 27%;
+    left: 7%;
+    top: 32%;
+  }
+
+  /* Nuage 2 de la scène 13. */
+  .scene-13 .nuage_2_scene_13 {
+    width: 28%;
+    left: 21%;
+    top: 46%;
+  }
+
+  /* Nuage 3 de la scène 13. */
+  .scene-13 .nuage_3_scene_13 {
+    width: 27%;
+    left: 51%;
+    top: 31%;
+  }
+
+  /* Nuage 4 de la scène 13. */
+  .scene-13 .nuage_4_scene_13 {
+    width: 20%;
+    right: 11%;
+    top: 45%;
+  }
+}
+
+/* SCÈNE 14 (POSITIONNEMENT DES ÉLÉMENTS) | LA INAUGURATION DU STADE */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
 
 /* La scène 14 remplit l'écran et coupe les images qui dépassent. */
 .scene-14 {
@@ -213,7 +282,14 @@
   z-index: 2;
 }
 
-/* SCÈNE 15 | LE STADE D'AUJOURD'HUI */
+/* SCÈNE 14 (POSITIONNEMENT DES ÉLÉMENTS) | LA INAUGURATION DU STADE */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+}
+
+/* SCÈNE 15 (POSITIONNEMENT DES ÉLÉMENTS) | LE STADE D'AUJOURD'HUI */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
 
 /* La scène 15 remplit l'écran et coupe les images qui dépassent. */
 .scene-15 {
@@ -324,10 +400,13 @@
   z-index: 5;
 }
 
-/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
-@media (max-width: 834px) {
+/* SCÈNE 15 (POSITIONNEMENT DES ÉLÉMENTS) | LE STADE D'AUJOURD'HUI */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
 }
 
-/* FORMAT MOBILE — IPHONE 18 PRO : 402 × 874 */
-@media (max-width: 402px) {
-}
+/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
+/* Je ne fais pas de format tablette pour l'instant, car je n'ai pas encore testé le site sur un iPad. Je vais d'abord m'assurer que le site fonctionne bien sur ordinateur et mobile.
+@media (max-width: 834px) {
+}*/
