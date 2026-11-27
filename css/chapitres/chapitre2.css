@@ -1,8 +1,7 @@
 /* Responsable du chapitre 2 (css): Christian Mendoza */
 
+/* SCÈNE 4 (POSITIONNEMENT DES ÉLÉMENTS) | LES TRAVAUX DU TUNNEL */
 /* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
-
-/* SCÈNE 4 | LES TRAVAUX DU TUNNEL */
 
 /* La scène 4 remplit l'écran et coupe les images qui dépassent. */
 .scene-4 {
@@ -247,7 +246,15 @@
   z-index: 2;
 }
 
-/* SCÈNE 5 | L'INAUGURATION DES MR-63 */
+/* SCÈNE 4 (POSITIONNEMENT DES ÉLÉMENTS) | LES TRAVAUX DU TUNNEL */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+
+}
+
+/* SCÈNE 5 (POSITIONNEMENT DES ÉLÉMENTS) | L'INAUGURATION DES MR-63 */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
 
 /* La scène 5 remplit l'écran (hauteur de l'ordinateur). Je mets un overflow: hidden pour éviter les débordements. */
 .scene-5 {
@@ -412,7 +419,15 @@
   z-index: 2;
 }
 
-/* SCÈNE 6 | LES NOUVEAUX WAGONS AZUR */
+/* SCÈNE 5 (POSITIONNEMENT DES ÉLÉMENTS) | L'INAUGURATION DES MR-63 */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+
+}
+
+/* SCÈNE 6 (POSITIONNEMENT DES ÉLÉMENTS) | LES NOUVEAUX WAGONS AZUR */
+/* FORMAT ORDINATEUR — DESKTOP STANDARD : 1440 × 1024 */
 
 /* La scène 6 remplit l'écran (hauteur de l'ordinateur), et coupe les images qui dépassent. */
 .scene-6 {
@@ -581,10 +596,15 @@
   z-index: 2;
 }
 
-/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
-@media (max-width: 834px) {
+/* SCÈNE 6 (POSITIONNEMENT DES ÉLÉMENTS) | LES NOUVEAUX WAGONS AZUR */
+/* FORMAT MOBILE - RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+
 }
 
-/* FORMAT MOBILE — IPHONE 18 PRO : 402 × 874 */
-@media (max-width: 402px) {
-}
+/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
+/* Je ne fais pas de format tablette pour l'instant, car je n'ai pas encore testé le site sur un iPad. Je vais d'abord m'assurer que le site fonctionne bien sur ordinateur et mobile.
+@media (max-width: 834px) {
+}*/
+
