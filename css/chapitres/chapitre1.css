@@ -977,6 +977,108 @@
   }
 }
 
+/* SCÈNES 1, 2 ET 3 | TRANSITIONS AU DÉFILEMENT */
+/* FORMAT ORDINATEUR ET MOBILE */
+
+/* Fondu d'entrée des scènes 2 et 3 au début du chapitre. Les scènes 2 et 3 apparaissent progressivement. */
+@keyframes fondu-entree-oratoire {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* J'active le bloc si le navigateur prend en charge l'animation au défilement. */
+@supports (animation-timeline: view()) and
+  (animation-range: contain 0% contain 100%) {
+  /* J'active les transitions si le navigateur les prend en charge et que le mouvement réduit est désactivé. */
+  @media (prefers-reduced-motion: no-preference) {
+    /* Je donne plus d'espace pour lire la carte et revenir au zoom. */
+    #oratoire_chapitre_1 > :is(.scene-1, .scene-2, .scene-3) {
+      height: 500dvh;
+      position: relative;
+      isolation: isolate;
+    }
+
+    /* La petite chapelle commence directement par le dézoom. Je réutilise les animations de la scène 1 et je règle leur début. */
+    #oratoire_chapitre_1 > .scene-1 {
+      z-index: 1;
+      --timeline-scene: --scene-petite-chapelle;
+      --animation-zoom: dezoom-petite-chapelle;
+      --animation-nuages: ecarter-nuages-petite-chapelle;
+      --animation-carte: entree-carte-petite-chapelle;
+      --plage-dezoom: contain 0% contain 35%;
+      --plage-carte: contain 39% contain 50%;
+    }
+
+    /* Le chantier attend la fin du fondu avant de dézoomer. La scène 2 passe devant la scène 1 et dézoome après le fondu. */
+    #oratoire_chapitre_1 > .scene-2 {
+      z-index: 2;
+      --timeline-scene: --scene-chantier-oratoire;
+      --animation-zoom: dezoom-chantier-oratoire;
+      --animation-nuages: ecarter-nuages-chantier-oratoire;
+      --animation-carte: entree-carte-chantier-oratoire;
+      --plage-dezoom: contain 10% contain 45%;
+      --plage-carte: contain 49% contain 56%;
+    }
+
+    /* L'Oratoire actuel de la scène 3 passe devant la scène 2 et termine en plan large. */
+    #oratoire_chapitre_1 > .scene-3 {
+      z-index: 3;
+      --plage-dezoom: contain 10% contain 62%;
+      --plage-carte: contain 68% contain 86%;
+    }
+
+    /* La marge négative superpose les scènes pendant le fondu. Donc, la scène suivante passe par-dessus pendant le fondu. */
+    #oratoire_chapitre_1 > :is(.scene-2, .scene-3) {
+      margin-top: -140dvh;
+      animation: fondu-entree-oratoire linear both;
+      animation-timeline: view(block);
+      animation-range: contain 0% contain 10%;
+    }
+
+    /* Je réutilise le dézoom à l'envers de 71 % à 89 % pour revenir au plan rapproché. */
+    #oratoire_chapitre_1 > :is(.scene-1, .scene-2) > .scene-illustration {
+      animation: var(--animation-zoom) linear both,
+        var(--animation-zoom) linear reverse forwards;
+      animation-timeline: var(--timeline-scene), var(--timeline-scene);
+      animation-range: var(--plage-dezoom), contain 71% contain 89%;
+    }
+
+    /* Les nuages s'écartent puis se referment pendant le retour du zoom. */
+    #oratoire_chapitre_1 > :is(.scene-1, .scene-2) img[class*="nuage_"] {
+      animation: var(--animation-nuages) linear both,
+        var(--animation-nuages) linear reverse forwards;
+      animation-timeline: var(--timeline-scene), var(--timeline-scene);
+      animation-range: var(--plage-dezoom), contain 71% contain 89%;
+    }
+
+    /* Les cartes ressortent par leur côté d'entrée de 65 % à 70 % avant le zoom. */
+    #app #oratoire_chapitre_1
+      > :is(#contenu_scene_1, #contenu_scene_2)
+      > .carte-texte {
+      animation: var(--animation-carte) linear both,
+        var(--animation-carte) linear reverse forwards;
+      animation-timeline: var(--timeline-scene), var(--timeline-scene);
+      animation-range: var(--plage-carte), contain 65% contain 70%;
+    }
+
+    /* La scène 3 reprend ses animations après le deuxième fondu. */
+    #oratoire_chapitre_1 > .scene-3 > .scene-illustration,
+    #oratoire_chapitre_1 > .scene-3 img[class*="nuage_"] {
+      animation-range: var(--plage-dezoom);
+    }
+
+    /* La dernière carte apparaît après le dézoom et reste visible. */
+    #app #oratoire_chapitre_1 > #contenu_scene_3 > .carte-texte {
+      animation-range: var(--plage-carte);
+    }
+  }
+}
+
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 PAS LE FAIRE POUR LE MOMENT. */
 /* Je ne fais pas de format tablette pour l'instant, car je n'ai pas encore testé le site sur un iPad. Je vais d'abord m'assurer que le site fonctionne bien sur ordinateur et mobile.
 @media (max-width: 834px) {
