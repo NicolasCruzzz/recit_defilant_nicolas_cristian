@@ -1,1 +1,0 @@
-// Responsable du chapitre 3 (js): Nicolas Cruz

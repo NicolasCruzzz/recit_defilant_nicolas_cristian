@@ -1,1 +1,0 @@
-// Responsable du chapitre 5 (js): Christian Mendoza
