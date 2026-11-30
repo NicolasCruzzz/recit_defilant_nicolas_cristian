@@ -1,0 +1,92 @@
+/* CHAPITRE #5 (POSITIONNEMENT DES ÉLÉMENTS) | LE STADE OLYMPIQUE */
+/* RESPONSABLE(S) : CHRISTIAN MENDOZA */
+
+/* SCENE 13, SCÈNE 14 ET SCÈNE 15 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+#contenu_scene_13 .nuage_1_scene_13,
+#contenu_scene_14 .nuage_1_scene_14,
+#contenu_scene_15 .nuage_1_scene_15 {
+  left: 5%;
+  top: 9%;
+  width: 18%;
+  z-index: 1;
+}
+
+#contenu_scene_13 .nuage_2_scene_13,
+#contenu_scene_14 .nuage_2_scene_14,
+#contenu_scene_15 .nuage_2_scene_15 {
+  left: 16%;
+  top: 30%;
+  width: 19%;
+  z-index: 1;
+}
+
+#contenu_scene_13 .nuage_3_scene_13,
+#contenu_scene_14 .nuage_3_scene_14,
+#contenu_scene_15 .nuage_3_scene_15 {
+  left: 62%;
+  top: 7%;
+  width: 18%;
+  z-index: 1;
+}
+
+#contenu_scene_13 .nuage_4_scene_13,
+#contenu_scene_14 .nuage_4_scene_14,
+#contenu_scene_15 .nuage_4_scene_15 {
+  right: 8%;
+  top: 29%;
+  width: 13%;
+  z-index: 1;
+}
+
+#contenu_scene_13 .construction_couleur_stade_olympique,
+#contenu_scene_14 .inauguration_stade_olympique,
+#contenu_scene_15 .actuel_stade_olympique {
+  left: 50%;
+  bottom: 12%;
+  width: 72%;
+  max-height: 70%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+#contenu_scene_13 .grand_panorama_foret_scene_13,
+#contenu_scene_14 .grand_panorama_foret_scene_14,
+#contenu_scene_15 .grand_panorama_foret_scene_15 {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 5;
+}
+
+#contenu_scene_13 .sol_stade_construction,
+#contenu_scene_14 .sol_stade_inauguration,
+#contenu_scene_15 .sol_stade_actuel {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 19%;
+  object-fit: fill;
+  z-index: 2;
+}
+
+#contenu_scene_13 .carte-texte,
+#contenu_scene_15 .carte-texte {
+  bottom: 7%;
+  left: 4%;
+}
+
+#contenu_scene_14 .carte-texte {
+  bottom: 7%;
+  right: 4%;
+}
+
+/* CHAPITRE #5 (POSITIONNEMENT DES ÉLÉMENTS) | LE STADE OLYMPIQUE */
+/* SCENE 13, SCÈNE 14 ET SCÈNE 15 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  
+}
