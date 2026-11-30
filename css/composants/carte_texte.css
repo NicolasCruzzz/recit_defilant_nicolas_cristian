@@ -1,0 +1,42 @@
+/* Fichier carte_texte.css (fichier commun): */
+/* Responsable(s): Christian Mendoza */
+
+/* Styles du composant carte_texte */
+.carte-texte {
+  position: absolute;
+  z-index: 10;
+  width: 44%;
+  padding: 30px;
+  border-radius: 15px;
+  background: var(--fond-carte-texte);
+  font-family: Raleway, sans-serif;
+  text-align: justify;
+}
+
+/* Styles des titres et de la description à l’intérieur de la carte texte */
+
+/* Styles du titre de la carte texte */
+.carte-texte h3 {
+  margin: 0 0 6px;
+  color: var(--couleur-titre-carte-texte);
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Styles du sous-titre de la carte texte */
+.carte-texte h4 {
+  margin: 0 0 4px;
+  color: var(--couleur-sous-titre-carte-texte);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Styles de la description de la carte texte */
+.carte-texte p {
+  margin: 0;
+  color: var(--couleur-description-carte-texte);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+}

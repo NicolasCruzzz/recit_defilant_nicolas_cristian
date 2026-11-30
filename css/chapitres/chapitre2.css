@@ -1,0 +1,364 @@
+/* CHAPITRE #2 (POSITIONNEMENT DES ÉLÉMENTS) | LE MÉTRO DE MTL */
+/* RESPONSABLE(S) : CHRISTIAN MENDOZA */
+
+/* SCENE 4, SCÈNE 5 ET SCÈNE 6 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 4, 5 ET 6) */
+
+/* Le fond de la scène 4 est brun. */
+#contenu_scene_4 {
+  background: var(--fond-souterrain);
+}
+
+/* Le fond de la scène 5 est brun. */
+#contenu_scene_5 {
+  background: var(--fond-souterrain);
+}
+
+/* Le ciel de la scène 6 est brun. */
+#contenu_scene_6 {
+  background: var(--fond-souterrain);
+}
+
+/* POSITIONNEMENT DE LA MACHINE À TUNNEL SCÈNE 4 */
+#contenu_scene_4 .machine_tunnel {
+  left: 50%;
+  bottom: 30.5%;
+  width: 60%;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+/* POSITIONNEMENT DU DISQUE DE LA MACHINE À TUNNEL SCÈNE 4 */
+#contenu_scene_4 .disque_machine {
+  left: 73.7%;
+  bottom: 30.6%;
+  width: 11.8%;
+  translate: -50% 0;
+  z-index: 5;
+}
+
+/* POSITIONNEMENT DES ROUES DE LA MACHINE À TUNNEL SCÈNE 4 */
+
+/* Les 14 roues ont la même taille et sont à la même hauteur. Sauf les roues 4 à 9. */
+#contenu_scene_4 .roue_machine_1_scene_4,
+#contenu_scene_4 .roue_machine_2_scene_4,
+#contenu_scene_4 .roue_machine_3_scene_4,
+#contenu_scene_4 .roue_machine_10_scene_4,
+#contenu_scene_4 .roue_machine_11_scene_4,
+#contenu_scene_4 .roue_machine_12_scene_4,
+#contenu_scene_4 .roue_machine_13_scene_4,
+#contenu_scene_4 .roue_machine_14_scene_4 {
+  bottom: 33.77%;
+  width: 2.67%;
+  translate: -50% 50%;
+  z-index: 5;
+  opacity: 0.9;
+}
+
+/* Les roues 4 à 9 sont plus grandes que les autres. */
+#contenu_scene_4 .roue_machine_4_scene_4,
+#contenu_scene_4 .roue_machine_5_scene_4,
+#contenu_scene_4 .roue_machine_6_scene_4,
+#contenu_scene_4 .roue_machine_7_scene_4,
+#contenu_scene_4 .roue_machine_8_scene_4,
+#contenu_scene_4 .roue_machine_9_scene_4 {
+  bottom: 33.99%;
+  width: 3.2%;
+  translate: -50% 50%;
+  z-index: 5;
+  opacity: 0.9;
+}
+
+/* Position de chaque roue, de gauche à droite. */
+
+#contenu_scene_4 .roue_machine_1_scene_4 {
+  left: 22.83%;
+}
+
+#contenu_scene_4 .roue_machine_2_scene_4 {
+  left: 27.23%;
+}
+
+#contenu_scene_4 .roue_machine_3_scene_4 {
+  left: 29.6%;
+}
+
+#contenu_scene_4 .roue_machine_4_scene_4 {
+  left: 37.09%;
+}
+
+#contenu_scene_4 .roue_machine_5_scene_4 {
+  left: 40.1%;
+}
+
+#contenu_scene_4 .roue_machine_6_scene_4 {
+  left: 43.3%;
+}
+
+#contenu_scene_4 .roue_machine_7_scene_4 {
+  left: 48.4%;
+}
+
+#contenu_scene_4 .roue_machine_8_scene_4 {
+  left: 51.5%;
+}
+
+#contenu_scene_4 .roue_machine_9_scene_4 {
+  left: 54.5%;
+}
+
+#contenu_scene_4 .roue_machine_10_scene_4 {
+  left: 57.58%;
+}
+
+#contenu_scene_4 .roue_machine_11_scene_4 {
+  left: 60.14%;
+}
+
+#contenu_scene_4 .roue_machine_12_scene_4 {
+  left: 62.65%;
+}
+
+#contenu_scene_4 .roue_machine_13_scene_4 {
+  left: 65.15%;
+}
+
+#contenu_scene_4 .roue_machine_14_scene_4 {
+  left: 67.69%;
+}
+
+/* POSITIONNEMENT DES RAILS DU MÉTRO SCÈNE 4, 5 ET 6 */
+#contenu_scene_4 .rails_metro_1_scene_4,
+#contenu_scene_5 .rails_metro_1_scene_5,
+#contenu_scene_6 .rails_metro_1_scene_6 {
+  left: 0%;
+  bottom: 24.5%;
+  width: 25%;
+  z-index: 3;
+}
+
+#contenu_scene_4 .rails_metro_2_scene_4,
+#contenu_scene_5 .rails_metro_2_scene_5,
+#contenu_scene_6 .rails_metro_2_scene_6 {
+  left: 25%;
+  bottom: 24.5%;
+  width: 25%;
+  z-index: 3;
+}
+
+#contenu_scene_4 .rails_metro_3_scene_4,
+#contenu_scene_5 .rails_metro_3_scene_5,
+#contenu_scene_6 .rails_metro_3_scene_6 {
+  left: 50%;
+  bottom: 24.5%;
+  width: 25%;
+  z-index: 3;
+}
+
+#contenu_scene_4 .rails_metro_4_scene_4,
+#contenu_scene_5 .rails_metro_4_scene_5,
+#contenu_scene_6 .rails_metro_4_scene_6 {
+  left: 75%;
+  bottom: 24.5%;
+  width: 25%;
+  z-index: 3;
+}
+
+/* POSITIONNEMENT DU TUNNEL DU MÉTRO SCÈNE 4, 5 ET 6 */
+#contenu_scene_4 .tunnel_metro_construction_scene_4,
+#contenu_scene_5 .tunnel_metro_scene_5,
+#contenu_scene_6 .tunnel_metro_scene_6 {
+  top: 17%;
+  left: 0;
+  width: 100%;
+  height: 62%;
+  transform: scale(1.08);
+  transform-origin: left center;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* POSITIONNEMENT DE L'ENSEMBLE DES ROCHES SCÈNE 4, 5 ET 6 */
+#contenu_scene_4 .ensemble_roches_1_scene_4,
+#contenu_scene_4 .ensemble_roches_2_scene_4,
+#contenu_scene_4 .ensemble_roches_3_scene_4,
+#contenu_scene_4 .ensemble_roches_4_scene_4,
+#contenu_scene_4 .ensemble_roches_5_scene_4,
+#contenu_scene_4 .ensemble_roches_6_scene_4,
+#contenu_scene_4 .ensemble_roches_7_scene_4,
+#contenu_scene_4 .ensemble_roches_8_scene_4,
+#contenu_scene_4 .ensemble_roches_9_scene_4,
+#contenu_scene_5 .ensemble_roches_1_scene_5,
+#contenu_scene_5 .ensemble_roches_2_scene_5,
+#contenu_scene_5 .ensemble_roches_3_scene_5,
+#contenu_scene_5 .ensemble_roches_4_scene_5,
+#contenu_scene_5 .ensemble_roches_5_scene_5,
+#contenu_scene_5 .ensemble_roches_6_scene_5,
+#contenu_scene_6 .ensemble_roches_1_scene_6,
+#contenu_scene_6 .ensemble_roches_2_scene_6,
+#contenu_scene_6 .ensemble_roches_3_scene_6,
+#contenu_scene_6 .ensemble_roches_4_scene_6,
+#contenu_scene_6 .ensemble_roches_5_scene_6,
+#contenu_scene_6 .ensemble_roches_6_scene_6 {
+  width: 33.33%;
+  height: 27%;
+  object-fit: contain;
+  z-index: 1;
+}
+
+#contenu_scene_4 .ensemble_roches_1_scene_4,
+#contenu_scene_4 .ensemble_roches_4_scene_4,
+#contenu_scene_5 .ensemble_roches_1_scene_5,
+#contenu_scene_6 .ensemble_roches_1_scene_6 {
+  top: 1.5%;
+  left: 0%;
+}
+
+#contenu_scene_4 .ensemble_roches_2_scene_4,
+#contenu_scene_4 .ensemble_roches_5_scene_4,
+#contenu_scene_5 .ensemble_roches_2_scene_5,
+#contenu_scene_6 .ensemble_roches_2_scene_6 {
+  top: 1.5%;
+  left: 33.33%;
+}
+
+#contenu_scene_4 .ensemble_roches_3_scene_4,
+#contenu_scene_4 .ensemble_roches_6_scene_4,
+#contenu_scene_5 .ensemble_roches_3_scene_5,
+#contenu_scene_6 .ensemble_roches_3_scene_6 {
+  top: 1.5%;
+  left: 66.67%;
+}
+
+#contenu_scene_4 .ensemble_roches_7_scene_4,
+#contenu_scene_5 .ensemble_roches_4_scene_5,
+#contenu_scene_6 .ensemble_roches_4_scene_6 {
+  bottom: 1.5%;
+  left: 0%;
+}
+
+#contenu_scene_4 .ensemble_roches_8_scene_4,
+#contenu_scene_5 .ensemble_roches_5_scene_5,
+#contenu_scene_6 .ensemble_roches_5_scene_6 {
+  bottom: 1.5%;
+  left: 33.33%;
+}
+
+#contenu_scene_4 .ensemble_roches_9_scene_4,
+#contenu_scene_5 .ensemble_roches_6_scene_5,
+#contenu_scene_6 .ensemble_roches_6_scene_6 {
+  bottom: 1.5%;
+  left: 66.67%;
+}
+
+/* POSITIONNEMENT DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+#contenu_scene_5 .wagon_mr_63 {
+  left: 50%;
+  bottom: 26%;
+  width: 88%;
+  max-height: 36%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+/* POSITIONNEMENT DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+#contenu_scene_6 .wagon_azur {
+  left: 50%;
+  bottom: 28%;
+  width: 88%;
+  max-height: 36%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+#contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5,
+#contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5,
+#contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5,
+#contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
+  top: 65%;
+  width: 4.3%;
+  translate: -50% -50%;
+  scale: 1.4;
+  z-index: 5;
+}
+
+#contenu_scene_6 .roue_wagon_azur_metro_1_scene_6,
+#contenu_scene_6 .roue_wagon_azur_metro_2_scene_6,
+#contenu_scene_6 .roue_wagon_azur_metro_3_scene_6,
+#contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
+  top: 65%;
+  width: 4.5%;
+  translate: -50% -50%;
+  scale: 1.4;
+  z-index: 5;
+}
+
+/* POSITIONNEMENT DES ROUES DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+#contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5 {
+  left: 26.42%;
+}
+
+#contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5 {
+  left: 31.83%;
+}
+
+#contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5 {
+  left: 64.1%;
+}
+
+#contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
+  left: 69.53%;
+}
+
+/* POSITIONNEMENT DES ROUES DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+#contenu_scene_6 .roue_wagon_azur_metro_1_scene_6 {
+  left: 28.4%;
+}
+
+#contenu_scene_6 .roue_wagon_azur_metro_2_scene_6 {
+  left: 34.05%;
+}
+
+#contenu_scene_6 .roue_wagon_azur_metro_3_scene_6 {
+  left: 68.5%;
+}
+
+#contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
+  left: 74.13%;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 4, 5 ET 6 */
+
+#contenu_scene_4 .carte-texte,
+#contenu_scene_5 .carte-texte,
+#contenu_scene_6 .carte-texte {
+  position: absolute;
+  top: 7%;
+  width: 44%;
+  z-index: 6;
+}
+
+/* Je positionne la carte de texte de la scène 4 et 6 à droite */
+#contenu_scene_4 .carte-texte,
+#contenu_scene_6 .carte-texte {
+  right: 4%;
+}
+
+/* Je positionne la carte de texte de la scène 5 à gauche */
+#contenu_scene_5 .carte-texte {
+  left: 4%;
+}
+
+/* CHAPITRE #2 (POSITIONNEMENT DES ÉLÉMENTS) | LE MÉTRO DE MTL */
+/* SCENE 4, SCÈNE 5 ET SCÈNE 6 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  
+}
