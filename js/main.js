@@ -1,5 +1,5 @@
 // Fichier main.js (fichier commun): 
-// Responsables: Christian Mendoza et Nicolas Cruz
+// Responsable(s): Christian Mendoza et Nicolas Cruz
 
 // Le fichier main.js est le point d’entrée du récit défilant.
 
