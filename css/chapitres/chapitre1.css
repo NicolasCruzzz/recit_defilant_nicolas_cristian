@@ -137,3 +137,104 @@
 #contenu_scene_2 .carte-texte {
   right: 4%;
 }
+
+/* CHAPITRE #1 (POSITIONNEMENT DES ÉLÉMENTS) | L’ORATOIRE SAINT-JOSEPH */
+/* SCENE 1, SCÈNE 2 ET SCÈNE 3 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Les trois cartes sont centrées en haut de leur scène. */
+  #contenu_scene_1 .carte-texte,
+  #contenu_scene_2 .carte-texte,
+  #contenu_scene_3 .carte-texte {
+    top: 3%;
+    bottom: auto;
+    left: 6%;
+    right: auto;
+    width: 88%;
+    padding: 20px;
+  }
+
+  #oratoire_chapitre_1 .carte-texte h3 {
+    font-size: 18px;
+  }
+
+  #oratoire_chapitre_1 .carte-texte h4 {
+    font-size: 16px;
+  }
+
+  #oratoire_chapitre_1 .carte-texte p {
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+  }
+
+  /* Première rangée de nuages, sous la carte. */
+  #contenu_scene_1 .nuage_1_scene_1,
+  #contenu_scene_2 .nuage_1_scene_2,
+  #contenu_scene_3 .nuage_1_scene_3 {
+    top: 32%;
+    left: 7%;
+    width: 27%;
+  }
+
+  #contenu_scene_1 .nuage_3_scene_1,
+  #contenu_scene_2 .nuage_3_scene_2,
+  #contenu_scene_3 .nuage_3_scene_3 {
+    top: 31.5%;
+    left: 51%;
+    width: 27%;
+  }
+
+  /* Deuxième rangée, près du sommet des bâtiments. */
+  #contenu_scene_1 .nuage_2_scene_1,
+  #contenu_scene_2 .nuage_2_scene_2,
+  #contenu_scene_3 .nuage_2_scene_3 {
+    top: 46%;
+    left: 21%;
+    width: 28%;
+  }
+
+  #contenu_scene_1 .nuage_4_scene_1,
+  #contenu_scene_2 .nuage_4_scene_2,
+  #contenu_scene_3 .nuage_4_scene_3 {
+    top: 45%;
+    right: 11%;
+    width: 19%;
+  }
+
+  /* Élargir la montagne pour que le décor déborde des deux côtés. */
+  #contenu_scene_1 .montagne_mont_royal_scene_1,
+  #contenu_scene_2 .montagne_mont_royal_scene_2,
+  #contenu_scene_3 .montagne_mont_royal_scene_3 {
+    top: 58%;
+    bottom: auto;
+    width: 180%;
+  }
+
+  /* BATIMENTS DES SCÈNES 1, 2 ET 3 */
+
+  /* Scène 1 | La petite chapelle */
+  #contenu_scene_1 .petite_chapelle {
+    bottom: 27%;
+    left: 50%;
+    height: 24%;
+    max-width: 70%;
+  }
+
+  /* Scène 2 | Le chantier */
+  #contenu_scene_2 .chantier_oratoire {
+    bottom: 27%;
+    left: 49.4%;
+    height: 24%;
+    max-width: 70%;
+  }
+
+  /* Scène 3 | L’Oratoire actuel */
+  #contenu_scene_3 .actuel_oratoire {
+    bottom: 27.5%;
+    left: 49.8%;
+    height: 23.1%;
+    max-width: 70%;
+  }
+}
