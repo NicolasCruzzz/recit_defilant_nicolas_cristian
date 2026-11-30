@@ -1,0 +1,24 @@
+<!-- Fichier index.html (fichier commun): 
+ Respoinsables: Christian Mendoza et Nicolas Cruz -->
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Montréal en fragments | Scrollytelling</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Contenu principal du scrollytelling -->
+    <main id="recit" aria-label="Montréal en fragments"></main>
+
+    <!-- Librairies CDN, nécessaires au fonctionnement du scrollytelling -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3.5.13/dist/vue.global.js"></script>
+
+    <!-- type="module" : main.js peut importer les fichiers des chapitres -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
