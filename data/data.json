@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "oratoire_chapitre_1",
+    "numero": 1,
+    "responsable": "Christian",
+    "titre": "L’Oratoire Saint-Joseph",
+    "scenes": [
+      {
+        "id": "contenu_scene_1",
+        "images": [
+          {
+            "id": "nuage_1_scene_1",
+            "src": "assets/images/chapitre_1/scene_1/nuage_1_scene_1.webp",
+            "alt": "Le nuage 1 de la scène 1"
+          },
+          {
+            "id": "nuage_2_scene_1",
+            "src": "assets/images/chapitre_1/scene_1/nuage_2_scene_1.webp",
+            "alt": "Le nuage 2 de la scène 1"
+          },
+          {
+            "id": "nuage_3_scene_1",
+            "src": "assets/images/chapitre_1/scene_1/nuage_3_scene_1.webp",
+            "alt": "Le nuage 3 de la scène 1"
+          },
+          {
+            "id": "nuage_4_scene_1",
+            "src": "assets/images/chapitre_1/scene_1/nuage_4_scene_1.webp",
+            "alt": "Le nuage 4 de la scène 1"
+          },
+          {
+            "id": "petite_chapelle",
+            "src": "assets/images/chapitre_1/scene_1/petite_chapelle_scene_1.webp",
+            "alt": "La petite chapelle de l’Oratoire Saint-Joseph"
+          },
+          {
+            "id": "montagne_mont_royal_scene_1",
+            "src": "assets/images/chapitre_1/scene_1/montagne_mont_royal_scene_1.webp",
+            "alt": "La montagne du Mont-Royal de la scène 1"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
+          "sousTitre": "Scène 01 : La petite chapelle",
+          "description": "En 1904, le frère André érige une petite chapelle sur le mont Royal. Devant l'affluence des pèlerins, la construction de l'immense basilique débute en 1924. Ce chantier monumental s'échelonnera sur plusieurs décennies."
+        }
+      },
+      {
+        "id": "contenu_scene_2",
+        "images": [
+          {
+            "id": "nuage_1_scene_2",
+            "src": "assets/images/chapitre_1/scene_2/nuage_1_scene_2.webp",
+            "alt": "Le nuage 1 de la scène 2"
+          },
+          {
+            "id": "nuage_2_scene_2",
+            "src": "assets/images/chapitre_1/scene_2/nuage_2_scene_2.webp",
+            "alt": "Le nuage 2 de la scène 2"
+          },
+          {
+            "id": "nuage_3_scene_2",
+            "src": "assets/images/chapitre_1/scene_2/nuage_3_scene_2.webp",
+            "alt": "Le nuage 3 de la scène 2"
+          },
+          {
+            "id": "nuage_4_scene_2",
+            "src": "assets/images/chapitre_1/scene_2/nuage_4_scene_2.webp",
+            "alt": "Le nuage 4 de la scène 2"
+          },
+          {
+            "id": "chantier_oratoire",
+            "src": "assets/images/chapitre_1/scene_2/chantier_oratoire_st_joseph_scene_2.webp",
+            "alt": "Le chantier de l'Oratoire Saint-Joseph"
+          },
+          {
+            "id": "montagne_mont_royal_scene_2",
+            "src": "assets/images/chapitre_1/scene_2/montagne_mont_royal_scene_2.webp",
+            "alt": "La montagne du Mont-Royal de la scène 2"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
+          "sousTitre": "Scène 02 : Le chantier",
+          "description": "Initiée en 1924, la construction de la basilique a transformé le mont Royal en un vaste chantier. Pendant des décennies, des milliers d'ouvriers se sont succédé pour bâtir ce sanctuaire monumental. L'érection de son célèbre dôme a finalement couronné ce projet titanesque."
+        }
+      },
+      {
+        "id": "contenu_scene_3",
+        "images": [
+          {
+            "id": "nuage_1_scene_3",
+            "src": "assets/images/chapitre_1/scene_3/nuage_1_scene_3.webp",
+            "alt": "Le nuage 1 de la scène 3"
+          },
+          {
+            "id": "nuage_2_scene_3",
+            "src": "assets/images/chapitre_1/scene_3/nuage_2_scene_3.webp",
+            "alt": "Le nuage 2 de la scène 3"
+          },
+          {
+            "id": "nuage_3_scene_3",
+            "src": "assets/images/chapitre_1/scene_3/nuage_3_scene_3.webp",
+            "alt": "Le nuage 3 de la scène 3"
+          },
+          {
+            "id": "nuage_4_scene_3",
+            "src": "assets/images/chapitre_1/scene_3/nuage_4_scene_3.webp",
+            "alt": "Le nuage 4 de la scène 3"
+          },
+          {
+            "id": "actuel_oratoire",
+            "src": "assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_scene_3.webp",
+            "alt": "L'actuel Oratoire Saint-Joseph"
+          },
+          {
+            "id": "actuel_oratoire_illuminee",
+            "src": "assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_illumine_scene_3.webp",
+            "alt": "L'actuel Oratoire Saint-Joseph illuminé"
+          },
+          {
+            "id": "montagne_mont_royal_scene_3",
+            "src": "assets/images/chapitre_1/scene_3/montagne_mont_royal_scene_3.webp",
+            "alt": "La montagne du Mont-Royal de la scène 3"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
+          "sousTitre": "Scène 03 : La beauté du patrimoine",
+          "description": "Aujourd'hui, l'Oratoire Saint-Joseph est un joyau architectural incontournable qui domine Montréal avec son majestueux dôme. Ce chef-d'œuvre témoigne d'un patrimoine historique exceptionnel. À la nuit tombée, son illumination grandiose offre un spectacle visuel saisissant."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "metro_montreal_chapitre_2",
+    "numero": 2,
+    "responsable": "Christian",
+    "titre": "Le métro de Montréal (stm)",
+    "scenes": [
+      {
+        "id": "contenu_scene_4",
+        "images": [
+          {
+            "id": "machine_tunnel",
+            "src": "assets/images/chapitre_2/scene_4/machine_tunnel_scene_4.webp",
+            "alt": "La machine du tunnel du métro de Montréal"
+          },
+          {
+            "id": "disque_machine",
+            "src": "assets/images/chapitre_2/scene_4/disque_machine_scene_4.webp",
+            "alt": "Le disque de la machine du tunnel du métro de Montréal"
+          },
+          {
+            "id": "roue_machine_1_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_1_scene_4.webp",
+            "alt": "La roue 1 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_2_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_2_scene_4.webp",
+            "alt": "La roue 2 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_3_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_3_scene_4.webp",
+            "alt": "La roue 3 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_4_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_4_scene_4.webp",
+            "alt": "La roue 4 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_5_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_5_scene_4.webp",
+            "alt": "La roue 5 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_6_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_6_scene_4.webp",
+            "alt": "La roue 6 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_7_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_7_scene_4.webp",
+            "alt": "La roue 7 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_8_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_8_scene_4.webp",
+            "alt": "La roue 8 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_9_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_9_scene_4.webp",
+            "alt": "La roue 9 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_10_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_10_scene_4.webp",
+            "alt": "La roue 10 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_11_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_11_scene_4.webp",
+            "alt": "La roue 11 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_12_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_12_scene_4.webp",
+            "alt": "La roue 12 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_13_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_13_scene_4.webp",
+            "alt": "La roue 13 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "roue_machine_14_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/roue_machine_14_scene_4.webp",
+            "alt": "La roue 14 de la machine du tunnel du métro de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_1_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/rails_metro_1_scene_4.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_2_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/rails_metro_2_scene_4.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_3_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/rails_metro_3_scene_4.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 4"
+          },
+          {
+            "id": "rails_metro_4_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/rails_metro_4_scene_4.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 4"
+          },
+          {
+            "id": "tunnel_metro_construction_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/tunnel_metro_construction_scene_4.webp",
+            "alt": "Le tunnel du métro en construction de Montréal de la scène 4"
+          },
+          {
+            "id": "ensemble_roches_1_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_1_scene_4.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_2_scene_4.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_3_scene_4.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_4_scene_4.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_5_scene_4.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_6_scene_4.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_7_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_7_scene_4.webp",
+            "alt": "Le ensemble de roches 7 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_8_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_8_scene_4.webp",
+            "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_9_scene_4",
+            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_9_scene_4.webp",
+            "alt": "Le ensemble de roches 9 du tunnel du métro de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
+          "sousTitre": "Scène 04 : Les travaux du tunnel",
+          "description": "Dans les années 1960, d'immenses machines ont été déployées pour creuser les tunnels du métro. Ces engins titanesques ont percé le roc montréalais pour tracer le réseau initial. Cet exploit d'ingénierie a jeté les bases du transport souterrain de la métropole."
+        }
+      },
+      {
+        "id": "contenu_scene_5",
+        "images": [
+          {
+            "id": "wagon_mr_63",
+            "src": "assets/images/chapitre_2/scene_5/metro_wagon_mr_63_scene_5.webp",
+            "alt": "Le wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_mr_63_metro_1_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_1_scene_5.webp",
+            "alt": "La roue 1 du wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_mr_63_metro_2_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_2_scene_5.webp",
+            "alt": "La roue 2 du wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_mr_63_metro_3_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_3_scene_5.webp",
+            "alt": "La roue 3 du wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_mr_63_metro_4_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/roue_wagon_mr_63_metro_4_scene_5.webp",
+            "alt": "La roue 4 du wagon MR-63 du métro de Montréal"
+          },
+          {
+            "id": "rails_metro_1_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/rails_metro_1_scene_5.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_2_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/rails_metro_2_scene_5.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_3_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/rails_metro_3_scene_5.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 5"
+          },
+          {
+            "id": "rails_metro_4_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/rails_metro_4_scene_5.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 5"
+          },
+          {
+            "id": "tunnel_metro_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/tunnel_metro_scene_5.webp",
+            "alt": "Le tunnel du métro de Montréal de la scène 5"
+          },
+          {
+            "id": "ensemble_roches_1_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_1_scene_5.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_2_scene_5.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_3_scene_5.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_4_scene_5.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_5_scene_5.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_5",
+            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_6_scene_5.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
+          "sousTitre": "Scène 05 : L'inauguration des MR-63",
+          "description": "Mis en service en 2016, les trains AZUR modernisent le réseau en remplaçant les anciens modèles. Leur conception innovante à aire ouverte permet une circulation fluide d'un bout à l'autre de la rame. Ils offrent aujourd'hui aux usagers des déplacements plus spacieux, lumineux et confortables."
+        }
+      },
+      {
+        "id": "contenu_scene_6",
+        "images": [
+          {
+            "id": "wagon_azur",
+            "src": "assets/images/chapitre_2/scene_6/metro_wagon_azur_scene_6.webp",
+            "alt": "Le wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_azur_metro_1_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_1_scene_6.webp",
+            "alt": "La roue 1 du wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_azur_metro_2_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_2_scene_6.webp",
+            "alt": "La roue 2 du wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_azur_metro_3_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_3_scene_6.webp",
+            "alt": "La roue 3 du wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "roue_wagon_azur_metro_4_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/roue_wagon_azur_metro_4_scene_6.webp",
+            "alt": "La roue 4 du wagon AZUR du métro de Montréal"
+          },
+          {
+            "id": "rails_metro_1_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/rails_metro_1_scene_6.webp",
+            "alt": "Les rails du métro 1 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_2_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/rails_metro_2_scene_6.webp",
+            "alt": "Les rails du métro 2 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_3_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/rails_metro_3_scene_6.webp",
+            "alt": "Les rails du métro 3 de Montréal de la scène 6"
+          },
+          {
+            "id": "rails_metro_4_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/rails_metro_4_scene_6.webp",
+            "alt": "Les rails du métro 4 de Montréal de la scène 6"
+          },
+          {
+            "id": "tunnel_metro_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/tunnel_metro_scene_6.webp",
+            "alt": "Le tunnel du métro de Montréal de la scène 6"
+          },
+          {
+            "id": "ensemble_roches_1_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_1_scene_6.webp",
+            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_2_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_2_scene_6.webp",
+            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_3_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_3_scene_6.webp",
+            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_4_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_4_scene_6.webp",
+            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_5_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_5_scene_6.webp",
+            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
+          },
+          {
+            "id": "ensemble_roches_6_scene_6",
+            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_6_scene_6.webp",
+            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
+          "sousTitre": "Scène 06 : Les nouveaux wagons AZUR",
+          "description": "Mis en service en 2016, les trains AZUR modernisent le réseau en remplaçant les anciens modèles. Leur conception innovante à aire ouverte permet une circulation fluide d'un bout à l'autre de la rame. Ils offrent aujourd'hui aux usagers des déplacements plus spacieux, lumineux et confortables."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "la_ronde_chapitre_3",
+    "numero": 3,
+    "responsable": "Nicolas",
+    "titre": "La Ronde (Six Flags)",
+    "scenes": [
+      {
+        "id": "contenu_scene_7",
+        "images": [
+          {
+            "id": "nuage_1_scene_7",
+            "src": "assets/images/chapitre_3/scene_7/nuage_1_scene_7.webp",
+            "alt": "Le nuage 1 de la scène 7"
+          },
+          {
+            "id": "nuage_2_scene_7",
+            "src": "assets/images/chapitre_3/scene_7/nuage_2_scene_7.webp",
+            "alt": "Le nuage 2 de la scène 7"
+          },
+          {
+            "id": "nuage_3_scene_7",
+            "src": "assets/images/chapitre_3/scene_7/nuage_3_scene_7.webp",
+            "alt": "Le nuage 3 de la scène 7"
+          },
+          {
+            "id": "nuage_4_scene_7",
+            "src": "assets/images/chapitre_3/scene_7/nuage_4_scene_7.webp",
+            "alt": "Le nuage 4 de la scène 7"
+          },
+          {
+            "id": "wagons_train",
+            "src": "assets/images/chapitre_3/scene_7/wagons_train_scene_7.webp",
+            "alt": "Les wagons du train de La Ronde"
+          },
+          {
+            "id": "rails_train",
+            "src": "assets/images/chapitre_3/scene_7/rails_train_scene_7.webp",
+            "alt": "Les rails du train de La Ronde"
+          },
+          {
+            "id": "grande_roue_complete",
+            "src": "assets/images/chapitre_3/scene_7/grande_roue_complete_scene_7.webp",
+            "alt": "La grande roue complète de La Ronde"
+          },
+          {
+            "id": "structure_grande_roue",
+            "src": "assets/images/chapitre_3/scene_7/structure_grande_roue_scene_7.webp",
+            "alt": "La structure de la grande roue de La Ronde"
+          },
+          {
+            "id": "cabines_grande_roue",
+            "src": "assets/images/chapitre_3/scene_7/cabines_grande_roue_scene_7.webp",
+            "alt": "Les cabines de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_roue_metallique",
+            "src": "assets/images/chapitre_3/scene_7/grande_roue_metallique_scene_7.webp",
+            "alt": "La grande roue métallique de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_tour",
+            "src": "assets/images/chapitre_3/scene_7/grande_tour_scene_7.webp",
+            "alt": "La grande tour de La Ronde"
+          },
+          {
+            "id": "petit_panorama_foret_scene_7",
+            "src": "assets/images/chapitre_3/scene_7/petit_panorama_foret_scene_7.webp",
+            "alt": "Le petit panorama de la forêt de La Ronde de la scène 7"
+          },
+          {
+            "id": "sol_la_ronde_ouverture",
+            "src": "assets/images/chapitre_3/scene_7/sol_la_ronde_ouverture.webp",
+            "alt": "Le sol de La Ronde à l'ouverture"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 07 : L'ouverture festive",
+          "description": "Inaugurée pour l'Expo 67, La Ronde ouvre ses portes dans une ambiance très festive. Le public y découvre des classiques comme la Grande Roue et le petit train. Ce parc s'impose immédiatement comme le cœur du divertissement montréalais."
+        }
+      },
+      {
+        "id": "contenu_scene_8",
+        "images": [
+          {
+            "id": "nuage_1_scene_8",
+            "src": "assets/images/chapitre_3/scene_8/nuage_1_scene_8.webp",
+            "alt": "Le nuage 1 de la scène 8"
+          },
+          {
+            "id": "nuage_2_scene_8",
+            "src": "assets/images/chapitre_3/scene_8/nuage_2_scene_8.webp",
+            "alt": "Le nuage 2 de la scène 8"
+          },
+          {
+            "id": "nuage_3_scene_8",
+            "src": "assets/images/chapitre_3/scene_8/nuage_3_scene_8.webp",
+            "alt": "Le nuage 3 de la scène 8"
+          },
+          {
+            "id": "nuage_4_scene_8",
+            "src": "assets/images/chapitre_3/scene_8/nuage_4_scene_8.webp",
+            "alt": "Le nuage 4 de la scène 8"
+          },
+          {
+            "id": "montagne_russe",
+            "src": "assets/images/chapitre_3/scene_8/montagne_russe_scene_8.webp",
+            "alt": "La montagne russe de La Ronde"
+          },
+          {
+            "id": "bateau_pirate",
+            "src": "assets/images/chapitre_3/scene_8/bateau_pirate_scene_8.webp",
+            "alt": "Le bateau pirate de La Ronde"
+          },
+          {
+            "id": "structure_bateau_pirate",
+            "src": "assets/images/chapitre_3/scene_8/structure_bateau_pirate_scene_8.webp",
+            "alt": "La structure du bateau pirate de La Ronde"
+          },
+          {
+            "id": "grande_roue_complete",
+            "src": "assets/images/chapitre_3/scene_8/grande_roue_complete_scene_8.webp",
+            "alt": "La grande roue complète de La Ronde"
+          },
+          {
+            "id": "structure_grande_roue",
+            "src": "assets/images/chapitre_3/scene_8/structure_grande_roue_scene_8.webp",
+            "alt": "La structure de la grande roue de La Ronde"
+          },
+          {
+            "id": "cabines_grande_roue",
+            "src": "assets/images/chapitre_3/scene_8/cabines_grande_roue_scene_8.webp",
+            "alt": "Les cabines de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_roue_metallique",
+            "src": "assets/images/chapitre_3/scene_8/grande_roue_metallique_scene_8.webp",
+            "alt": "La grande roue métallique de la grande roue de La Ronde"
+          },
+          {
+            "id": "grande_tour",
+            "src": "assets/images/chapitre_3/scene_8/grande_tour_scene_8.webp",
+            "alt": "La grande tour de La Ronde"
+          },
+          {
+            "id": "sol_la_ronde_expansion",
+            "src": "assets/images/chapitre_3/scene_8/sol_la_ronde_expansion.webp",
+            "alt": "Le sol de La Ronde à l'expansion"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 08 : L'arrivée des manèges géants",
+          "description": "Au fil des ans, La Ronde déploie de nouveaux manèges géants. L'arrivée des montagnes russes et du célèbre Bateau pirate ravit les amateurs d'adrénaline. Le parc s'impose alors comme la destination ultime des sensations fortes."
+        }
+      },
+      {
+        "id": "contenu_scene_9",
+        "images": [
+          {
+            "id": "nuage_1_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/nuage_1_scene_9.webp",
+            "alt": "Le nuage 1 de la scène 9"
+          },
+          {
+            "id": "nuage_2_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/nuage_2_scene_9.webp",
+            "alt": "Le nuage 2 de la scène 9"
+          },
+          {
+            "id": "nuage_3_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/nuage_3_scene_9.webp",
+            "alt": "Le nuage 3 de la scène 9"
+          },
+          {
+            "id": "nuage_4_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/nuage_4_scene_9.webp",
+            "alt": "Le nuage 4 de la scène 9"
+          },
+          {
+            "id": "goliath",
+            "src": "assets/images/chapitre_3/scene_9/goliath_scene_9.webp",
+            "alt": "Le goliath de La Ronde"
+          },
+          {
+            "id": "disque_titan",
+            "src": "assets/images/chapitre_3/scene_9/disque_titan_scene_9.webp",
+            "alt": "Le disque du titan de La Ronde"
+          },
+          {
+            "id": "structure_titan",
+            "src": "assets/images/chapitre_3/scene_9/structure_titan_scene_9.webp",
+            "alt": "La structure du titan de La Ronde"
+          },
+          {
+            "id": "grand_panorama_foret_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/grand_panorama_foret_scene_9.webp",
+            "alt": "Le grand panorama de la forêt de La Ronde de la scène 9"
+          },
+          {
+            "id": "sol_la_ronde_actuelle",
+            "src": "assets/images/chapitre_3/scene_9/sol_la_ronde_actuelle.webp",
+            "alt": "Le sol de La Ronde actuelle"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
+          "sousTitre": "Scène 09 : Les nouveaux manèges d'aujourd'hui",
+          "description": "Aujourd'hui, le parc propose des attractions extrêmes de calibre mondial. Des manèges colossaux comme le Goliath et le Titan dominent désormais le ciel. Ces impressionnantes structures modernes propulsent l'expérience des visiteurs vers de nouveaux sommets."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "biosphere_de_mtl_chapitre_4",
+    "numero": 4,
+    "responsable": "Nicolas",
+    "titre": "La biosphère de Montréal",
+    "scenes": [
+      {
+        "id": "contenu_scene_10",
+        "images": [
+          {
+            "id": "nuage_1_scene_10",
+            "src": "assets/images/chapitre_4/scene_10/nuage_1_scene_10.webp",
+            "alt": "Le nuage 1 de la scène 10"
+          },
+          {
+            "id": "nuage_2_scene_10",
+            "src": "assets/images/chapitre_4/scene_10/nuage_2_scene_10.webp",
+            "alt": "Le nuage 2 de la scène 10"
+          },
+          {
+            "id": "nuage_3_scene_10",
+            "src": "assets/images/chapitre_4/scene_10/nuage_3_scene_10.webp",
+            "alt": "Le nuage 3 de la scène 10"
+          },
+          {
+            "id": "nuage_4_scene_10",
+            "src": "assets/images/chapitre_4/scene_10/nuage_4_scene_10.webp",
+            "alt": "Le nuage 4 de la scène 10"
+          },
+          {
+            "id": "chantier_biosphere",
+            "src": "assets/images/chapitre_4/scene_10/chantier_biosphere_scene_10.webp",
+            "alt": "Le chantier de la biosphère de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_10",
+            "src": "assets/images/chapitre_4/scene_10/grand_panorama_foret_automne_scene_10.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 10"
+          },
+          {
+            "id": "sol_biosphere_chantier",
+            "src": "assets/images/chapitre_4/scene_10/sol_biosphere_chantier.webp",
+            "alt": "Le sol de la biosphère en chantier de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 10 : L'assemblage de la structure",
+          "description": "Conçue pour l'Expo 67, la Biosphère a nécessité l'assemblage minutieux d'un immense dôme géodésique en acier. Ce chantier audacieux a représenté un véritable défi d'ingénierie pour l'époque. La structure novatrice est rapidement devenue un symbole architectural marquant de Montréal."
+        }
+      },
+      {
+        "id": "contenu_scene_11",
+        "images": [
+          {
+            "id": "nuage_1_scene_11",
+            "src": "assets/images/chapitre_4/scene_11/nuage_1_scene_11.webp",
+            "alt": "Le nuage 1 de la scène 11"
+          },
+          {
+            "id": "nuage_2_scene_11",
+            "src": "assets/images/chapitre_4/scene_11/nuage_2_scene_11.webp",
+            "alt": "Le nuage 2 de la scène 11"
+          },
+          {
+            "id": "nuage_3_scene_11",
+            "src": "assets/images/chapitre_4/scene_11/nuage_3_scene_11.webp",
+            "alt": "Le nuage 3 de la scène 11"
+          },
+          {
+            "id": "nuage_4_scene_11",
+            "src": "assets/images/chapitre_4/scene_11/nuage_4_scene_11.webp",
+            "alt": "Le nuage 4 de la scène 11"
+          },
+          {
+            "id": "incendie_biosphere",
+            "src": "assets/images/chapitre_4/scene_11/incendie_biosphere_scene_11.webp",
+            "alt": "L'incendie de la biosphère de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_11",
+            "src": "assets/images/chapitre_4/scene_11/grand_panorama_foret_automne_scene_11.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 11"
+          },
+          {
+            "id": "sol_biosphere_incendie",
+            "src": "assets/images/chapitre_4/scene_11/sol_biosphere_incendie.webp",
+            "alt": "Le sol de la biosphère en incendie de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 11 : L'incendie de la structure",
+          "description": "En 1976, un spectaculaire incendie ravage la Biosphère de Montréal. Les flammes détruisent complètement son enveloppe d'acrylique transparente originale. Seul son majestueux squelette d'acier survit à ce puissant brasier."
+        }
+      },
+      {
+        "id": "contenu_scene_12",
+        "images": [
+          {
+            "id": "nuage_1_scene_12",
+            "src": "assets/images/chapitre_4/scene_12/nuage_1_scene_12.webp",
+            "alt": "Le nuage 1 de la scène 12"
+          },
+          {
+            "id": "nuage_2_scene_12",
+            "src": "assets/images/chapitre_4/scene_12/nuage_2_scene_12.webp",
+            "alt": "Le nuage 2 de la scène 12"
+          },
+          {
+            "id": "nuage_3_scene_12",
+            "src": "assets/images/chapitre_4/scene_12/nuage_3_scene_12.webp",
+            "alt": "Le nuage 3 de la scène 12"
+          },
+          {
+            "id": "nuage_4_scene_12",
+            "src": "assets/images/chapitre_4/scene_12/nuage_4_scene_12.webp",
+            "alt": "Le nuage 4 de la scène 12"
+          },
+          {
+            "id": "actuelle_biosphere",
+            "src": "assets/images/chapitre_4/scene_12/actuelle_biosphere_scene_12.webp",
+            "alt": "L'actuelle biosphère de la ville de Montréal"
+          },
+          {
+            "id": "actuelle_biosphere_illuminee",
+            "src": "assets/images/chapitre_4/scene_12/actuelle_biosphere_illuminee_scene_12.webp",
+            "alt": "L'actuelle biosphère illuminée de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_automne_scene_12",
+            "src": "assets/images/chapitre_4/scene_12/grand_panorama_foret_automne_scene_12.webp",
+            "alt": "Le grand panorama de la forêt d'automne de La Biosphère de la scène 12"
+          },
+          {
+            "id": "sol_biosphere_actuelle",
+            "src": "assets/images/chapitre_4/scene_12/sol_biosphere_actuelle.webp",
+            "alt": "Le sol de la biosphère actuelle de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
+          "sousTitre": "Scène 12 : La biosphère d'aujourd'hui",
+          "description": "Aujourd'hui, la Biosphère abrite un musée unique consacré à l'environnement. Son emblématique dôme d'acier se dresse toujours fièrement sur l'île Sainte-Hélène. À la nuit tombée, ses magnifiques illuminations subliment ce chef-d'œuvre architectural."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "stade_olympique_mtl_chapitre_5",
+    "numero": 5,
+    "responsable": "Christian",
+    "titre": "Le Stade Olympique de Montréal",
+    "scenes": [
+      {
+        "id": "contenu_scene_13",
+        "images": [
+          {
+            "id": "nuage_1_scene_13",
+            "src": "assets/images/chapitre_5/scene_13/nuage_1_scene_13.webp",
+            "alt": "Le nuage 1 de la scène 13"
+          },
+          {
+            "id": "nuage_2_scene_13",
+            "src": "assets/images/chapitre_5/scene_13/nuage_2_scene_13.webp",
+            "alt": "Le nuage 2 de la scène 13"
+          },
+          {
+            "id": "nuage_3_scene_13",
+            "src": "assets/images/chapitre_5/scene_13/nuage_3_scene_13.webp",
+            "alt": "Le nuage 3 de la scène 13"
+          },
+          {
+            "id": "nuage_4_scene_13",
+            "src": "assets/images/chapitre_5/scene_13/nuage_4_scene_13.webp",
+            "alt": "Le nuage 4 de la scène 13"
+          },
+          {
+            "id": "construction_grise_stade_olympique",
+            "src": "assets/images/chapitre_5/scene_13/construction_grise_stade_olympique_scene_13.webp",
+            "alt": "La construction gris du stade olympique de Montréal"
+          },
+          {
+            "id": "construction_couleur_stade_olympique",
+            "src": "assets/images/chapitre_5/scene_13/construction_couleur_stade_olympique_scene_13.webp",
+            "alt": "La contruction en couleur du stade olympique de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_13",
+            "src": "assets/images/chapitre_5/scene_13/grand_panorama_foret_scene_13.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 13"
+          },
+          {
+            "id": "sol_stade_construction",
+            "src": "assets/images/chapitre_5/scene_13/sol_stade_construction.webp",
+            "alt": "Le sol du stade en construction de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 13 : La construction du stade",
+          "description": "Lancé pour les Jeux de 1976, le chantier du stade fut d'une ampleur monumentale. L'assemblage de son impressionnante structure en béton a représenté un défi technique majeur. Cette œuvre audacieuse a définitivement transformé l'est de la ville."
+        }
+      },
+      {
+        "id": "contenu_scene_14",
+        "images": [
+          {
+            "id": "nuage_1_scene_14",
+            "src": "assets/images/chapitre_5/scene_14/nuage_1_scene_14.webp",
+            "alt": "Le nuage 1 de la scène 14"
+          },
+          {
+            "id": "nuage_2_scene_14",
+            "src": "assets/images/chapitre_5/scene_14/nuage_2_scene_14.webp",
+            "alt": "Le nuage 2 de la scène 14"
+          },
+          {
+            "id": "nuage_3_scene_14",
+            "src": "assets/images/chapitre_5/scene_14/nuage_3_scene_14.webp",
+            "alt": "Le nuage 3 de la scène 14"
+          },
+          {
+            "id": "nuage_4_scene_14",
+            "src": "assets/images/chapitre_5/scene_14/nuage_4_scene_14.webp",
+            "alt": "Le nuage 4 de la scène 14"
+          },
+          {
+            "id": "inauguration_stade_olympique",
+            "src": "assets/images/chapitre_5/scene_14/inauguration_stade_olympique_scene_14.webp",
+            "alt": "L'inauguration du stade olympique de la ville de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_14",
+            "src": "assets/images/chapitre_5/scene_14/grand_panorama_foret_scene_14.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 14"
+          },
+          {
+            "id": "sol_stade_inauguration",
+            "src": "assets/images/chapitre_5/scene_14/sol_stade_inauguration.webp",
+            "alt": "Le sol du stade à l'inauguration de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 14 : L'inauguration du stade",
+          "description": "Inauguré en 1976, le stade ouvre officiellement ses portes pour les Jeux olympiques d'été. Des milliers d'athlètes et de spectateurs du monde entier s'y rassemblent pour célébrer. Cet événement grandiose marque à jamais l'histoire sportive de la métropole."
+        }
+      },
+      {
+        "id": "contenu_scene_15",
+        "images": [
+          {
+            "id": "nuage_1_scene_15",
+            "src": "assets/images/chapitre_5/scene_15/nuage_1_scene_15.webp",
+            "alt": "Le nuage 1 de la scène 15"
+          },
+          {
+            "id": "nuage_2_scene_15",
+            "src": "assets/images/chapitre_5/scene_15/nuage_2_scene_15.webp",
+            "alt": "Le nuage 2 de la scène 15"
+          },
+          {
+            "id": "nuage_3_scene_15",
+            "src": "assets/images/chapitre_5/scene_15/nuage_3_scene_15.webp",
+            "alt": "Le nuage 3 de la scène 15"
+          },
+          {
+            "id": "nuage_4_scene_15",
+            "src": "assets/images/chapitre_5/scene_15/nuage_4_scene_15.webp",
+            "alt": "Le nuage 4 de la scène 15"
+          },
+          {
+            "id": "actuel_stade_olympique",
+            "src": "assets/images/chapitre_5/scene_15/actuel_stade_olympique_scene_15.webp",
+            "alt": "L'actuel stade olympique de Montréal"
+          },
+          {
+            "id": "actuel_stade_olympique_illumine",
+            "src": "assets/images/chapitre_5/scene_15/actuel_stade_olympique_illumine_scene_15.webp",
+            "alt": "L'actuel stade olympique illuminé de Montréal"
+          },
+          {
+            "id": "grand_panorama_foret_scene_15",
+            "src": "assets/images/chapitre_5/scene_15/grand_panorama_foret_scene_15.webp",
+            "alt": "Le grand panorama de la forêt du Stade Olympique de la scène 15"
+          },
+          {
+            "id": "sol_stade_actuel",
+            "src": "assets/images/chapitre_5/scene_15/sol_stade_actuel.webp",
+            "alt": "Le sol du stade actuel de la ville de Montréal"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
+          "sousTitre": "Scène 15 : Le stade d'aujourd'hui",
+          "description": "Aujourd'hui, le Stade olympique demeure une icône incontournable de Montréal. Sa célèbre tour inclinée, la plus haute au monde, veille toujours sur la métropole. La nuit, ses magnifiques illuminations mettent en valeur son architecture unique."
+        }
+      }
+    ]
+  },
+
+  {
+    "id": "edifice_le_1000_de_la_gauchetiere_chapitre_6",
+    "numero": 6,
+    "responsable": "Nicolas",
+    "titre": "L'édifice le 1000 de la Gauchetière",
+    "scenes": [
+      {
+        "id": "contenu_scene_16",
+        "images": [
+          {
+            "id": "nuage_1_scene_16",
+            "src": "assets/images/chapitre_6/scene_16/nuage_1_scene_16.webp",
+            "alt": "Le nuage 1 de la scène 16"
+          },
+          {
+            "id": "nuage_2_scene_16",
+            "src": "assets/images/chapitre_6/scene_16/nuage_2_scene_16.webp",
+            "alt": "Le nuage 2 de la scène 16"
+          },
+          {
+            "id": "nuage_3_scene_16",
+            "src": "assets/images/chapitre_6/scene_16/nuage_3_scene_16.webp",
+            "alt": "Le nuage 3 de la scène 16"
+          },
+          {
+            "id": "nuage_4_scene_16",
+            "src": "assets/images/chapitre_6/scene_16/nuage_4_scene_16.webp",
+            "alt": "Le nuage 4 de la scène 16"
+          },
+          {
+            "id": "skyline_montreal_scene_16",
+            "src": "assets/images/chapitre_6/scene_16/skyline_mtl_scene_16.webp",
+            "alt": "Le skyline de Montréal de la scène 16"
+          },
+          {
+            "id": "chantier_le_1000_de_la_gauchetiere",
+            "src": "assets/images/chapitre_6/scene_16/chantier_le_1000_de_la_gauchetiere_scene_16.webp",
+            "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_construction",
+            "src": "assets/images/chapitre_6/scene_16/sol_le_1000_construction.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière en construction"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 16 : La construction de l'édifice",
+          "description": "Érigé au début des années 1990, le 1000 de La Gauchetière a redessiné le ciel du centre-ville. Sa construction a repoussé les limites pour atteindre la hauteur maximale permise par le mont Royal. Ce chantier colossal a ainsi donné naissance au plus haut gratte-ciel de la métropole."
+        }
+      },
+      {
+        "id": "contenu_scene_17",
+        "images": [
+          {
+            "id": "nuage_1_scene_17",
+            "src": "assets/images/chapitre_6/scene_17/nuage_1_scene_17.webp",
+            "alt": "Le nuage 1 de la scène 17"
+          },
+          {
+            "id": "nuage_2_scene_17",
+            "src": "assets/images/chapitre_6/scene_17/nuage_2_scene_17.webp",
+            "alt": "Le nuage 2 de la scène 17"
+          },
+          {
+            "id": "nuage_3_scene_17",
+            "src": "assets/images/chapitre_6/scene_17/nuage_3_scene_17.webp",
+            "alt": "Le nuage 3 de la scène 17"
+          },
+          {
+            "id": "nuage_4_scene_17",
+            "src": "assets/images/chapitre_6/scene_17/nuage_4_scene_17.webp",
+            "alt": "Le nuage 4 de la scène 17"
+          },
+          {
+            "id": "skyline_montreal_scene_17",
+            "src": "assets/images/chapitre_6/scene_17/skyline_mtl_scene_17.webp",
+            "alt": "Le skyline de Montréal de la scène 17"
+          },
+          {
+            "id": "inauguration_le_1000_de_la_gauchetiere",
+            "src": "assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
+            "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_inauguration",
+            "src": "assets/images/chapitre_6/scene_17/sol_le_1000_inauguration.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière à l'inauguration"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 17 : L'inauguration de l'édifice",
+          "description": "Inauguré en 1992, le 1000 de La Gauchetière s'impose immédiatement au cœur du quartier des affaires. Le public y découvre son imposante architecture postmoderne et sa célèbre patinoire intérieure. Son ouverture couronne avec succès le plus haut sommet du ciel montréalais."
+        }
+      },
+      {
+        "id": "contenu_scene_18",
+        "images": [
+          {
+            "id": "nuage_1_scene_18",
+            "src": "assets/images/chapitre_6/scene_18/nuage_1_scene_18.webp",
+            "alt": "Le nuage 1 de la scène 18"
+          },
+          {
+            "id": "nuage_2_scene_18",
+            "src": "assets/images/chapitre_6/scene_18/nuage_2_scene_18.webp",
+            "alt": "Le nuage 2 de la scène 18"
+          },
+          {
+            "id": "nuage_3_scene_18",
+            "src": "assets/images/chapitre_6/scene_18/nuage_3_scene_18.webp",
+            "alt": "Le nuage 3 de la scène 18"
+          },
+          {
+            "id": "nuage_4_scene_18",
+            "src": "assets/images/chapitre_6/scene_18/nuage_4_scene_18.webp",
+            "alt": "Le nuage 4 de la scène 18"
+          },
+          {
+            "id": "skyline_montreal_scene_18",
+            "src": "assets/images/chapitre_6/scene_18/skyline_mtl_scene_18.webp",
+            "alt": "Le skyline de Montréal de la scène 18"
+          },
+          {
+            "id": "actuel_le_1000_de_la_gauchetiere",
+            "src": "assets/images/chapitre_6/scene_18/actuel_le_1000_de_la_gauchetiere_scene_18.webp",
+            "alt": "L'actuel édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "sol_le_1000_actuel",
+            "src": "assets/images/chapitre_6/scene_18/sol_le_1000_actuel.webp",
+            "alt": "Le sol de l'édifice le 1000 de la Gauchetière à l'actuel"
+          }
+        ],
+        "carte_texte": {
+          "titre": "CHAPITRE 06 | LE 1000",
+          "sousTitre": "Scène 18 : L'édifice d'aujourd'hui",
+          "description": "Le 1000 de La Gauchetière domine toujours le centre-ville de Montréal. Ce gratte-ciel emblématique demeure un carrefour essentiel pour les affaires et les transports. Sa silhouette unique reste un repère visuel incontournable."
+        }
+      }
+    ]
+  }
+]
