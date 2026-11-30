@@ -1,0 +1,139 @@
+/* CHAPITRE #1 (POSITIONNEMENT DES ÉLÉMENTS) | L’ORATOIRE SAINT-JOSEPH */
+/* RESPONSABLE(S) : CHRISTIAN MENDOZA */
+
+/* SCENE 1, SCÈNE 2 ET SCÈNE 3 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 1, 2 ET 3) */
+
+/* Le fond de la scène 1 est chaleureux. */
+#contenu_scene_1 {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Le fond de la scène 2 est doux. */
+#contenu_scene_2 {
+  background: var(--fond-ciel-doux);
+}
+
+/* Le fond de la scène 3 est lumineux. */
+#contenu_scene_3 {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 */
+
+/* Nuage 1 — en haut à gauche. */
+#contenu_scene_1 .nuage_1_scene_1,
+#contenu_scene_2 .nuage_1_scene_2,
+#contenu_scene_3 .nuage_1_scene_3 {
+  top: 9%;
+  left: 5%;
+  width: 18%;
+  z-index: 3;
+}
+
+/* Nuage 2 — en bas à gauche. */
+#contenu_scene_1 .nuage_2_scene_1,
+#contenu_scene_2 .nuage_2_scene_2,
+#contenu_scene_3 .nuage_2_scene_3 {
+  top: 30%;
+  left: 16%;
+  width: 19%;
+  z-index: 3;
+}
+
+/* Nuage 3 — en haut à droite. */
+#contenu_scene_1 .nuage_3_scene_1,
+#contenu_scene_2 .nuage_3_scene_2,
+#contenu_scene_3 .nuage_3_scene_3 {
+  top: 7%;
+  left: 62%;
+  width: 18%;
+  z-index: 3;
+}
+
+/* Nuage 4 — en bas, à droite. */
+#contenu_scene_1 .nuage_4_scene_1,
+#contenu_scene_2 .nuage_4_scene_2,
+#contenu_scene_3 .nuage_4_scene_3 {
+  top: 29%;
+  right: 8%;
+  width: 13%;
+  z-index: 3;
+}
+
+/* La montagne dépasse du cadre pour remplir le bas et les côtés. */
+#contenu_scene_1 .montagne_mont_royal_scene_1,
+#contenu_scene_2 .montagne_mont_royal_scene_2,
+#contenu_scene_3 .montagne_mont_royal_scene_3 {
+  bottom: -45%;
+  left: 50%;
+  width: 120%;
+  height: auto;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* BATIMENTS DES SCÈNES 1, 2 ET 3 */
+
+/* Scène 1 | La petite chapelle */
+#contenu_scene_1 .petite_chapelle {
+  bottom: 44.5%;
+  left: 50%;
+  height: 50%;
+  max-width: 70%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Scène 2 | Le chantier de l'oratoire */
+#contenu_scene_2 .chantier_oratoire {
+  bottom: 44.5%;
+  left: 49.7%;
+  height: 50%;
+  max-width: 70%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Scène 3 | L’Oratoire actuel */
+#contenu_scene_3 .actuel_oratoire {
+  bottom: 45.5%;
+  left: 49.9%;
+  height: 50%;
+  max-width: 70%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Je cache par l'instant la version illuminée de l'oratoire dans la scène 3. */
+#contenu_scene_3 .actuel_oratoire_illuminee {
+  display: none;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 1, 2 ET 3 */
+
+/* Je positionne les cartes de texte devant le decor dans chaque scène. */
+#contenu_scene_1 .carte-texte,
+#contenu_scene_2 .carte-texte,
+#contenu_scene_3 .carte-texte {
+  position: absolute;
+  bottom: 7%;
+  width: 44%;
+  z-index: 4;
+}
+
+/* Je positionne la carte de texte de la scène 1 et 2 à gauche */
+#contenu_scene_1 .carte-texte,
+#contenu_scene_3 .carte-texte {
+  left: 4%;
+}
+
+/* Je positionne la carte de texte de la scène 2 à droite */
+#contenu_scene_2 .carte-texte {
+  right: 4%;
+}
