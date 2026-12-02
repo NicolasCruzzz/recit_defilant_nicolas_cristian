@@ -4,82 +4,128 @@
 /* SCENE 13, SCÈNE 14 ET SCÈNE 15 */
 /* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
 
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 13, 14 ET 15) */
+
+/* Le fond de la scène 13 est chaleureux. */
+#contenu_scene_13 {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Le fond de la scène 14 est doux. */
+#contenu_scene_14 {
+  background: var(--fond-ciel-doux);
+}
+
+/* Le fond de la scène 15 est lumineux. */
+#contenu_scene_15 {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* ENSEMBLE DES NUAGES DES SCÈNES 13, 14 ET 15 */
+
+/* Nuage 1 — en haut à gauche. */
 #contenu_scene_13 .nuage_1_scene_13,
 #contenu_scene_14 .nuage_1_scene_14,
 #contenu_scene_15 .nuage_1_scene_15 {
-  left: 5%;
   top: 9%;
+  left: 5%;
   width: 18%;
-  z-index: 1;
-}
-
-#contenu_scene_13 .nuage_2_scene_13,
-#contenu_scene_14 .nuage_2_scene_14,
-#contenu_scene_15 .nuage_2_scene_15 {
-  left: 16%;
-  top: 30%;
-  width: 19%;
-  z-index: 1;
-}
-
-#contenu_scene_13 .nuage_3_scene_13,
-#contenu_scene_14 .nuage_3_scene_14,
-#contenu_scene_15 .nuage_3_scene_15 {
-  left: 62%;
-  top: 7%;
-  width: 18%;
-  z-index: 1;
-}
-
-#contenu_scene_13 .nuage_4_scene_13,
-#contenu_scene_14 .nuage_4_scene_14,
-#contenu_scene_15 .nuage_4_scene_15 {
-  right: 8%;
-  top: 29%;
-  width: 13%;
-  z-index: 1;
-}
-
-#contenu_scene_13 .construction_couleur_stade_olympique,
-#contenu_scene_14 .inauguration_stade_olympique,
-#contenu_scene_15 .actuel_stade_olympique {
-  left: 50%;
-  bottom: 12%;
-  width: 72%;
-  max-height: 70%;
-  object-fit: contain;
-  transform: translateX(-50%);
   z-index: 4;
 }
 
-#contenu_scene_13 .grand_panorama_foret_scene_13,
-#contenu_scene_14 .grand_panorama_foret_scene_14,
-#contenu_scene_15 .grand_panorama_foret_scene_15 {
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  z-index: 5;
+/* Nuage 2 — en bas à gauche. */
+#contenu_scene_13 .nuage_2_scene_13,
+#contenu_scene_14 .nuage_2_scene_14,
+#contenu_scene_15 .nuage_2_scene_15 {
+  top: 30%;
+  left: 16%;
+  width: 19%;
+  z-index: 4;
 }
 
-#contenu_scene_13 .sol_stade_construction,
-#contenu_scene_14 .sol_stade_inauguration,
-#contenu_scene_15 .sol_stade_actuel {
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 19%;
-  object-fit: fill;
+/* Nuage 3 — en haut à droite. */
+#contenu_scene_13 .nuage_3_scene_13,
+#contenu_scene_14 .nuage_3_scene_14,
+#contenu_scene_15 .nuage_3_scene_15 {
+  top: 7%;
+  left: 62%;
+  width: 18%;
+  z-index: 4;
+}
+
+/* Nuage 4 — en bas, à droite. */
+#contenu_scene_13 .nuage_4_scene_13,
+#contenu_scene_14 .nuage_4_scene_14,
+#contenu_scene_15 .nuage_4_scene_15 {
+  top: 29%;
+  right: 8%;
+  width: 13%;
+  z-index: 4;
+}
+
+/* Positionnement du stade olympique dans les scènes 13, 14 et 15 */
+#contenu_scene_13 .construction_grise_stade_olympique,
+#contenu_scene_13 .construction_couleur_stade_olympique,
+#contenu_scene_14 .inauguration_stade_olympique,
+#contenu_scene_15 .actuel_stade_olympique,
+#contenu_scene_15 .actuel_stade_olympique_illumine {
+  left: 50%;
+  width: auto;
+  height: 60%;
+  bottom: 24%;
+  object-fit: contain;
+  transform: translateX(-50%);
   z-index: 2;
 }
 
+/* Je cache la construction (version couleur et version illuminée) du stade olympique dans les scènes 13 et 15. */
+#contenu_scene_13 .construction_couleur_stade_olympique,
+#contenu_scene_15 .actuel_stade_olympique_illumine {
+  display: none;
+}
+
+/* Positionnement du grand panorama de la forêt dans les scènes 13, 14 et 15 */
+#contenu_scene_13 .grand_panorama_foret_scene_13,
+#contenu_scene_14 .grand_panorama_foret_scene_14,
+#contenu_scene_15 .grand_panorama_foret_scene_15 {
+  width: 120%;
+  left: 50%;
+  bottom: -80%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Positionnement du sol dans les scènes 13, 14 et 15 */
+#contenu_scene_13 .sol_stade_construction,
+#contenu_scene_14 .sol_stade_inauguration,
+#contenu_scene_15 .sol_stade_actuel {
+  width: 100%;
+  left: 50%;
+  bottom: -45%;
+  transform: translateX(-50%) scaleX(1.02);
+  z-index: 1;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 13, 14 ET 15 */
+
+/* Je positionne les cartes de texte devant le decor dans chaque scène. */
+#contenu_scene_13 .carte-texte,
+#contenu_scene_14 .carte-texte,
+#contenu_scene_15 .carte-texte {
+  position: absolute;
+  bottom: 7%;
+  width: 44%;
+  z-index: 4;
+}
+
+/* Je positionne la carte de texte de la scène 13 et 15 à gauche */
 #contenu_scene_13 .carte-texte,
 #contenu_scene_15 .carte-texte {
-  bottom: 7%;
   left: 4%;
 }
 
+/* Je positionne la carte de texte de la scène 14 à droite */
 #contenu_scene_14 .carte-texte {
-  bottom: 7%;
   right: 4%;
 }
 
@@ -88,5 +134,104 @@
 /* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
 
 @media (max-width: 440px) {
-  
+  /* Les trois cartes sont centrées en haut de leur scène. */
+  #contenu_scene_13 .carte-texte,
+  #contenu_scene_14 .carte-texte,
+  #contenu_scene_15 .carte-texte {
+    top: 3%;
+    bottom: auto;
+    left: 6%;
+    right: auto;
+    width: 88%;
+    padding: 20px;
+  }
+
+  #stade_olympique_mtl_chapitre_5 .carte-texte h3 {
+    font-size: 18px;
+  }
+
+  #stade_olympique_mtl_chapitre_5 .carte-texte h4 {
+    font-size: 16px;
+  }
+
+  #stade_olympique_mtl_chapitre_5 .carte-texte p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* ENSEMBLE DES NUAGES DES SCÈNES 13, 14 ET 15 */
+
+  /* Nuage 1 — en haut à gauche. */
+  #contenu_scene_13 .nuage_1_scene_13,
+  #contenu_scene_14 .nuage_1_scene_14,
+  #contenu_scene_15 .nuage_1_scene_15 {
+    top: 32%;
+    left: 7%;
+    width: 27%;
+  }
+
+  /* Nuage 2 — en bas à gauche. */
+  #contenu_scene_13 .nuage_2_scene_13,
+  #contenu_scene_14 .nuage_2_scene_14,
+  #contenu_scene_15 .nuage_2_scene_15 {
+    top: 46%;
+    left: 21%;
+    width: 28%;
+  }
+
+  /* Nuage 3 — en haut à droite. */
+  #contenu_scene_13 .nuage_3_scene_13,
+  #contenu_scene_14 .nuage_3_scene_14,
+  #contenu_scene_15 .nuage_3_scene_15 {
+    top: 31%;
+    left: 51%;
+    width: 27%;
+  }
+
+  /* Nuage 4 — en bas, à droite. */
+  #contenu_scene_13 .nuage_4_scene_13,
+  #contenu_scene_14 .nuage_4_scene_14,
+  #contenu_scene_15 .nuage_4_scene_15 {
+    top: 45%;
+    right: 11%;
+    width: 20%;
+  }
+
+  /* Positionnement du sol dans les scènes 13, 14 et 15 */
+  #contenu_scene_13 .sol_stade_construction,
+  #contenu_scene_14 .sol_stade_inauguration,
+  #contenu_scene_15 .sol_stade_actuel {
+    width: 100%;
+    height: 27%;
+    bottom: -8%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.8);
+    transform-origin: center bottom;
+  }
+
+  /* Positionnement du grand panorama de la forêt dans les scènes 13, 14 et 15 */
+  #contenu_scene_13 .grand_panorama_foret_scene_13,
+  #contenu_scene_14 .grand_panorama_foret_scene_14,
+  #contenu_scene_15 .grand_panorama_foret_scene_15 {
+    width: 100%;
+    height: 27%;
+    bottom: -6.1%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%) scale(1.4);
+    transform-origin: center bottom;
+  }
+
+  /* BATIMENTS DES SCÈNES 13, 14 ET 15 */
+
+  /* Positionnement du stade olympique dans les scènes 13, 14 et 15 */
+  #contenu_scene_13 .construction_grise_stade_olympique,
+  #contenu_scene_13 .construction_couleur_stade_olympique,
+  #contenu_scene_14 .inauguration_stade_olympique,
+  #contenu_scene_15 .actuel_stade_olympique,
+  #contenu_scene_15 .actuel_stade_olympique_illumine {
+    height: 25%;
+    bottom: 28.95%;
+  }
 }

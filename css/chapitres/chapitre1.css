@@ -155,21 +155,25 @@
     padding: 20px;
   }
 
+  /* Je réduis la taille du titre de la carte de texte. */
   #oratoire_chapitre_1 .carte-texte h3 {
     font-size: 18px;
   }
 
+  /* Je réduis la taille du sous-titre de la carte de texte. */
   #oratoire_chapitre_1 .carte-texte h4 {
     font-size: 16px;
   }
 
+  /* Je réduis la taille du texte description de la carte de texte. */
   #oratoire_chapitre_1 .carte-texte p {
     font-size: 14px;
     line-height: 1.5;
-    text-align: justify;
   }
 
-  /* Première rangée de nuages, sous la carte. */
+  /* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 */
+
+  /* Nuage 1 — en haut à gauche. */
   #contenu_scene_1 .nuage_1_scene_1,
   #contenu_scene_2 .nuage_1_scene_2,
   #contenu_scene_3 .nuage_1_scene_3 {
@@ -178,15 +182,7 @@
     width: 27%;
   }
 
-  #contenu_scene_1 .nuage_3_scene_1,
-  #contenu_scene_2 .nuage_3_scene_2,
-  #contenu_scene_3 .nuage_3_scene_3 {
-    top: 31.5%;
-    left: 51%;
-    width: 27%;
-  }
-
-  /* Deuxième rangée, près du sommet des bâtiments. */
+  /* Nuage 2 — en bas à gauche. */
   #contenu_scene_1 .nuage_2_scene_1,
   #contenu_scene_2 .nuage_2_scene_2,
   #contenu_scene_3 .nuage_2_scene_3 {
@@ -195,12 +191,22 @@
     width: 28%;
   }
 
+  /* Nuage 3 — en haut à droite. */
+  #contenu_scene_1 .nuage_3_scene_1,
+  #contenu_scene_2 .nuage_3_scene_2,
+  #contenu_scene_3 .nuage_3_scene_3 {
+    top: 31%;
+    left: 51%;
+    width: 27%;
+  }
+
+  /* Nuage 4 — en bas, à droite. */
   #contenu_scene_1 .nuage_4_scene_1,
   #contenu_scene_2 .nuage_4_scene_2,
   #contenu_scene_3 .nuage_4_scene_3 {
     top: 45%;
     right: 11%;
-    width: 19%;
+    width: 20%;
   }
 
   /* Élargir la montagne pour que le décor déborde des deux côtés. */
