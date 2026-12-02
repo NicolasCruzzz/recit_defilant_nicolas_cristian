@@ -1,0 +1,280 @@
+/* CHAPITRE #3 (POSITIONNEMENT DES ÉLÉMENTS) | LA RONDE */
+/* RESPONSABLE(S) : NICOLAS CRUZ */
+
+/* SCENE 7, SCÈNE 8 ET SCÈNE 9 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 7, 8 ET 9) */
+
+/* Le fond de la scène 7 est chaleureux. */
+#contenu_scene_7 {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Le fond de la scène 8 est doux. */
+#contenu_scene_8 {
+  background: var(--fond-ciel-doux);
+}
+
+/* Le fond de la scène 9 est lumineux. */
+#contenu_scene_9 {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* ENSEMBLE DES NUAGES DES SCÈNES 7, 8 ET 9 */
+
+/* Nuage 1 — en haut à gauche. */
+#contenu_scene_7 .nuage_1_scene_7,
+#contenu_scene_8 .nuage_1_scene_8,
+#contenu_scene_9 .nuage_1_scene_9 {
+  left: 5%;
+  top: 9%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 2 — en bas à gauche. */
+#contenu_scene_7 .nuage_2_scene_7,
+#contenu_scene_8 .nuage_2_scene_8,
+#contenu_scene_9 .nuage_2_scene_9 {
+  left: 16%;
+  top: 30%;
+  width: 19%;
+  z-index: 1;
+}
+
+/* Nuage 3 — en haut à droite. */
+#contenu_scene_7 .nuage_3_scene_7,
+#contenu_scene_8 .nuage_3_scene_8,
+#contenu_scene_9 .nuage_3_scene_9 {
+  left: 62%;
+  top: 7%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 4 — en bas, à droite. */
+#contenu_scene_7 .nuage_4_scene_7,
+#contenu_scene_8 .nuage_4_scene_8,
+#contenu_scene_9 .nuage_4_scene_9 {
+  right: 8%;
+  top: 29%;
+  width: 13%;
+  z-index: 1;
+}
+
+/* SOL DE LA RONDE DES SCÈNES 7, 8 ET 9 */
+
+/* Scène 7 | Le sol de l'ouverture */
+#contenu_scene_7 .sol_la_ronde_ouverture {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 16%;
+  object-fit: fill;
+  z-index: 1;
+}
+
+/* Scène 8 | Le sol de l'expansion, plus haut que dans les autres scènes */
+#contenu_scene_8 .sol_la_ronde_expansion {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 29%;
+  object-fit: fill;
+  z-index: 1;
+}
+
+/* Scène 9 | Le sol actuel */
+#contenu_scene_9 .sol_la_ronde_actuelle {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 12%;
+  object-fit: fill;
+  z-index: 1;
+}
+
+/* LA GRANDE TOUR DES SCÈNES 7 ET 8 */
+
+/* Scène 7 | La grande tour, à droite de la grande roue */
+#contenu_scene_7 .grande_tour {
+  left: 63%;
+  bottom: 33%;
+  height: 47%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Scène 8 | La grande tour est plus petite et plus loin */
+#contenu_scene_8 .grande_tour {
+  left: 47%;
+  bottom: 27%;
+  height: 35%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* LA GRANDE ROUE DES SCÈNES 7 ET 8 */
+
+/* Scène 7 | La grande roue complète */
+#contenu_scene_7 .grande_roue_complete {
+  left: 38.5%;
+  bottom: 14%;
+  height: 63%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Scène 8 | La grande roue complète est plus petite */
+#contenu_scene_8 .grande_roue_complete {
+  left: 33.5%;
+  bottom: 19%;
+  height: 38%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Je cache par l'instant les pièces de la grande roue (la roue complète suffit pour le storyboard). */
+#contenu_scene_7 .structure_grande_roue,
+#contenu_scene_7 .cabines_grande_roue,
+#contenu_scene_7 .grande_roue_metallique,
+#contenu_scene_8 .structure_grande_roue,
+#contenu_scene_8 .cabines_grande_roue,
+#contenu_scene_8 .grande_roue_metallique {
+  display: none;
+}
+
+/* SCÈNE 7 | LE PETIT PANORAMA DE LA FORÊT */
+#contenu_scene_7 .petit_panorama_foret_scene_7 {
+  left: 0;
+  bottom: 10%;
+  width: 100%;
+  height: 30%;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* SCÈNE 7 | LES RAILS ET LES WAGONS DU TRAIN */
+#contenu_scene_7 .rails_train {
+  left: 0;
+  bottom: -2%;
+  width: 100%;
+  height: 59%;
+  object-fit: fill;
+  z-index: 4;
+}
+
+#contenu_scene_7 .wagons_train {
+  left: 50.5%;
+  bottom: 20%;
+  height: 42.5%;
+  transform: translateX(-50%);
+  z-index: 5;
+}
+
+/* SCÈNE 8 | LA MONTAGNE RUSSE */
+#contenu_scene_8 .montagne_russe {
+  left: 0;
+  bottom: 3%;
+  height: 38%;
+  z-index: 3;
+}
+
+/* SCÈNE 8 | LE BATEAU PIRATE ET SA STRUCTURE */
+#contenu_scene_8 .structure_bateau_pirate {
+  left: 81.5%;
+  bottom: 11%;
+  height: 46%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Le bateau a exactement la même boîte que sa structure (même left, bottom et height).
+   Il pivote autour du sommet de la structure (point d'attache du bras). */
+#contenu_scene_8 .bateau_pirate {
+  left: 81.5%;
+  bottom: 11%;
+  height: 46%;
+  transform: translateX(-50%) translate(-30%, -4%) rotate(72deg) scale(0.85);
+  transform-origin: 50% 7%;
+  z-index: 4;
+}
+
+/* SCÈNE 9 | LE GOLIATH */
+#contenu_scene_9 .goliath {
+  left: 0;
+  bottom: 18%;
+  width: 100%;
+  height: 42%;
+  object-fit: fill;
+  transform: scaleX(-1);
+  z-index: 2;
+}
+
+/* SCÈNE 9 | LE TITAN ET SON DISQUE */
+#contenu_scene_9 .structure_titan {
+  left: 38.5%;
+  bottom: 20%;
+  height: 43%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+#contenu_scene_9 .disque_titan {
+  left: 53.5%;
+  bottom: 55%;
+  height: 15%;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+/* SCÈNE 9 | LE GRAND PANORAMA DE LA FORÊT */
+#contenu_scene_9 .grand_panorama_foret_scene_9 {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 28%;
+  object-fit: fill;
+  z-index: 5;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 7, 8 ET 9 */
+
+#contenu_scene_7 .carte-texte,
+#contenu_scene_8 .carte-texte,
+#contenu_scene_9 .carte-texte {
+  position: absolute;
+  bottom: 7%;
+  width: 44%;
+  z-index: 6;
+}
+
+/* Je positionne la carte de texte de la scène 7 et 9 à droite */
+#contenu_scene_7 .carte-texte,
+#contenu_scene_9 .carte-texte {
+  right: 4%;
+}
+
+/* Je positionne la carte de texte de la scène 8 à gauche */
+#contenu_scene_8 .carte-texte {
+  left: 4%;
+}
+
+/* CHAPITRE #3 (POSITIONNEMENT DES ÉLÉMENTS) | LA RONDE */
+/* SCENE 7, SCÈNE 8 ET SCÈNE 9 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Les trois cartes sont centrées en haut de leur scène. */
+  #contenu_scene_7 .carte-texte,
+  #contenu_scene_8 .carte-texte,
+  #contenu_scene_9 .carte-texte {
+    top: 3%;
+    bottom: auto;
+    left: 6%;
+    right: auto;
+    width: 88%;
+    padding: 20px;
+  }
+}

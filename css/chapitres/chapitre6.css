@@ -1,0 +1,170 @@
+/* CHAPITRE #6 (POSITIONNEMENT DES ÉLÉMENTS) | LE 1000 DE LA GAUCHETIÈRE */
+/* RESPONSABLE(S) : NICOLAS CRUZ */
+
+/* SCENE 16, SCÈNE 17 ET SCÈNE 18 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 16, 17 ET 18) */
+
+/* Le fond de la scène 16 est chaleureux. */
+#contenu_scene_16 {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Le fond de la scène 17 est doux. */
+#contenu_scene_17 {
+  background: var(--fond-ciel-doux);
+}
+
+/* Le fond de la scène 18 est lumineux. */
+#contenu_scene_18 {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* ENSEMBLE DES NUAGES DES SCÈNES 16, 17 ET 18 */
+
+/* Nuage 1 — en haut à gauche. */
+#contenu_scene_16 .nuage_1_scene_16,
+#contenu_scene_17 .nuage_1_scene_17,
+#contenu_scene_18 .nuage_1_scene_18 {
+  left: 5%;
+  top: 9%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 2 — en bas à gauche. */
+#contenu_scene_16 .nuage_2_scene_16,
+#contenu_scene_17 .nuage_2_scene_17,
+#contenu_scene_18 .nuage_2_scene_18 {
+  left: 16%;
+  top: 30%;
+  width: 19%;
+  z-index: 1;
+}
+
+/* Nuage 3 — en haut à droite. */
+#contenu_scene_16 .nuage_3_scene_16,
+#contenu_scene_17 .nuage_3_scene_17,
+#contenu_scene_18 .nuage_3_scene_18 {
+  left: 62%;
+  top: 7%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 4 — en bas, à droite. */
+#contenu_scene_16 .nuage_4_scene_16,
+#contenu_scene_17 .nuage_4_scene_17,
+#contenu_scene_18 .nuage_4_scene_18 {
+  right: 8%;
+  top: 29%;
+  width: 13%;
+  z-index: 1;
+}
+
+/* LE SOL NOIR DES SCÈNES 16, 17 ET 18 */
+#contenu_scene_16 .sol_le_1000_construction,
+#contenu_scene_17 .sol_le_1000_inauguration,
+#contenu_scene_18 .sol_le_1000_actuel {
+  left: 0;
+  bottom: -1.5%;
+  width: 100%;
+  height: 28%;
+  object-fit: fill;
+  z-index: 1;
+}
+
+/* LE SKYLINE DE MONTRÉAL (BÂTIMENTS NOIRS ET PONT) DES SCÈNES 16, 17 ET 18 */
+#contenu_scene_16 .skyline_montreal_scene_16,
+#contenu_scene_17 .skyline_montreal_scene_17,
+#contenu_scene_18 .skyline_montreal_scene_18 {
+  left: 0;
+  bottom: 2.5%;
+  width: 100%;
+  height: 87.5%;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* L'ÉDIFICE LE 1000 DE LA GAUCHETIÈRE */
+
+/* Scène 16 | Le chantier de l'édifice */
+#contenu_scene_16 .chantier_le_1000_de_la_gauchetiere {
+  left: 51.5%;
+  bottom: 19.5%;
+  height: 58.5%;
+  max-width: 50%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Scène 17 | L'inauguration de l'édifice */
+#contenu_scene_17 .inauguration_le_1000_de_la_gauchetiere {
+  left: 51.5%;
+  bottom: 19.5%;
+  height: 58.5%;
+  max-width: 50%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Scène 18 | L'édifice d'aujourd'hui */
+#contenu_scene_18 .actuel_le_1000_de_la_gauchetiere {
+  left: 51.5%;
+  bottom: 19.5%;
+  height: 58.5%;
+  max-width: 50%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 16, 17 ET 18 */
+
+#contenu_scene_16 .carte-texte,
+#contenu_scene_17 .carte-texte,
+#contenu_scene_18 .carte-texte {
+  position: absolute;
+  top: 7%;
+  width: 44%;
+  z-index: 6;
+}
+
+/* Je positionne la carte de texte de la scène 16 et 18 à droite */
+#contenu_scene_16 .carte-texte,
+#contenu_scene_18 .carte-texte {
+  right: 4%;
+}
+
+/* Je positionne la carte de texte de la scène 17 à gauche */
+#contenu_scene_17 .carte-texte {
+  left: 4%;
+}
+
+/* CHAPITRE #6 (POSITIONNEMENT DES ÉLÉMENTS) | LE 1000 DE LA GAUCHETIÈRE */
+/* SCENE 16, SCÈNE 17 ET SCÈNE 18 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Les trois cartes sont centrées en haut de leur scène. */
+  #contenu_scene_16 .carte-texte,
+  #contenu_scene_17 .carte-texte,
+  #contenu_scene_18 .carte-texte {
+    top: 3%;
+    left: 6%;
+    right: auto;
+    width: 88%;
+    padding: 20px;
+  }
+}
+
+/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
+@media (max-width: 834px) {
+}
+
+/* FORMAT MOBILE — IPHONE 18 PRO : 402 × 874 */
+@media (max-width: 402px) {
+}

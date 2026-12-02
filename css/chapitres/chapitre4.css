@@ -1,0 +1,161 @@
+/* CHAPITRE #4 (POSITIONNEMENT DES ÉLÉMENTS) | LA BIOSPHÈRE DE MTL */
+/* RESPONSABLE(S) : NICOLAS CRUZ */
+
+/* SCENE 10, SCÈNE 11 ET SCÈNE 12 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+
+/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 10, 11 ET 12) */
+
+/* Le fond de la scène 10 est chaleureux. */
+#contenu_scene_10 {
+  background: var(--fond-ciel-chaleureux);
+}
+
+/* Le fond de la scène 11 est doux. */
+#contenu_scene_11 {
+  background: var(--fond-ciel-doux);
+}
+
+/* Le fond de la scène 12 est lumineux. */
+#contenu_scene_12 {
+  background: var(--fond-ciel-lumineux);
+}
+
+/* ENSEMBLE DES NUAGES DES SCÈNES 10, 11 ET 12 */
+
+/* Nuage 1 — en haut à gauche. */
+#contenu_scene_10 .nuage_1_scene_10,
+#contenu_scene_11 .nuage_1_scene_11,
+#contenu_scene_12 .nuage_1_scene_12 {
+  left: 5%;
+  top: 9%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 2 — en bas à gauche. */
+#contenu_scene_10 .nuage_2_scene_10,
+#contenu_scene_11 .nuage_2_scene_11,
+#contenu_scene_12 .nuage_2_scene_12 {
+  left: 16%;
+  top: 30%;
+  width: 19%;
+  z-index: 1;
+}
+
+/* Nuage 3 — en haut à droite. */
+#contenu_scene_10 .nuage_3_scene_10,
+#contenu_scene_11 .nuage_3_scene_11,
+#contenu_scene_12 .nuage_3_scene_12 {
+  left: 62%;
+  top: 7%;
+  width: 18%;
+  z-index: 1;
+}
+
+/* Nuage 4 — en bas, à droite. */
+#contenu_scene_10 .nuage_4_scene_10,
+#contenu_scene_11 .nuage_4_scene_11,
+#contenu_scene_12 .nuage_4_scene_12 {
+  right: 8%;
+  top: 29%;
+  width: 13%;
+  z-index: 1;
+}
+
+/* SOL DE LA BIOSPHÈRE DES SCÈNES 10, 11 ET 12 */
+#contenu_scene_10 .sol_biosphere_chantier,
+#contenu_scene_11 .sol_biosphere_incendie,
+#contenu_scene_12 .sol_biosphere_actuelle {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 10%;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* LA BIOSPHÈRE DES SCÈNES 10, 11 ET 12 */
+
+/* Scène 10 | Le chantier avec la grue, plus large à cause de la grue à gauche */
+#contenu_scene_10 .chantier_biosphere {
+  left: 49%;
+  bottom: -12%;
+  height: 90%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Scène 11 | L'incendie, un peu à gauche du centre */
+#contenu_scene_11 .incendie_biosphere {
+  left: 50.5%;
+  bottom: -2%;
+  height: 92%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Scène 12 | La biosphère actuelle */
+#contenu_scene_12 .actuelle_biosphere {
+  left: 46.5%;
+  bottom: -13%;
+  height: 82%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+/* Je cache par l'instant la version illuminée de la biosphère dans la scène 12. */
+#contenu_scene_12 .actuelle_biosphere_illuminee {
+  display: none;
+}
+
+/* LE GRAND PANORAMA DE LA FORÊT D'AUTOMNE DES SCÈNES 10, 11 ET 12 */
+#contenu_scene_10 .grand_panorama_foret_automne_scene_10,
+#contenu_scene_11 .grand_panorama_foret_automne_scene_11,
+#contenu_scene_12 .grand_panorama_foret_automne_scene_12 {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 30%;
+  object-fit: fill;
+  z-index: 2;
+}
+
+/* CARTES DE TEXTE DES SCÈNES 10, 11 ET 12 */
+
+#contenu_scene_10 .carte-texte,
+#contenu_scene_11 .carte-texte,
+#contenu_scene_12 .carte-texte {
+  position: absolute;
+  top: 7%;
+  width: 44%;
+  z-index: 6;
+}
+
+/* Je positionne la carte de texte de la scène 10 et 12 à gauche */
+#contenu_scene_10 .carte-texte,
+#contenu_scene_12 .carte-texte {
+  left: 4%;
+}
+
+/* Je positionne la carte de texte de la scène 11 à droite */
+#contenu_scene_11 .carte-texte {
+  right: 4%;
+}
+
+/* CHAPITRE #4 (POSITIONNEMENT DES ÉLÉMENTS) | LA BIOSPHÈRE DE MTL */
+/* SCENE 10, SCÈNE 11 ET SCÈNE 12 */
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+
+@media (max-width: 440px) {
+  /* Les trois cartes sont centrées en haut de leur scène. */
+  #contenu_scene_10 .carte-texte,
+  #contenu_scene_11 .carte-texte,
+  #contenu_scene_12 .carte-texte {
+    top: 3%;
+    left: 6%;
+    right: auto;
+    width: 88%;
+    padding: 20px;
+  }
+}
