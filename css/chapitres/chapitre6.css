@@ -30,7 +30,7 @@
   left: 5%;
   top: 9%;
   width: 18%;
-  z-index: 1;
+  z-index: 0;
 }
 
 /* Nuage 2 — en bas à gauche. */
@@ -40,7 +40,7 @@
   left: 16%;
   top: 30%;
   width: 19%;
-  z-index: 1;
+  z-index: 0;
 }
 
 /* Nuage 3 — en haut à droite. */
@@ -50,7 +50,7 @@
   left: 62%;
   top: 7%;
   width: 18%;
-  z-index: 1;
+  z-index: 0;
 }
 
 /* Nuage 4 — en bas, à droite. */
@@ -60,7 +60,7 @@
   right: 8%;
   top: 29%;
   width: 13%;
-  z-index: 1;
+  z-index: 0;
 }
 
 /* LE SOL NOIR DES SCÈNES 16, 17 ET 18 */
