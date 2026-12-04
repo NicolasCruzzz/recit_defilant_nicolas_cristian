@@ -11,6 +11,9 @@ import * as chapitre4 from "./chapitres/chapitre4.js";
 import * as chapitre5 from "./chapitres/chapitre5.js";
 import * as chapitre6 from "./chapitres/chapitre6.js";
 
+// La fonction createNavigation() est utilisée pour créer la navigation du récit.
+import { createNavigation } from "./composants/navigation.js";
+
 // La fonction creerCarteTexte() est utilisée par les modules pour créer des cartes de texte.
 import { creerCarteTexte } from "./composants/carte_texte.js";
 
@@ -106,6 +109,22 @@ async function init() {
 
   // Recalculer les repères de défilement une fois le récit inséré.
   ScrollTrigger.refresh();
+
+  // on recupère les sections des chapitres après leur insertion dans le récit.
+  const chaptersNodeList = recit.querySelectorAll(".chapitre");
+  // On affiche la liste des sections dans la console.
+  console.log(chaptersNodeList);
+
+  // On met en place les données du menu avec l’identifiant et le titre de chaque chapitre.
+  const chaptersArr = Array.from(chaptersNodeList).map((section) => ({
+    id: section.id,
+    titre: section.querySelector("h2").textContent,
+  }));
+  // On affiche les données du menu dans la console.
+  console.log(chaptersArr);
+
+  // On démarre les deux composants Vue et je les rends accessibles dans la console.
+  window.nav = createNavigation(chaptersArr);
 }
 
 // Lancer le chargement et la construction du récit.

@@ -137,7 +137,7 @@
     "id": "metro_montreal_chapitre_2",
     "numero": 2,
     "responsable": "Christian",
-    "titre": "Le métro de Montréal (stm)",
+    "titre": "Le métro de Mtl (Stm)",
     "scenes": [
       {
         "id": "contenu_scene_4",
@@ -865,7 +865,7 @@
     "id": "biosphere_de_mtl_chapitre_4",
     "numero": 4,
     "responsable": "Nicolas",
-    "titre": "La biosphère de Montréal",
+    "titre": "La Biosphère de Mtl",
     "scenes": [
       {
         "id": "contenu_scene_10",
@@ -1014,7 +1014,7 @@
     "id": "stade_olympique_mtl_chapitre_5",
     "numero": 5,
     "responsable": "Christian",
-    "titre": "Le Stade Olympique de Montréal",
+    "titre": "Le Stade Olympique de Mtl",
     "scenes": [
       {
         "id": "contenu_scene_13",
@@ -1168,7 +1168,7 @@
     "id": "edifice_le_1000_de_la_gauchetiere_chapitre_6",
     "numero": 6,
     "responsable": "Nicolas",
-    "titre": "L'édifice le 1000 de la Gauchetière",
+    "titre": "Le 1000 De La Gauchetière",
     "scenes": [
       {
         "id": "contenu_scene_16",

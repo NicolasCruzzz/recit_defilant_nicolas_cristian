@@ -1,0 +1,78 @@
+/* Fichier navigation.css (fichier composant individuel): */
+/* Responsable(s): Christian Mendoza */
+
+
+/* Masquer la navigation tant que l'application n'est pas prête */
+#navigation[v-cloak] {
+  display: none;
+}
+
+/* Styles de la navigation */
+.chapitres-nav {
+  position: fixed;
+  top: 50%;
+  right: 3.3rem;
+  z-index: 10;
+  transform: translateY(-50%);
+  width: 18rem;
+  max-width: 18rem;
+  padding: 1rem 2rem 1rem 1rem;
+  background: var(--couleur-fond-navigation-chapitres);
+  border-radius: 12px;
+  color: var(--couleur-texte-navigation-chapitres);
+  font-family: Raleway, sans-serif;
+  font-size: 0.875rem;
+}
+
+/* Styles de la liste des chapitres */
+.chapitres-nav ol {
+  margin: 0;
+}
+
+/* Styles des éléments de la liste des chapitres (liens) */
+.chapitres-nav a {
+  display: block;
+  padding: 0.35rem 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Styles des liens de la navigation au survol et au focus */
+.chapitres-nav a:hover,
+.chapitres-nav a:focus-visible {
+  color: var(--couleur-texte-survol-navigation-chapitres);
+}
+
+/* Styles du lien actif de la navigation */
+.chapitres-nav a.actif {
+  color: var(--couleur-texte-actif-navigation-chapitres);
+  font-weight: 700;
+}
+
+/* NAVIGATION DES CHAPITRES | FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+@media (max-width: 440px) {
+  /* Je positionne la navigation en bas de l’écran et je l’étends sur toute la largeur. */
+  .chapitres-nav {
+    top: auto;
+    right: 6%;
+    bottom: 0.5rem;
+    left: 6%;
+    transform: none;
+    width: auto;
+    max-width: none;
+    padding: 0.5rem 0.75rem;
+    overflow-x: auto;
+  }
+
+  /* Je transforme la liste des chapitres en une ligne horizontale avec un espacement entre les chapitres. */
+  .chapitres-nav ol {
+    display: flex;
+    width: max-content;
+    gap: 1.75rem;
+  }
+
+  /* Je supprime le retour à la ligne automatique pour les chapitres. */
+  .chapitres-nav li {
+    white-space: nowrap;
+  }
+}
