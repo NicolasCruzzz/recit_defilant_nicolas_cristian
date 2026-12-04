@@ -154,10 +154,27 @@
   #contenu_scene_17 .carte-texte,
   #contenu_scene_18 .carte-texte {
     top: 3%;
+    bottom: auto;
     left: 6%;
     right: auto;
     width: 88%;
     padding: 20px;
+  }
+
+  /* Je réduis la taille du titre de la carte de texte. */
+  #edifice_le_1000_de_la_gauchetiere_chapitre_6 .carte-texte h3 {
+    font-size: 18px;
+  }
+
+  /* Je réduis la taille du sous-titre de la carte de texte. */
+  #edifice_le_1000_de_la_gauchetiere_chapitre_6 .carte-texte h4 {
+    font-size: 16px;
+  }
+
+  /* Je réduis la taille du texte description de la carte de texte. */
+  #edifice_le_1000_de_la_gauchetiere_chapitre_6 .carte-texte p {
+    font-size: 14px;
+    line-height: 1.5;
   }
 }
 
