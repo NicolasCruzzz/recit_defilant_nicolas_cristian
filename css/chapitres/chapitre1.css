@@ -63,15 +63,15 @@
   z-index: 3;
 }
 
-/* La montagne dépasse du cadre pour remplir le bas et les côtés. */
+/* Les montagne du Mont-Royal pour les scènes 1, 2 et 3. */
 #contenu_scene_1 .montagne_mont_royal_scene_1,
 #contenu_scene_2 .montagne_mont_royal_scene_2,
 #contenu_scene_3 .montagne_mont_royal_scene_3 {
-  bottom: -45%;
+  top: 54.8%;
   left: 50%;
-  width: 120%;
+  width: max(120%, 100vh);
   height: auto;
-  transform: translateX(-50%);
+  transform: translate(-50%, -29.3%);
   z-index: 1;
 }
 
@@ -81,9 +81,8 @@
 #contenu_scene_1 .petite_chapelle {
   bottom: 44.5%;
   left: 50%;
-  height: 50%;
-  max-width: 70%;
-  object-fit: contain;
+  width: max(33.6%, 28vh);
+  height: auto;
   transform: translateX(-50%);
   z-index: 2;
 }
@@ -91,10 +90,9 @@
 /* Scène 2 | Le chantier de l'oratoire */
 #contenu_scene_2 .chantier_oratoire {
   bottom: 44.5%;
-  left: 49.7%;
-  height: 50%;
-  max-width: 70%;
-  object-fit: contain;
+  left: 49.8%;
+  width: max(34.65%, 28.875vh);
+  height: auto;
   transform: translateX(-50%);
   z-index: 2;
 }
@@ -209,13 +207,14 @@
     width: 20%;
   }
 
-  /* Élargir la montagne pour que le décor déborde des deux côtés. */
+  /* Les montagne du Mont-Royal pour les scènes 1, 2 et 3. */
   #contenu_scene_1 .montagne_mont_royal_scene_1,
   #contenu_scene_2 .montagne_mont_royal_scene_2,
   #contenu_scene_3 .montagne_mont_royal_scene_3 {
     top: 58%;
     bottom: auto;
     width: 180%;
+    transform: translateX(-50%);
   }
 
   /* BATIMENTS DES SCÈNES 1, 2 ET 3 */
@@ -224,6 +223,7 @@
   #contenu_scene_1 .petite_chapelle {
     bottom: 27%;
     left: 50%;
+    width: auto;
     height: 24%;
     max-width: 70%;
   }
@@ -232,6 +232,7 @@
   #contenu_scene_2 .chantier_oratoire {
     bottom: 27%;
     left: 49.4%;
+    width: auto;
     height: 24%;
     max-width: 70%;
   }
@@ -240,6 +241,7 @@
   #contenu_scene_3 .actuel_oratoire {
     bottom: 27.5%;
     left: 49.8%;
+    width: auto;
     height: 23.1%;
     max-width: 70%;
   }
