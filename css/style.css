@@ -5,8 +5,15 @@
 @import url("./commun.css");
 
 /* Styles des composants */
-@import url("./composants/fonds.css");
+
+/*responsable(s): Christian Mendoza */
+/* Styles du composant carte_texte */
 @import url("./composants/carte_texte.css");
+/* Styles du composant navigation */
+@import url("./composants/navigation.css");
+
+/*responsable(s): Nicolas Cruz */
+/* Styles du composant progression */
 
 /* Styles propres à chaque chapitre */
 @import url("./chapitres/chapitre1.css");
