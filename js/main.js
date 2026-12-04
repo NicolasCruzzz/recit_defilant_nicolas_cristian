@@ -149,6 +149,7 @@ async function init() {
 
   // On démarre les deux composants Vue et je les rends accessibles dans la console.
   window.nav = createNavigation(chaptersArr);
+  window.progress = createProgressBar(chaptersArr);
 }
 
 // Lancer le chargement et la construction du récit.
