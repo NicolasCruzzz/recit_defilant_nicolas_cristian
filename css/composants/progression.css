@@ -1,0 +1,22 @@
+/* Fichier progression.css (fichier composant individuel): */
+/* Responsable(s): Nicolas Cruz */
+
+/* Masquer la barre de progression tant que l'application n'est pas prête */
+#barre-progression[v-cloak] {
+  display: none;
+}
+
+/* Styles de la Barre de progression */
+.progression {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 1;
+  height: 25px;
+  background: var(--couleur-barre-progression);
+  transform-origin: left;
+  /* Je répète les fleurs de lys sur la partie remplie de la barre. */
+  background-image: url('../../assets/icones/fleur_de_lys.webp');
+  background-repeat: repeat-x;
+  background-position: left center;
+  background-size: 20px 20px;
+}

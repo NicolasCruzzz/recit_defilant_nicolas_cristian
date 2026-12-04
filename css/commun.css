@@ -12,6 +12,9 @@
   /* 3. Ciel lumineux pour les scènes 3, 9, 12 et 15 et 18 */
   --fond-ciel-lumineux: linear-gradient(to bottom, #e3f5ff 0%, #03badc 100%);
 
+  /* COULEUR DE LA BARRE DE PROGRESSION */
+  --couleur-barre-progression: #4a98d9;
+
   /* COULEURS DE LA NAVIGATION DES CHAPITRES */
   --couleur-fond-navigation-chapitres: #17171b;
   --couleur-texte-navigation-chapitres: #ffffff;
@@ -40,8 +43,8 @@
 /* Déclaration de la police Raleway bold (700) */
 /* Titre de la carte texte */
 @font-face {
-  font-family: "Raleway";
-  src: url("../assets/typo/raleway/Raleway-Bold.ttf") format("truetype");
+  font-family: 'Raleway';
+  src: url('../assets/typo/raleway/Raleway-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
 }
@@ -49,8 +52,8 @@
 /* Déclaration de la police Raleway semi-bold (600) */
 /* Sous-titre de la carte texte */
 @font-face {
-  font-family: "Raleway";
-  src: url("../assets/typo/raleway/Raleway-SemiBold.ttf") format("truetype");
+  font-family: 'Raleway';
+  src: url('../assets/typo/raleway/Raleway-SemiBold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
 }
@@ -58,8 +61,8 @@
 /* Déclaration de la police Raleway regular (400) */
 /* Description de la carte texte */
 @font-face {
-  font-family: "Raleway";
-  src: url("../assets/typo/raleway/Raleway-Regular.ttf") format("truetype");
+  font-family: 'Raleway';
+  src: url('../assets/typo/raleway/Raleway-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
 }

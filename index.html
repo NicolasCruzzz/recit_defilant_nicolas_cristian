@@ -10,6 +10,10 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
+    <!-- Vue contrôle la largeur de la barre selon la progression du récit. -->
+    <div id="barre-progression" v-cloak>
+      <div class="progression" :style="{ width: progress * 100 + '%' }"></div>
+    </div>
     <!-- Vue crée la navigation à partir des chapitres transmis par main.js. -->
     <div id="navigation" v-cloak>
       <nav class="chapitres-nav" aria-label="Chapitres">
