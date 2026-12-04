@@ -11,12 +11,12 @@
   position: fixed;
   inset: 0 auto auto 0;
   z-index: 1;
-  height: 15px;
+  height: 25px;
   background: var(--couleur-barre-progression);
   transform-origin: left;
   /* Je répète les fleurs de lys sur la partie remplie de la barre. */
-  background-image: url('../../assets/images/icons/fleur_de_lys.webp');
+  background-image: url('../../assets/icones/fleur_de_lys.webp');
   background-repeat: repeat-x;
   background-position: left center;
-  background-size: 10px 10px;
+  background-size: 20px 20px;
 }
