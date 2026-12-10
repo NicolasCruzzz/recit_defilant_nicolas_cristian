@@ -1,455 +1,349 @@
 /* CHAPITRE #2 (POSITIONNEMENT DES ÉLÉMENTS) | LE MÉTRO DE MTL */
 /* RESPONSABLE(S) : CHRISTIAN MENDOZA */
 
-/* SCENE 4, SCÈNE 5 ET SCÈNE 6 */
-/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1920 x 1080 */
 
-/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 4, 5 ET 6) */
+/* Empêche toute ligne blanche de sous-pixel entre les scènes 4, 5 et 6 */
+#metro_montreal_chapitre_2 {
+  background-color: var(--fond-souterrain);
+}
 
-/* Le fond des scènes 4, 5 et 6 est brun. */
+/* ARRIÈRE-PLAN + ROCHES DES SCÈNES 4, 5 ET 6 (FORMAT DESKTOP : 3 RANGÉES CENTRÉES) */
 #contenu_scene_4,
 #contenu_scene_5,
 #contenu_scene_6 {
-  background: var(--fond-souterrain);
+  background-color: var(--fond-souterrain);
+  /* Trois images de roches répétées horizontalement qui remplissent toute la largeur de l'écran */
+  background-repeat: repeat-x, repeat-x, repeat-x;
+  /* Trois rangées de roches qui remplissent toute la largeur de l'écran */
+  /* Chaque rangée de roches est centrée verticalement et horizontalement */
+  background-position:
+    left 0.5%,
+    left 49.5%,
+    left 98%;
+  background-size:
+    33.33% auto,
+    33.33% auto,
+    33.33% auto;
 }
 
-/* POSITIONNEMENT DE LA MACHINE À TUNNEL SCÈNE 4 */
-#contenu_scene_4 .machine_tunnel {
-  left: 50%;
-  bottom: 30.5%;
-  width: 60%;
-  transform: translateX(-50%);
-  z-index: 4;
+/* Ensemble de roches des scènes 4 */
+#contenu_scene_4 {
+  background-image:
+    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp");
 }
 
-/* POSITIONNEMENT DU DISQUE DE LA MACHINE À TUNNEL SCÈNE 4 */
-#contenu_scene_4 .disque_machine {
-  left: 73.7%;
-  bottom: 30.6%;
-  width: 11.8%;
-  translate: -50% 0;
-  z-index: 5;
+/* Ensemble de roches des scènes 5 */
+#contenu_scene_5 {
+  background-image:
+    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp");
 }
 
-/* POSITIONNEMENT DES ROUES DE LA MACHINE À TUNNEL SCÈNE 4 */
-
-/* Les 14 roues ont la même taille et sont à la même hauteur. Sauf les roues 4 à 9. */
-#contenu_scene_4 .roue_machine_1_scene_4,
-#contenu_scene_4 .roue_machine_2_scene_4,
-#contenu_scene_4 .roue_machine_3_scene_4,
-#contenu_scene_4 .roue_machine_10_scene_4,
-#contenu_scene_4 .roue_machine_11_scene_4,
-#contenu_scene_4 .roue_machine_12_scene_4,
-#contenu_scene_4 .roue_machine_13_scene_4,
-#contenu_scene_4 .roue_machine_14_scene_4 {
-  bottom: 33.77%;
-  width: 2.67%;
-  translate: -50% 50%;
-  z-index: 5;
-  opacity: 0.9;
+/* Ensemble de roches des scènes 6 */
+#contenu_scene_6 {
+  background-image:
+    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp");
 }
 
-/* Les roues 4 à 9 sont plus grandes que les autres. */
-#contenu_scene_4 .roue_machine_4_scene_4,
-#contenu_scene_4 .roue_machine_5_scene_4,
-#contenu_scene_4 .roue_machine_6_scene_4,
-#contenu_scene_4 .roue_machine_7_scene_4,
-#contenu_scene_4 .roue_machine_8_scene_4,
-#contenu_scene_4 .roue_machine_9_scene_4 {
-  bottom: 33.99%;
-  width: 3.2%;
-  translate: -50% 50%;
-  z-index: 5;
-  opacity: 0.9;
-}
-
-/* Position de chaque roue, de gauche à droite. */
-
-#contenu_scene_4 .roue_machine_1_scene_4 {
-  left: 22.83%;
-}
-
-#contenu_scene_4 .roue_machine_2_scene_4 {
-  left: 27.23%;
-}
-
-#contenu_scene_4 .roue_machine_3_scene_4 {
-  left: 29.6%;
-}
-
-#contenu_scene_4 .roue_machine_4_scene_4 {
-  left: 37.09%;
-}
-
-#contenu_scene_4 .roue_machine_5_scene_4 {
-  left: 40.1%;
-}
-
-#contenu_scene_4 .roue_machine_6_scene_4 {
-  left: 43.3%;
-}
-
-#contenu_scene_4 .roue_machine_7_scene_4 {
-  left: 48.4%;
-}
-
-#contenu_scene_4 .roue_machine_8_scene_4 {
-  left: 51.5%;
-}
-
-#contenu_scene_4 .roue_machine_9_scene_4 {
-  left: 54.5%;
-}
-
-#contenu_scene_4 .roue_machine_10_scene_4 {
-  left: 57.58%;
-}
-
-#contenu_scene_4 .roue_machine_11_scene_4 {
-  left: 60.14%;
-}
-
-#contenu_scene_4 .roue_machine_12_scene_4 {
-  left: 62.65%;
-}
-
-#contenu_scene_4 .roue_machine_13_scene_4 {
-  left: 65.15%;
-}
-
-#contenu_scene_4 .roue_machine_14_scene_4 {
-  left: 67.69%;
-}
-
-/* POSITIONNEMENT DES RAILS DU MÉTRO SCÈNE 4, 5 ET 6 */
-#contenu_scene_4 .rails_metro_1_scene_4,
-#contenu_scene_5 .rails_metro_1_scene_5,
-#contenu_scene_6 .rails_metro_1_scene_6 {
-  left: 0%;
-  bottom: 24.5%;
-  width: 25%;
-  z-index: 3;
-}
-
-#contenu_scene_4 .rails_metro_2_scene_4,
-#contenu_scene_5 .rails_metro_2_scene_5,
-#contenu_scene_6 .rails_metro_2_scene_6 {
-  left: 25%;
-  bottom: 24.5%;
-  width: 25%;
-  z-index: 3;
-}
-
-#contenu_scene_4 .rails_metro_3_scene_4,
-#contenu_scene_5 .rails_metro_3_scene_5,
-#contenu_scene_6 .rails_metro_3_scene_6 {
-  left: 50%;
-  bottom: 24.5%;
-  width: 25%;
-  z-index: 3;
-}
-
-#contenu_scene_4 .rails_metro_4_scene_4,
-#contenu_scene_5 .rails_metro_4_scene_5,
-#contenu_scene_6 .rails_metro_4_scene_6 {
-  left: 75%;
-  bottom: 24.5%;
-  width: 25%;
-  z-index: 3;
-}
-
-/* POSITIONNEMENT DU TUNNEL DU MÉTRO SCÈNE 4, 5 ET 6 */
+/* TUNNEL DU MÉTRO DES SCÈNES 4, 5 ET 6 (FORMAT DESKTOP) */
 #contenu_scene_4 .tunnel_metro_construction_scene_4,
 #contenu_scene_5 .tunnel_metro_scene_5,
 #contenu_scene_6 .tunnel_metro_scene_6 {
-  top: 17%;
   left: 0;
+  bottom: 24.6%;
+  margin-bottom: -1.99vw;
   width: 100%;
-  height: 62%;
+  height: 35.3vw;
   transform: scale(1.08);
   transform-origin: left center;
   object-fit: fill;
   z-index: 2;
 }
 
-/* POSITIONNEMENT DE L'ENSEMBLE DES ROCHES SCÈNE 4, 5 ET 6 */
-#contenu_scene_4 .ensemble_roches_1_scene_4,
-#contenu_scene_4 .ensemble_roches_2_scene_4,
-#contenu_scene_4 .ensemble_roches_3_scene_4,
-#contenu_scene_4 .ensemble_roches_4_scene_4,
-#contenu_scene_4 .ensemble_roches_5_scene_4,
-#contenu_scene_4 .ensemble_roches_6_scene_4,
-#contenu_scene_4 .ensemble_roches_7_scene_4,
-#contenu_scene_4 .ensemble_roches_8_scene_4,
-#contenu_scene_4 .ensemble_roches_9_scene_4,
-#contenu_scene_4 .ensemble_roches_10_scene_4,
-#contenu_scene_4 .ensemble_roches_11_scene_4,
-#contenu_scene_4 .ensemble_roches_12_scene_4,
-#contenu_scene_4 .ensemble_roches_13_scene_4,
-#contenu_scene_4 .ensemble_roches_14_scene_4,
-#contenu_scene_4 .ensemble_roches_15_scene_4,
-#contenu_scene_4 .ensemble_roches_16_scene_4,
-#contenu_scene_4 .ensemble_roches_17_scene_4,
-#contenu_scene_4 .ensemble_roches_18_scene_4,
-#contenu_scene_5 .ensemble_roches_1_scene_5,
-#contenu_scene_5 .ensemble_roches_2_scene_5,
-#contenu_scene_5 .ensemble_roches_3_scene_5,
-#contenu_scene_5 .ensemble_roches_4_scene_5,
-#contenu_scene_5 .ensemble_roches_5_scene_5,
-#contenu_scene_5 .ensemble_roches_6_scene_5,
-#contenu_scene_5 .ensemble_roches_7_scene_5,
-#contenu_scene_5 .ensemble_roches_8_scene_5,
-#contenu_scene_5 .ensemble_roches_9_scene_5,
-#contenu_scene_5 .ensemble_roches_10_scene_5,
-#contenu_scene_5 .ensemble_roches_11_scene_5,
-#contenu_scene_5 .ensemble_roches_12_scene_5,
-#contenu_scene_5 .ensemble_roches_13_scene_5,
-#contenu_scene_5 .ensemble_roches_14_scene_5,
-#contenu_scene_5 .ensemble_roches_15_scene_5,
-#contenu_scene_5 .ensemble_roches_16_scene_5,
-#contenu_scene_5 .ensemble_roches_17_scene_5,
-#contenu_scene_5 .ensemble_roches_18_scene_5,
-#contenu_scene_6 .ensemble_roches_1_scene_6,
-#contenu_scene_6 .ensemble_roches_2_scene_6,
-#contenu_scene_6 .ensemble_roches_3_scene_6,
-#contenu_scene_6 .ensemble_roches_4_scene_6,
-#contenu_scene_6 .ensemble_roches_5_scene_6,
-#contenu_scene_6 .ensemble_roches_6_scene_6,
-#contenu_scene_6 .ensemble_roches_7_scene_6,
-#contenu_scene_6 .ensemble_roches_8_scene_6,
-#contenu_scene_6 .ensemble_roches_9_scene_6,
-#contenu_scene_6 .ensemble_roches_10_scene_6,
-#contenu_scene_6 .ensemble_roches_11_scene_6,
-#contenu_scene_6 .ensemble_roches_12_scene_6,
-#contenu_scene_6 .ensemble_roches_13_scene_6,
-#contenu_scene_6 .ensemble_roches_14_scene_6,
-#contenu_scene_6 .ensemble_roches_15_scene_6,
-#contenu_scene_6 .ensemble_roches_16_scene_6,
-#contenu_scene_6 .ensemble_roches_17_scene_6,
-#contenu_scene_6 .ensemble_roches_18_scene_6 {
-  width: 33.33%;
-  height: 27%;
-  object-fit: contain;
-  z-index: 1;
-}
+/* RAILS DU MÉTRO DES SCÈNES 4, 5 ET 6. (FORMAT DESKTOP) */
+/* Les rails du métro sont ancrés à bottom: 24.6% pour être alignés avec le tunnel du métro. */
 
-/* Je cache les ensembles de roches 10 à 18 dans les scènes 4, 5 et 6. */
-#contenu_scene_4 .ensemble_roches_10_scene_4,
-#contenu_scene_4 .ensemble_roches_11_scene_4,
-#contenu_scene_4 .ensemble_roches_12_scene_4,
-#contenu_scene_4 .ensemble_roches_13_scene_4,
-#contenu_scene_4 .ensemble_roches_14_scene_4,
-#contenu_scene_4 .ensemble_roches_15_scene_4,
-#contenu_scene_4 .ensemble_roches_16_scene_4,
-#contenu_scene_4 .ensemble_roches_17_scene_4,
-#contenu_scene_4 .ensemble_roches_18_scene_4,
-#contenu_scene_5 .ensemble_roches_10_scene_5,
-#contenu_scene_5 .ensemble_roches_11_scene_5,
-#contenu_scene_5 .ensemble_roches_12_scene_5,
-#contenu_scene_5 .ensemble_roches_13_scene_5,
-#contenu_scene_5 .ensemble_roches_14_scene_5,
-#contenu_scene_5 .ensemble_roches_15_scene_5,
-#contenu_scene_5 .ensemble_roches_16_scene_5,
-#contenu_scene_5 .ensemble_roches_17_scene_5,
-#contenu_scene_5 .ensemble_roches_18_scene_5,
-#contenu_scene_6 .ensemble_roches_10_scene_6,
-#contenu_scene_6 .ensemble_roches_11_scene_6,
-#contenu_scene_6 .ensemble_roches_12_scene_6,
-#contenu_scene_6 .ensemble_roches_13_scene_6,
-#contenu_scene_6 .ensemble_roches_14_scene_6,
-#contenu_scene_6 .ensemble_roches_15_scene_6,
-#contenu_scene_6 .ensemble_roches_16_scene_6,
-#contenu_scene_6 .ensemble_roches_17_scene_6,
-#contenu_scene_6 .ensemble_roches_18_scene_6 {
-  display: none;
-}
-
-/* Ensemble de roches du haut des scènes 4, 5 et 6 */
-#contenu_scene_4 .ensemble_roches_1_scene_4,
-#contenu_scene_5 .ensemble_roches_1_scene_5,
-#contenu_scene_6 .ensemble_roches_1_scene_6 {
-  top: 1.5%;
+/* Premiere rangée de rails des scènes 4, 5 et 6 */
+#contenu_scene_4 .rails_metro_1_scene_4,
+#contenu_scene_5 .rails_metro_1_scene_5,
+#contenu_scene_6 .rails_metro_1_scene_6 {
   left: 0%;
+  bottom: 24.6%;
+  width: 25.1%;
+  z-index: 3;
 }
 
-#contenu_scene_4 .ensemble_roches_2_scene_4,
-#contenu_scene_5 .ensemble_roches_2_scene_5,
-#contenu_scene_6 .ensemble_roches_2_scene_6 {
-  top: 1.5%;
-  left: 33.33%;
+/* Deuxième rangée de rails des scènes 4, 5 et 6 */
+#contenu_scene_4 .rails_metro_2_scene_4,
+#contenu_scene_5 .rails_metro_2_scene_5,
+#contenu_scene_6 .rails_metro_2_scene_6 {
+  left: 25%;
+  bottom: 24.6%;
+  width: 25.1%;
+  z-index: 3;
 }
 
-#contenu_scene_4 .ensemble_roches_3_scene_4,
-#contenu_scene_5 .ensemble_roches_3_scene_5,
-#contenu_scene_6 .ensemble_roches_3_scene_6 {
-  top: 1.5%;
-  left: 66.67%;
+/* Troisième rangée de rails des scènes 4, 5 et 6 */
+#contenu_scene_4 .rails_metro_3_scene_4,
+#contenu_scene_5 .rails_metro_3_scene_5,
+#contenu_scene_6 .rails_metro_3_scene_6 {
+  left: 50%;
+  bottom: 24.6%;
+  width: 25.1%;
+  z-index: 3;
 }
 
-/* Ensemble de roches du milieu des scènes 4, 5 et 6 */
-#contenu_scene_4 .ensemble_roches_4_scene_4,
-#contenu_scene_5 .ensemble_roches_4_scene_5,
-#contenu_scene_6 .ensemble_roches_4_scene_6 {
-  top: 36.7%;
-  left: 0%;
+/* Quatrième rangée de rails des scènes 4, 5 et 6 */
+#contenu_scene_4 .rails_metro_4_scene_4,
+#contenu_scene_5 .rails_metro_4_scene_5,
+#contenu_scene_6 .rails_metro_4_scene_6 {
+  left: 75%;
+  bottom: 24.6%;
+  width: 25.1%;
+  z-index: 3;
 }
 
-#contenu_scene_4 .ensemble_roches_5_scene_4,
-#contenu_scene_5 .ensemble_roches_5_scene_5,
-#contenu_scene_6 .ensemble_roches_5_scene_6 {
-  top: 36.7%;
-  left: 33.33%;
+/* SCÈNE 4 : MACHINE À TUNNEL + DISQUE + ROUES (FORMAT DESKTOP) */
+
+/* Machine à tunnel  (format desktop) */
+#contenu_scene_4 .machine_tunnel {
+  left: 50%;
+  bottom: 24.6%;
+  margin-bottom: 3.42vw;
+  width: 60%;
+  transform: translateX(-50%);
+  z-index: 4;
 }
 
-#contenu_scene_4 .ensemble_roches_6_scene_4,
-#contenu_scene_5 .ensemble_roches_6_scene_5,
-#contenu_scene_6 .ensemble_roches_6_scene_6 {
-  top: 36.7%;
-  left: 66.67%;
+/* Disque de la machine à tunnel  (format desktop) */
+#contenu_scene_4 .disque_machine {
+  left: 73.7%;
+  bottom: 24.6%;
+  margin-bottom: 3.47vw;
+  width: 11.8%;
+  translate: -50% 0;
+  z-index: 5;
 }
 
-/* Ensemble de roches du bas des scènes 4, 5 et 6 */
-#contenu_scene_4 .ensemble_roches_7_scene_4,
-#contenu_scene_5 .ensemble_roches_7_scene_5,
-#contenu_scene_6 .ensemble_roches_7_scene_6 {
-  bottom: 1.5%;
-  left: 0%;
+/* Roues de la machine à tunnel (Format desktop) */
+/* Les roues de la machine à tunnel sont ancrées à bottom: 24.6% pour être alignées avec le tunnel du métro. */
+
+/* Petites roues 1, 2 et 3 (côté gauche) de la machine à tunnel */
+#contenu_scene_4 .roue_machine_1_scene_4,
+#contenu_scene_4 .roue_machine_2_scene_4,
+#contenu_scene_4 .roue_machine_3_scene_4 {
+  bottom: 24.6%;
+  margin-bottom: 5.5vw;
+  width: 2.67%;
+  translate: -51% 60%;
+  z-index: 5;
 }
 
-#contenu_scene_4 .ensemble_roches_8_scene_4,
-#contenu_scene_5 .ensemble_roches_8_scene_5,
-#contenu_scene_6 .ensemble_roches_8_scene_6 {
-  bottom: 1.5%;
-  left: 33.33%;
+/* Grandes roues 4, 5, 6, 7, 8, 9 (milieu) de la machine à tunnel */
+#contenu_scene_4 .roue_machine_10_scene_4,
+#contenu_scene_4 .roue_machine_11_scene_4,
+#contenu_scene_4 .roue_machine_12_scene_4,
+#contenu_scene_4 .roue_machine_13_scene_4,
+#contenu_scene_4 .roue_machine_14_scene_4 {
+  bottom: 24.6%;
+  margin-bottom: 5.5vw;
+  width: 2.67%;
+  translate: -50% 55%;
+  z-index: 5;
 }
 
-#contenu_scene_4 .ensemble_roches_9_scene_4,
-#contenu_scene_5 .ensemble_roches_9_scene_5,
-#contenu_scene_6 .ensemble_roches_9_scene_6 {
-  bottom: 1.5%;
-  left: 66.67%;
+/* Petites roues 4, 5, 6, 7, 8, 9 (côté droit) de la machine à tunnel */
+#contenu_scene_4 .roue_machine_4_scene_4,
+#contenu_scene_4 .roue_machine_5_scene_4,
+#contenu_scene_4 .roue_machine_6_scene_4,
+#contenu_scene_4 .roue_machine_7_scene_4,
+#contenu_scene_4 .roue_machine_8_scene_4,
+#contenu_scene_4 .roue_machine_9_scene_4 {
+  bottom: 24.6%;
+  margin-bottom: 5.4vw;
+  width: 3.2%;
+  translate: -50% 50%;
+  z-index: 5;
 }
 
-/* POSITIONNEMENT DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+/* Position horizontale des roues de la machine (scène 4) */
+#contenu_scene_4 .roue_machine_1_scene_4 {
+  left: 22.83%;
+}
+#contenu_scene_4 .roue_machine_2_scene_4 {
+  left: 27.23%;
+}
+#contenu_scene_4 .roue_machine_3_scene_4 {
+  left: 29.6%;
+}
+#contenu_scene_4 .roue_machine_4_scene_4 {
+  left: 37.09%;
+}
+#contenu_scene_4 .roue_machine_5_scene_4 {
+  left: 40.1%;
+}
+#contenu_scene_4 .roue_machine_6_scene_4 {
+  left: 43.3%;
+}
+#contenu_scene_4 .roue_machine_7_scene_4 {
+  left: 48.4%;
+}
+#contenu_scene_4 .roue_machine_8_scene_4 {
+  left: 51.5%;
+}
+#contenu_scene_4 .roue_machine_9_scene_4 {
+  left: 54.5%;
+}
+#contenu_scene_4 .roue_machine_10_scene_4 {
+  left: 57.58%;
+}
+#contenu_scene_4 .roue_machine_11_scene_4 {
+  left: 60.14%;
+}
+#contenu_scene_4 .roue_machine_12_scene_4 {
+  left: 62.65%;
+}
+#contenu_scene_4 .roue_machine_13_scene_4 {
+  left: 65.15%;
+}
+#contenu_scene_4 .roue_machine_14_scene_4 {
+  left: 67.69%;
+}
+
+/* SCÈNE 5 : WAGON MR-63 + ROUES (FORMAT DESKTOP) */
+
+/* Wagon MR-63  (format desktop) */
 #contenu_scene_5 .wagon_mr_63 {
   left: 50%;
-  bottom: 26%;
+  bottom: 24.6%;
+  margin-bottom: 0.85vw;
   width: 88%;
-  max-height: 36%;
+  max-height: 20.5vw;
   object-fit: contain;
   object-position: center bottom;
   transform: translateX(-50%);
   z-index: 4;
 }
 
-/* POSITIONNEMENT DES ROUES DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+/* Roues du wagon MR-63  (format desktop) */
+/* Les roues du wagon MR-63 sont ancrées à bottom: 24.6% pour être alignées avec le tunnel du métro. */
+
+/* Roues 1, 2, 3 et 4 du wagon MR-63 */
 #contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5,
 #contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5,
 #contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5,
 #contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
-  top: 65%;
+  bottom: 24.6%;
+  margin-bottom: 5.98vw;
   width: 4.3%;
-  translate: -50% -50%;
+  translate: -50% 50%;
   scale: 1.4;
   z-index: 5;
 }
 
-/* POSITIONNEMENT DE CHAQUE ROUE, DE GAUCHE À DROITE DU WAGON MR-63. */
+/* Position horizontale des roues du wagon MR-63 (scène 5) */
 
-/* Roue 1 coté gauche du wagon MR-63 */
+/* Roue 1 coté gauche */
 #contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5 {
   left: 26.42%;
 }
 
-/* Roue 2 coté gauche du wagon MR-63 */
+/* Roue 2 coté gauche/centre */
 #contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5 {
   left: 31.83%;
 }
 
-/* Roue 3 coté droit du wagon MR-63 */
+/* Roue 3 coté centre/droite */
 #contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5 {
-  left: 64.1%;
+  left: 64.2%;
 }
 
-/* Roue 4 coté droit du wagon MR-63 */
+/* Roue 4 coté droit */
 #contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
-  left: 69.53%;
+  left: 69.6%;
 }
 
-/* POSITIONNEMENT DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+/* SCÈNE 6 : WAGON AZUR + ROUES (FORMAT DESKTOP) */
+
+/* Wagon AZUR  (format desktop) */
 #contenu_scene_6 .wagon_azur {
   left: 50%;
-  bottom: 28%;
+  bottom: 24.6%;
+  margin-bottom: 1.99vw;
   width: 88%;
-  max-height: 36%;
+  max-height: 20.5vw;
   object-fit: contain;
   object-position: center bottom;
   transform: translateX(-50%);
   z-index: 4;
 }
 
-/* POSITIONNEMENT DES ROUES DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+/* Roues du wagon AZUR  (format desktop) */
 #contenu_scene_6 .roue_wagon_azur_metro_1_scene_6,
 #contenu_scene_6 .roue_wagon_azur_metro_2_scene_6,
 #contenu_scene_6 .roue_wagon_azur_metro_3_scene_6,
 #contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
-  top: 65%;
+  bottom: 24.6%;
+  margin-bottom: 5.98vw;
   width: 4.5%;
-  translate: -50% -50%;
+  translate: -50% 50%;
   scale: 1.4;
   z-index: 5;
 }
 
-/* POSITIONNEMENT DE CHAQUE ROUE, DE GAUCHE À DROITE DU WAGON AZUR. */
+/* Position horizontale des roues du wagon AZUR (scène 6) */
 
-/* Roue 1 coté gauche du wagon AZUR */
+/* Roue 1 coté gauche */
 #contenu_scene_6 .roue_wagon_azur_metro_1_scene_6 {
   left: 28.4%;
 }
 
-/* Roue 2 coté gauche du wagon AZUR */
+/* Roue 2 coté gauche/centre */
 #contenu_scene_6 .roue_wagon_azur_metro_2_scene_6 {
   left: 34.05%;
 }
 
-/* Roue 3 coté droit du wagon AZUR */
+/* Roue 3 coté centre/droite */
 #contenu_scene_6 .roue_wagon_azur_metro_3_scene_6 {
-  left: 68.5%;
+  left: 68.55%;
 }
 
-/* Roue 4 coté droit du wagon AZUR */
+/* Roue 4 coté droit */
 #contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
-  left: 74.13%;
+  left: 74.2%;
 }
 
-/* CARTES DE TEXTE DES SCÈNES 4, 5 ET 6 */
+/* CARTES DE TEXTE DES SCÈNES 4, 5 ET 6 (FORMAT DESKTOP) */
 
+/* Positionnement des cartes de texte devant le décor dans chaque scène (format desktop) */
 #contenu_scene_4 .carte-texte,
 #contenu_scene_5 .carte-texte,
 #contenu_scene_6 .carte-texte {
-  position: absolute;
   top: 7%;
-  width: 44%;
   z-index: 6;
 }
 
-/* Je positionne la carte de texte de la scène 4 et 6 à droite */
+/* Scènes 4 et 6 à droite (format desktop) */
 #contenu_scene_4 .carte-texte,
 #contenu_scene_6 .carte-texte {
   right: 4%;
 }
 
-/* Je positionne la carte de texte de la scène 5 à gauche */
+/* Scène 5 à gauche (format desktop) */
 #contenu_scene_5 .carte-texte {
   left: 4%;
 }
 
-/* CHAPITRE #2 (POSITIONNEMENT DES ÉLÉMENTS) | LE MÉTRO DE MTL */
-/* SCENE 4, SCÈNE 5 ET SCÈNE 6 */
-/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+/* FORMAT MOBILE | RESPONSIVE (JUSQU'À 768px / IPHONE 440px) */
 
-@media (max-width: 440px) {
-  /* Les trois cartes sont centrées en haut de leur scène. */
+@media (max-width: 768px) {
+  /* Les trois cartes sont centrées en haut de leur scène (format mobile) */
   #contenu_scene_4 .carte-texte,
   #contenu_scene_5 .carte-texte,
   #contenu_scene_6 .carte-texte {
@@ -458,473 +352,313 @@
     left: 6%;
     right: auto;
     width: 88%;
-    padding: 20px;
+    opacity: 0;
   }
 
-  /* Je réduis la taille du titre de la carte de texte. */
-  #metro_montreal_chapitre_2 .carte-texte h3 {
-    font-size: 18px;
+  /* Roches : 2 colonnes x 9 rangées (4 haut, 1 milieu, 4 bas) */
+  #contenu_scene_4,
+  #contenu_scene_5,
+  #contenu_scene_6 {
+    background-repeat: repeat-x;
+    background-size: 50% auto;
+    background-position:
+      /* 4 rangées en haut du tunnel */
+      left 0.5%,
+      left 11.5%,
+      left 22.5%,
+      left 33.5%,
+      /* 1 rangée derrière le tunnel */ left 50.5%,
+      /* 4 rangées en bas du tunnel */ left 66.3%,
+      left 77.3%,
+      left 88.3%,
+      left 99.3%;
   }
 
-  /* Je réduis la taille du sous-titre de la carte de texte. */
-  #metro_montreal_chapitre_2 .carte-texte h4 {
-    font-size: 16px;
+  #contenu_scene_4 {
+    background-image:
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
+      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp");
   }
 
-  /* Je réduis la taille du texte description de la carte de texte. */
-  #metro_montreal_chapitre_2 .carte-texte p {
-    font-size: 14px;
-    line-height: 1.5;
+  #contenu_scene_5 {
+    background-image:
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
+      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp");
   }
 
-  /* POSITIONNEMENT DU TUNNEL DU MÉTRO SCÈNE 4, 5 ET 6 */
+  #contenu_scene_6 {
+    background-image:
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
+      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp");
+  }
+
+  /* Tunnel du métro (format mobile) */
   #contenu_scene_4 .tunnel_metro_construction_scene_4,
   #contenu_scene_5 .tunnel_metro_scene_5,
   #contenu_scene_6 .tunnel_metro_scene_6 {
-    top: auto;
-    bottom: 37%;
     left: 56.5%;
-    width: 100%;
+    bottom: 39.56%;
+    margin-bottom: -5.5vw;
+    width: 180%;
     height: auto;
-    transform: translateX(-50%) scale(1.8);
-    transform-origin: center bottom;
+    transform: translateX(-50%);
+    object-fit: contain;
   }
 
-  /* POSITIONNEMENT DES RAILS DU MÉTRO SCÈNE 4, 5 ET 6 */
+  /* Rails du métro (tous ancrés à bottom: 39.56%) */
   #contenu_scene_4 .rails_metro_1_scene_4,
   #contenu_scene_5 .rails_metro_1_scene_5,
   #contenu_scene_6 .rails_metro_1_scene_6 {
-    width: 38.5%;
-    height: auto;
-    left: -30%;
+    left: -26.8%;
     bottom: 39.56%;
+    width: 38.8%;
   }
 
   #contenu_scene_4 .rails_metro_2_scene_4,
   #contenu_scene_5 .rails_metro_2_scene_5,
   #contenu_scene_6 .rails_metro_2_scene_6 {
-    width: 38.5%;
-    height: auto;
-    left: 8.4%;
+    left: 11.6%;
     bottom: 39.56%;
+    width: 38.8%;
   }
 
   #contenu_scene_4 .rails_metro_3_scene_4,
   #contenu_scene_5 .rails_metro_3_scene_5,
   #contenu_scene_6 .rails_metro_3_scene_6 {
-    width: 38.5%;
-    height: auto;
-    left: 46.8%;
+    left: 50%;
     bottom: 39.56%;
+    width: 38.8%;
   }
 
   #contenu_scene_4 .rails_metro_4_scene_4,
   #contenu_scene_5 .rails_metro_4_scene_5,
   #contenu_scene_6 .rails_metro_4_scene_6 {
-    width: 38.5%;
-    height: auto;
-    left: 85.1%;
+    left: 88.3%;
     bottom: 39.56%;
+    width: 38.8%;
   }
 
-  /* Je déplace les rails du métro vers la droite pour qu'ils soient alignés avec le tunnel du métro. */
-  #contenu_scene_4 .rails_metro_1_scene_4,
-  #contenu_scene_5 .rails_metro_1_scene_5,
-  #contenu_scene_6 .rails_metro_1_scene_6,
-  #contenu_scene_4 .rails_metro_2_scene_4,
-  #contenu_scene_5 .rails_metro_2_scene_5,
-  #contenu_scene_6 .rails_metro_2_scene_6,
-  #contenu_scene_4 .rails_metro_3_scene_4,
-  #contenu_scene_5 .rails_metro_3_scene_5,
-  #contenu_scene_6 .rails_metro_3_scene_6,
-  #contenu_scene_4 .rails_metro_4_scene_4,
-  #contenu_scene_5 .rails_metro_4_scene_5,
-  #contenu_scene_6 .rails_metro_4_scene_6 {
-    translate: 13.8px 0;
-  }
+  /* SCÈNE 4 : MACHINE À TUNNEL + DISQUE + ROUES (FORMAT MOBILE) */
 
-  /* POSITIONNEMENT DE L'ENSEMBLE DES ROCHES SCÈNE 4, 5 ET 6 */
-  #contenu_scene_4 .ensemble_roches_1_scene_4,
-  #contenu_scene_4 .ensemble_roches_2_scene_4,
-  #contenu_scene_4 .ensemble_roches_3_scene_4,
-  #contenu_scene_4 .ensemble_roches_4_scene_4,
-  #contenu_scene_4 .ensemble_roches_5_scene_4,
-  #contenu_scene_4 .ensemble_roches_6_scene_4,
-  #contenu_scene_4 .ensemble_roches_7_scene_4,
-  #contenu_scene_4 .ensemble_roches_8_scene_4,
-  #contenu_scene_4 .ensemble_roches_9_scene_4,
-  #contenu_scene_4 .ensemble_roches_10_scene_4,
-  #contenu_scene_4 .ensemble_roches_11_scene_4,
-  #contenu_scene_4 .ensemble_roches_12_scene_4,
-  #contenu_scene_4 .ensemble_roches_13_scene_4,
-  #contenu_scene_4 .ensemble_roches_14_scene_4,
-  #contenu_scene_4 .ensemble_roches_15_scene_4,
-  #contenu_scene_4 .ensemble_roches_16_scene_4,
-  #contenu_scene_4 .ensemble_roches_17_scene_4,
-  #contenu_scene_4 .ensemble_roches_18_scene_4,
-  #contenu_scene_5 .ensemble_roches_1_scene_5,
-  #contenu_scene_5 .ensemble_roches_2_scene_5,
-  #contenu_scene_5 .ensemble_roches_3_scene_5,
-  #contenu_scene_5 .ensemble_roches_4_scene_5,
-  #contenu_scene_5 .ensemble_roches_5_scene_5,
-  #contenu_scene_5 .ensemble_roches_6_scene_5,
-  #contenu_scene_5 .ensemble_roches_7_scene_5,
-  #contenu_scene_5 .ensemble_roches_8_scene_5,
-  #contenu_scene_5 .ensemble_roches_9_scene_5,
-  #contenu_scene_5 .ensemble_roches_10_scene_5,
-  #contenu_scene_5 .ensemble_roches_11_scene_5,
-  #contenu_scene_5 .ensemble_roches_12_scene_5,
-  #contenu_scene_5 .ensemble_roches_13_scene_5,
-  #contenu_scene_5 .ensemble_roches_14_scene_5,
-  #contenu_scene_5 .ensemble_roches_15_scene_5,
-  #contenu_scene_5 .ensemble_roches_16_scene_5,
-  #contenu_scene_5 .ensemble_roches_17_scene_5,
-  #contenu_scene_5 .ensemble_roches_18_scene_5,
-  #contenu_scene_6 .ensemble_roches_1_scene_6,
-  #contenu_scene_6 .ensemble_roches_2_scene_6,
-  #contenu_scene_6 .ensemble_roches_3_scene_6,
-  #contenu_scene_6 .ensemble_roches_4_scene_6,
-  #contenu_scene_6 .ensemble_roches_5_scene_6,
-  #contenu_scene_6 .ensemble_roches_6_scene_6,
-  #contenu_scene_6 .ensemble_roches_7_scene_6,
-  #contenu_scene_6 .ensemble_roches_8_scene_6,
-  #contenu_scene_6 .ensemble_roches_9_scene_6,
-  #contenu_scene_6 .ensemble_roches_10_scene_6,
-  #contenu_scene_6 .ensemble_roches_11_scene_6,
-  #contenu_scene_6 .ensemble_roches_12_scene_6,
-  #contenu_scene_6 .ensemble_roches_13_scene_6,
-  #contenu_scene_6 .ensemble_roches_14_scene_6,
-  #contenu_scene_6 .ensemble_roches_15_scene_6,
-  #contenu_scene_6 .ensemble_roches_16_scene_6,
-  #contenu_scene_6 .ensemble_roches_17_scene_6,
-  #contenu_scene_6 .ensemble_roches_18_scene_6 {
-    width: 50%;
-    height: 27%;
-    object-fit: contain;
-    z-index: 1;
-  }
-
-  /* Je cache les ensembles de roches 10 à 18 dans les scènes 4, 5 et 6. */
-  #contenu_scene_4 .ensemble_roches_10_scene_4,
-  #contenu_scene_4 .ensemble_roches_11_scene_4,
-  #contenu_scene_4 .ensemble_roches_12_scene_4,
-  #contenu_scene_4 .ensemble_roches_13_scene_4,
-  #contenu_scene_4 .ensemble_roches_14_scene_4,
-  #contenu_scene_4 .ensemble_roches_15_scene_4,
-  #contenu_scene_4 .ensemble_roches_16_scene_4,
-  #contenu_scene_4 .ensemble_roches_17_scene_4,
-  #contenu_scene_4 .ensemble_roches_18_scene_4,
-  #contenu_scene_5 .ensemble_roches_10_scene_5,
-  #contenu_scene_5 .ensemble_roches_11_scene_5,
-  #contenu_scene_5 .ensemble_roches_12_scene_5,
-  #contenu_scene_5 .ensemble_roches_13_scene_5,
-  #contenu_scene_5 .ensemble_roches_14_scene_5,
-  #contenu_scene_5 .ensemble_roches_15_scene_5,
-  #contenu_scene_5 .ensemble_roches_16_scene_5,
-  #contenu_scene_5 .ensemble_roches_17_scene_5,
-  #contenu_scene_5 .ensemble_roches_18_scene_5,
-  #contenu_scene_6 .ensemble_roches_10_scene_6,
-  #contenu_scene_6 .ensemble_roches_11_scene_6,
-  #contenu_scene_6 .ensemble_roches_12_scene_6,
-  #contenu_scene_6 .ensemble_roches_13_scene_6,
-  #contenu_scene_6 .ensemble_roches_14_scene_6,
-  #contenu_scene_6 .ensemble_roches_15_scene_6,
-  #contenu_scene_6 .ensemble_roches_16_scene_6,
-  #contenu_scene_6 .ensemble_roches_17_scene_6,
-  #contenu_scene_6 .ensemble_roches_18_scene_6 {
-    display: none;
-  }
-
-  /* Ensemble de roches du haut des scènes 4, 5 et 6 */
-  #contenu_scene_4 .ensemble_roches_1_scene_4,
-  #contenu_scene_5 .ensemble_roches_1_scene_5,
-  #contenu_scene_6 .ensemble_roches_1_scene_6 {
-    top: -8%;
-    left: 0%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_2_scene_4,
-  #contenu_scene_5 .ensemble_roches_2_scene_5,
-  #contenu_scene_6 .ensemble_roches_2_scene_6 {
-    top: -8%;
-    left: 50%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_3_scene_4,
-  #contenu_scene_5 .ensemble_roches_3_scene_5,
-  #contenu_scene_6 .ensemble_roches_3_scene_6 {
-    top: 2%;
-    left: 0%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_4_scene_4,
-  #contenu_scene_5 .ensemble_roches_4_scene_5,
-  #contenu_scene_6 .ensemble_roches_4_scene_6 {
-    top: 2%;
-    left: 50%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_5_scene_4,
-  #contenu_scene_5 .ensemble_roches_5_scene_5,
-  #contenu_scene_6 .ensemble_roches_5_scene_6 {
-    top: 12%;
-    left: 0%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_6_scene_4,
-  #contenu_scene_5 .ensemble_roches_6_scene_5,
-  #contenu_scene_6 .ensemble_roches_6_scene_6 {
-    top: 12%;
-    left: 50%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_7_scene_4,
-  #contenu_scene_5 .ensemble_roches_7_scene_5,
-  #contenu_scene_6 .ensemble_roches_7_scene_6 {
-    top: 22%;
-    left: 0%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_8_scene_4,
-  #contenu_scene_5 .ensemble_roches_8_scene_5,
-  #contenu_scene_6 .ensemble_roches_8_scene_6 {
-    top: 22%;
-    left: 50%;
-  }
-
-  /* Ensemble de roches du milieu des scènes 4, 5 et 6 */
-  #contenu_scene_4 .ensemble_roches_9_scene_4,
-  #contenu_scene_5 .ensemble_roches_9_scene_5,
-  #contenu_scene_6 .ensemble_roches_9_scene_6 {
-    top: 37.1%;
-    left: 0%;
-  }
-
-  #contenu_scene_4 .ensemble_roches_10_scene_4,
-  #contenu_scene_5 .ensemble_roches_10_scene_5,
-  #contenu_scene_6 .ensemble_roches_10_scene_6 {
-    top: 37.1%;
-    left: 50%;
-    display: block;
-  }
-
-  /* Ensemble de roches du bas des scènes 4, 5 et 6 */
-  #contenu_scene_4 .ensemble_roches_11_scene_4,
-  #contenu_scene_5 .ensemble_roches_11_scene_5,
-  #contenu_scene_6 .ensemble_roches_11_scene_6 {
-    bottom: 22%;
-    left: 0%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_12_scene_4,
-  #contenu_scene_5 .ensemble_roches_12_scene_5,
-  #contenu_scene_6 .ensemble_roches_12_scene_6 {
-    bottom: 22%;
-    left: 50%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_13_scene_4,
-  #contenu_scene_5 .ensemble_roches_13_scene_5,
-  #contenu_scene_6 .ensemble_roches_13_scene_6 {
-    bottom: 12%;
-    left: 0%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_14_scene_4,
-  #contenu_scene_5 .ensemble_roches_14_scene_5,
-  #contenu_scene_6 .ensemble_roches_14_scene_6 {
-    bottom: 12%;
-    left: 50%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_15_scene_4,
-  #contenu_scene_5 .ensemble_roches_15_scene_5,
-  #contenu_scene_6 .ensemble_roches_15_scene_6 {
-    bottom: 2%;
-    left: 0%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_16_scene_4,
-  #contenu_scene_5 .ensemble_roches_16_scene_5,
-  #contenu_scene_6 .ensemble_roches_16_scene_6 {
-    bottom: 2%;
-    left: 50%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_17_scene_4,
-  #contenu_scene_5 .ensemble_roches_17_scene_5,
-  #contenu_scene_6 .ensemble_roches_17_scene_6 {
-    bottom: -8%;
-    left: 0%;
-    display: block;
-  }
-
-  #contenu_scene_4 .ensemble_roches_18_scene_4,
-  #contenu_scene_5 .ensemble_roches_18_scene_5,
-  #contenu_scene_6 .ensemble_roches_18_scene_6 {
-    bottom: -8%;
-    left: 50%;
-    display: block;
-  }
-
-  /* POSITIONNEMENT DE LA MACHINE À TUNNEL SCÈNE 4 */
+  /* Machine à tunnel (format mobile) */
   #contenu_scene_4 .machine_tunnel {
     left: 50%;
-    bottom: 42.078%;
-    width: 90%;
+    bottom: 39.56%;
+    margin-bottom: 5.13vw;
+    width: 95%;
   }
 
-  /* POSITIONNEMENT DU DISQUE DE LA MACHINE À TUNNEL SCÈNE 4 */
+  /* Disque de la machine à tunnel (format mobile) */
   #contenu_scene_4 .disque_machine {
-    left: 85.5%;
-    bottom: 42.178%;
-    width: 17.7%;
+    left: 87.53%;
+    bottom: 39.56%;
+    margin-bottom: 5.21vw;
+    width: 18.68%;
   }
 
-  /* POSITIONNEMENT DES ROUES DE LA MACHINE À TUNNEL SCÈNE 4 */
+  /* Roues de la machine à tunnel (format mobile) */
+  /* Les roues de la machine à tunnel sont ancrées à bottom: 39.56% pour être alignées avec le tunnel du métro. */
+
+  /* Petites roues 1, 2 et 3 (côté gauche) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_1_scene_4,
   #contenu_scene_4 .roue_machine_2_scene_4,
-  #contenu_scene_4 .roue_machine_3_scene_4,
+  #contenu_scene_4 .roue_machine_3_scene_4 {
+    bottom: 39.56%;
+    margin-bottom: 8.42vw;
+    width: 4.23%;
+    translate: -51% 60%;
+  }
+  
+  /* Grandes roues 10, 11, 12, 13 et 14 (milieu) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_10_scene_4,
   #contenu_scene_4 .roue_machine_11_scene_4,
   #contenu_scene_4 .roue_machine_12_scene_4,
   #contenu_scene_4 .roue_machine_13_scene_4,
   #contenu_scene_4 .roue_machine_14_scene_4 {
-    width: 4.005%;
-    translate: calc(-50% - 0.2px) calc(50% - 91.5px);
+    bottom: 39.56%;
+    margin-bottom: 8.42vw;
+    width: 4.23%;
+    translate: -50% 55%;
   }
 
+  /* Petites roues 4, 5, 6, 7, 8 et 9 (côté droit) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_4_scene_4,
   #contenu_scene_4 .roue_machine_5_scene_4,
   #contenu_scene_4 .roue_machine_6_scene_4,
   #contenu_scene_4 .roue_machine_7_scene_4,
   #contenu_scene_4 .roue_machine_8_scene_4,
   #contenu_scene_4 .roue_machine_9_scene_4 {
-    width: 4.8%;
-    translate: calc(-50% - 0.2px) calc(50% - 90.5px);
+    bottom: 39.56%;
+    margin-bottom: 8.27vw;
+    width: 5.07%;
+    translate: -50% 50%;
   }
 
+  /* Position horizontale des roues de la machine (scène 4) */
+
+  /* Petites roues 1, 2 et 3 (côté gauche) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_1_scene_4 {
-    left: 9.245%;
+    left: 6.98%;
   }
   #contenu_scene_4 .roue_machine_2_scene_4 {
-    left: 15.845%;
+    left: 13.95%;
   }
   #contenu_scene_4 .roue_machine_3_scene_4 {
-    left: 19.4%;
+    left: 17.7%;
   }
+
+  /* Petites roues 4, 5, 6, 7, 8 et 9 (côté droit) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_4_scene_4 {
-    left: 30.635%;
+    left: 29.56%;
   }
   #contenu_scene_4 .roue_machine_5_scene_4 {
-    left: 35.15%;
+    left: 34.33%;
   }
   #contenu_scene_4 .roue_machine_6_scene_4 {
-    left: 39.95%;
+    left: 39.39%;
   }
   #contenu_scene_4 .roue_machine_7_scene_4 {
-    left: 47.6%;
+    left: 47.47%;
   }
   #contenu_scene_4 .roue_machine_8_scene_4 {
-    left: 52.25%;
+    left: 52.38%;
   }
   #contenu_scene_4 .roue_machine_9_scene_4 {
-    left: 56.75%;
+    left: 57.13%;
   }
+
+  /* Grandes roues 10, 11, 12, 13 et 14 (milieu) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_10_scene_4 {
-    left: 61.37%;
+    left: 62%;
   }
   #contenu_scene_4 .roue_machine_11_scene_4 {
-    left: 65.21%;
+    left: 66.06%;
   }
   #contenu_scene_4 .roue_machine_12_scene_4 {
-    left: 68.975%;
+    left: 70.03%;
   }
   #contenu_scene_4 .roue_machine_13_scene_4 {
-    left: 72.725%;
+    left: 73.99%;
   }
   #contenu_scene_4 .roue_machine_14_scene_4 {
-    left: 76.535%;
+    left: 78.01%;
   }
 
-  /* POSITIONNEMENT DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+  /* SCÈNE 5 : WAGON MR-63 + ROUES (FORMAT MOBILE) */
+
+  /* Wagon MR-63 (format mobile) */
   #contenu_scene_5 .wagon_mr_63 {
     left: 50%;
-    bottom: 40.1%;
+    bottom: 39.5%;
+    margin-bottom: 1.5vw;
     width: 95%;
+    height: auto;
+    max-height: none;
   }
 
-  /* POSITIONNEMENT DES ROUES DU WAGON MR-63 DU MÉTRO SCÈNE 5 */
+  /* Roues du wagon MR-63 (format mobile) */
+  /* Les roues du wagon MR-63 sont ancrées à bottom: 39.5% pour être alignées avec le tunnel du métro. */
+
+  /* Roues 1, 2, 3 et 4 du wagon MR-63 */
   #contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5,
   #contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5,
   #contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5,
   #contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
-    width: 7%;
-    translate: -50% calc(50% - 114px);
+    bottom: 39.7%;
+    margin-bottom: 8.8vw;
+    width: 6.5%;
+    translate: -50% 50%;
+    scale: 1.4;
   }
 
-  /* POSITIONNEMENT DE CHAQUE ROUE, DE GAUCHE À DROITE DU WAGON MR-63 . */
+  /* Position horizontale des roues du wagon MR-63 (scène 5) */
 
-  /* Roue 1 coté gauche du wagon MR-63 */
+  /* Roue 1 coté gauche */
   #contenu_scene_5 .roue_wagon_mr_63_metro_1_scene_5 {
     left: 13.4%;
   }
 
-  /* Roue 2 coté gauche du wagon MR-63 */
+  /* Roue 2 coté gauche/centre */
   #contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5 {
-    left: 21.8%;
+    left: 21.9%;
   }
 
-  /* Roue 3 coté droit du wagon MR-63 */
+  /* Roue 3 coté centre/droite */
   #contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5 {
     left: 71.9%;
   }
 
-  /* Roue 4 coté droit du wagon MR-63 */
+  /* Roue 4 coté droit */
   #contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
     left: 80.3%;
   }
 
-  /* POSITIONNEMENT DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+  /* SCÈNE 6 : WAGON AZUR + ROUES (FORMAT MOBILE) */
+
+  /* Wagon AZUR (format mobile) */
   #contenu_scene_6 .wagon_azur {
     left: 50%;
-    bottom: 41%;
+    bottom: 39.7%;
+    margin-bottom: 3vw;
     width: 95%;
+    height: auto;
+    max-height: none;
   }
 
-  /* POSITIONNEMENT DES ROUES DU WAGON AZUR DU MÉTRO SCÈNE 6 */
+  /* Roues du wagon AZUR (format mobile) */
+  /* Les roues du wagon AZUR sont ancrées à bottom: 39.7% pour être alignées avec le tunnel du métro. */
+
+  /* Roues 1, 2, 3 et 4 du wagon AZUR */
   #contenu_scene_6 .roue_wagon_azur_metro_1_scene_6,
   #contenu_scene_6 .roue_wagon_azur_metro_2_scene_6,
   #contenu_scene_6 .roue_wagon_azur_metro_3_scene_6,
   #contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
+    bottom: 39.8%;
+    margin-bottom: 8.8vw;
     width: 7%;
-    translate: -50% calc(50% - 115px);
+    translate: -50% 50%;
+    scale: 1.4;
   }
 
-  /* POSITIONNEMENT DE CHAQUE ROUE, DE GAUCHE À DROITE DU WAGON AZUR . */
+  /* Position horizontale des roues du wagon AZUR (scène 6) */
 
-  /* Roue 1 coté gauche du wagon AZUR */
+  /* Roue 1 coté gauche */
   #contenu_scene_6 .roue_wagon_azur_metro_1_scene_6 {
     left: 16.6%;
   }
 
-  /* Roue 2 coté gauche du wagon AZUR */
+  /* Roue 2 coté gauche/centre */
   #contenu_scene_6 .roue_wagon_azur_metro_2_scene_6 {
     left: 25.3%;
   }
 
-  /* Roue 3 coté droit du wagon AZUR */
+  /* Roue 3 coté centre/droite */
   #contenu_scene_6 .roue_wagon_azur_metro_3_scene_6 {
     left: 78.6%;
   }
 
-  /* Roue 4 coté droit du wagon AZUR */
+  /* Roue 4 coté droit */
   #contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
     left: 87.4%;
   }

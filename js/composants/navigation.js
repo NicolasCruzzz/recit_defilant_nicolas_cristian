@@ -1,5 +1,5 @@
-// Fichier navigation.js (fichier composant individuel): 
-// Responsable(s): Christian Mendoza
+// FICHIER navigation.js (FICHIER INDIVIDUEL - COMPOSANT): 
+// RESPONSABLE(S): Christian Mendoza
 
 // Création du composant Vue pour la navigation.
 export function createNavigation(chapters) {

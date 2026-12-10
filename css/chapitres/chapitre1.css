@@ -1,10 +1,9 @@
 /* CHAPITRE #1 (POSITIONNEMENT DES ÉLÉMENTS) | L’ORATOIRE SAINT-JOSEPH */
 /* RESPONSABLE(S) : CHRISTIAN MENDOZA */
 
-/* SCENE 1, SCÈNE 2 ET SCÈNE 3 */
-/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
+/* FORMAT ORDINATEUR | DESKTOP STANDARD : 1920 x 1080 */
 
-/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 1, 2 ET 3) */
+/* ARRIÈRE-PLAN DES SCÈNES 1, 2 ET 3 */
 
 /* Le fond de la scène 1 est chaleureux. */
 #contenu_scene_1 {
@@ -21,9 +20,9 @@
   background: var(--fond-ciel-lumineux);
 }
 
-/* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 */
+/* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 (FORMAT DESKTOP)*/
 
-/* Nuage 1 — en haut à gauche. */
+/* Nuage 1 des scènes 1, 2 et 3 | en haut à gauche (format desktop) */
 #contenu_scene_1 .nuage_1_scene_1,
 #contenu_scene_2 .nuage_1_scene_2,
 #contenu_scene_3 .nuage_1_scene_3 {
@@ -33,7 +32,7 @@
   z-index: 3;
 }
 
-/* Nuage 2 — en bas à gauche. */
+/* Nuage 2 des scènes 1, 2 et 3 | en bas à gauche (format desktop) */
 #contenu_scene_1 .nuage_2_scene_1,
 #contenu_scene_2 .nuage_2_scene_2,
 #contenu_scene_3 .nuage_2_scene_3 {
@@ -43,7 +42,7 @@
   z-index: 3;
 }
 
-/* Nuage 3 — en haut à droite. */
+/* Nuage 3 des scènes 1, 2 et 3 | en haut à droite (format desktop) */
 #contenu_scene_1 .nuage_3_scene_1,
 #contenu_scene_2 .nuage_3_scene_2,
 #contenu_scene_3 .nuage_3_scene_3 {
@@ -53,7 +52,7 @@
   z-index: 3;
 }
 
-/* Nuage 4 — en bas, à droite. */
+/* Nuage 4 des scènes 1, 2 et 3 | en bas à droite (format desktop) */
 #contenu_scene_1 .nuage_4_scene_1,
 #contenu_scene_2 .nuage_4_scene_2,
 #contenu_scene_3 .nuage_4_scene_3 {
@@ -63,45 +62,43 @@
   z-index: 3;
 }
 
-/* La montagne dépasse du cadre pour remplir le bas et les côtés. */
+/* MONTAGNE DU MONT-ROYAL DES SCÈNES 1, 2 ET 3 (FORMAT DESKTOP) */
 #contenu_scene_1 .montagne_mont_royal_scene_1,
 #contenu_scene_2 .montagne_mont_royal_scene_2,
 #contenu_scene_3 .montagne_mont_royal_scene_3 {
-  bottom: -45%;
+  top: 55%;
   left: 50%;
   width: 120%;
   height: auto;
-  transform: translateX(-50%);
+  transform: translate(-50%, -29%);
   z-index: 1;
 }
 
-/* BATIMENTS DES SCÈNES 1, 2 ET 3 */
+/* BÂTIMENTS DES SCÈNES 1, 2 ET 3 (FORMAT DESKTOP) */
 
-/* Scène 1 | La petite chapelle */
+/* Scène 1 | La petite chapelle (format desktop) */
 #contenu_scene_1 .petite_chapelle {
   bottom: 44.5%;
   left: 50%;
-  height: 50%;
-  max-width: 70%;
-  object-fit: contain;
+  width: 33.5%;
+  height: auto;
   transform: translateX(-50%);
   z-index: 2;
 }
 
-/* Scène 2 | Le chantier de l'oratoire */
+/* Scène 2 | Le chantier de l'oratoire (format desktop) */
 #contenu_scene_2 .chantier_oratoire {
   bottom: 44.5%;
   left: 49.7%;
-  height: 50%;
-  max-width: 70%;
-  object-fit: contain;
+  width: 34.5%;
+  height: auto;
   transform: translateX(-50%);
   z-index: 2;
 }
 
-/* Scène 3 | L’Oratoire actuel */
+/* Scène 3 | L’Oratoire actuel (format desktop) */
 #contenu_scene_3 .actuel_oratoire {
-  bottom: 45.5%;
+  bottom: 45.2%;
   left: 49.9%;
   height: 50%;
   max-width: 70%;
@@ -110,40 +107,48 @@
   z-index: 2;
 }
 
-/* Je cache par l'instant la version illuminée de l'oratoire dans la scène 3. */
-#contenu_scene_3 .actuel_oratoire_illuminee {
+/* Scène 3 | L’Oratoire actuel illuminé (format desktop) */
+#contenu_scene_3 .actuel_oratoire_illumine {
+  bottom: 45.2%;
+  left: 49.9%;
+  height: 50%;
+  max-width: 70%;
+  object-fit: contain;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+
+/* Scène 3 | L’Oratoire actuel illuminé (masqué, format desktop) */
+#contenu_scene_3 .actuel_oratoire_illumine {
   display: none;
 }
 
-/* CARTES DE TEXTE DES SCÈNES 1, 2 ET 3 */
+/* CARTES DE TEXTE DES SCÈNES 1, 2 ET 3 (FORMAT DESKTOP) */
 
-/* Je positionne les cartes de texte devant le decor dans chaque scène. */
+/* Positionnement des cartes de texte devant le decor dans chaque scène (format desktop) */
 #contenu_scene_1 .carte-texte,
 #contenu_scene_2 .carte-texte,
 #contenu_scene_3 .carte-texte {
-  position: absolute;
   bottom: 7%;
-  width: 44%;
   z-index: 4;
 }
 
-/* Je positionne la carte de texte de la scène 1 et 2 à gauche */
+/* Scènes 1 et 3 à gauche (format desktop) */
 #contenu_scene_1 .carte-texte,
 #contenu_scene_3 .carte-texte {
   left: 4%;
 }
 
-/* Je positionne la carte de texte de la scène 2 à droite */
+/* Scène 2 à droite (format desktop) */
 #contenu_scene_2 .carte-texte {
   right: 4%;
 }
 
-/* CHAPITRE #1 (POSITIONNEMENT DES ÉLÉMENTS) | L’ORATOIRE SAINT-JOSEPH */
-/* SCENE 1, SCÈNE 2 ET SCÈNE 3 */
-/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+/* FORMAT MOBILE | RESPONSIVE (JUSQU'À 768px / IPHONE 440px) */
 
-@media (max-width: 440px) {
-  /* Les trois cartes sont centrées en haut de leur scène. */
+@media (max-width: 768px) {
+  /* Les trois cartes sont centrées en haut de leur scène (format mobile) */
   #contenu_scene_1 .carte-texte,
   #contenu_scene_2 .carte-texte,
   #contenu_scene_3 .carte-texte {
@@ -152,28 +157,11 @@
     left: 6%;
     right: auto;
     width: 88%;
-    padding: 20px;
   }
 
-  /* Je réduis la taille du titre de la carte de texte. */
-  #oratoire_chapitre_1 .carte-texte h3 {
-    font-size: 18px;
-  }
+  /* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 (FORMAT MOBILE) */
 
-  /* Je réduis la taille du sous-titre de la carte de texte. */
-  #oratoire_chapitre_1 .carte-texte h4 {
-    font-size: 16px;
-  }
-
-  /* Je réduis la taille du texte description de la carte de texte. */
-  #oratoire_chapitre_1 .carte-texte p {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-
-  /* ENSEMBLE DES NUAGES DES SCÈNES 1, 2 ET 3 */
-
-  /* Nuage 1 — en haut à gauche. */
+  /* Nuage 1 des scènes 1, 2 et 3 | en haut à gauche (format mobile) */
   #contenu_scene_1 .nuage_1_scene_1,
   #contenu_scene_2 .nuage_1_scene_2,
   #contenu_scene_3 .nuage_1_scene_3 {
@@ -182,7 +170,7 @@
     width: 27%;
   }
 
-  /* Nuage 2 — en bas à gauche. */
+  /* Nuage 2 des scènes 1, 2 et 3 | en bas à gauche (format mobile) */
   #contenu_scene_1 .nuage_2_scene_1,
   #contenu_scene_2 .nuage_2_scene_2,
   #contenu_scene_3 .nuage_2_scene_3 {
@@ -191,7 +179,7 @@
     width: 28%;
   }
 
-  /* Nuage 3 — en haut à droite. */
+  /* Nuage 3 des scènes 1, 2 et 3 | en haut à droite (format mobile) */
   #contenu_scene_1 .nuage_3_scene_1,
   #contenu_scene_2 .nuage_3_scene_2,
   #contenu_scene_3 .nuage_3_scene_3 {
@@ -200,7 +188,7 @@
     width: 27%;
   }
 
-  /* Nuage 4 — en bas, à droite. */
+  /* Nuage 4 des scènes 1, 2 et 3 | en bas à droite (format mobile) */
   #contenu_scene_1 .nuage_4_scene_1,
   #contenu_scene_2 .nuage_4_scene_2,
   #contenu_scene_3 .nuage_4_scene_3 {
@@ -209,37 +197,43 @@
     width: 20%;
   }
 
-  /* Élargir la montagne pour que le décor déborde des deux côtés. */
+  /* MONTAGNE DU MONT-ROYAL DES SCÈNES 1, 2 ET 3 (FORMAT MOBILE) */
   #contenu_scene_1 .montagne_mont_royal_scene_1,
   #contenu_scene_2 .montagne_mont_royal_scene_2,
   #contenu_scene_3 .montagne_mont_royal_scene_3 {
-    top: 58%;
-    bottom: auto;
-    width: 180%;
+    top: auto;
+    bottom: -8%;
+    left: 50%;
+    width: auto;
+    height: 50%;
+    transform: translateX(-50%);
   }
 
-  /* BATIMENTS DES SCÈNES 1, 2 ET 3 */
+  /* BÂTIMENTS DES SCÈNES 1, 2 ET 3 (FORMAT MOBILE) */
 
-  /* Scène 1 | La petite chapelle */
+  /* Scène 1 | La petite chapelle (format mobile) */
   #contenu_scene_1 .petite_chapelle {
     bottom: 27%;
     left: 50%;
+    width: auto;
     height: 24%;
     max-width: 70%;
   }
 
-  /* Scène 2 | Le chantier */
+  /* Scène 2 | Le chantier de l'oratoire (format mobile) */
   #contenu_scene_2 .chantier_oratoire {
     bottom: 27%;
     left: 49.4%;
+    width: auto;
     height: 24%;
     max-width: 70%;
   }
 
-  /* Scène 3 | L’Oratoire actuel */
+  /* Scène 3 | L’Oratoire actuel (format mobile) */
   #contenu_scene_3 .actuel_oratoire {
     bottom: 27.5%;
     left: 49.8%;
+    width: auto;
     height: 23.1%;
     max-width: 70%;
   }

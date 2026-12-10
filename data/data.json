@@ -42,7 +42,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
           "sousTitre": "Scène 01 : La petite chapelle",
-          "description": "En 1904, le frère André érige une petite chapelle sur le mont Royal. Devant l'affluence des pèlerins, la construction de l'immense basilique débute en 1924. Ce chantier monumental s'échelonnera sur plusieurs décennies."
+          "description": "En 1904, le frère André construit cette modeste chapelle en bois sur le mont Royal. Très vite, le lieu devient trop petit face au nombre croissant de visiteurs. Malgré sa taille, elle marque le début d'une grande histoire à Montréal."
         }
       },
       {
@@ -82,7 +82,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
           "sousTitre": "Scène 02 : Le chantier",
-          "description": "Initiée en 1924, la construction de la basilique a transformé le mont Royal en un vaste chantier. Pendant des décennies, des milliers d'ouvriers se sont succédé pour bâtir ce sanctuaire monumental. L'érection de son célèbre dôme a finalement couronné ce projet titanesque."
+          "description": "Commencée en 1924, la construction de la basilique transforme le mont Royal en un vaste chantier. Pendant des décennies, des milliers d'ouvriers travaillent à bâtir ce grand sanctuaire, jusqu'à la pose finale de son célèbre dôme."
         }
       },
       {
@@ -114,7 +114,7 @@
             "alt": "L'actuel Oratoire Saint-Joseph"
           },
           {
-            "id": "actuel_oratoire_illuminee",
+            "id": "actuel_oratoire_illumine",
             "src": "assets/images/chapitre_1/scene_3/actuel_oratoire_st_joseph_illumine_scene_3.webp",
             "alt": "L'actuel Oratoire Saint-Joseph illuminé"
           },
@@ -127,7 +127,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 01 | L'ORATOIRE ST-JOSEPH",
           "sousTitre": "Scène 03 : La beauté du patrimoine",
-          "description": "Aujourd'hui, l'Oratoire Saint-Joseph est un joyau architectural incontournable qui domine Montréal avec son majestueux dôme. Ce chef-d'œuvre témoigne d'un patrimoine historique exceptionnel. À la nuit tombée, son illumination grandiose offre un spectacle visuel saisissant."
+          "description": "Aujourd'hui, l'Oratoire Saint-Joseph est un monument emblématique qui domine Montréal avec son majestueux dôme. Ce chef-d'œuvre témoigne d'un riche patrimoine historique et accueille des millions de visiteurs chaque année."
         }
       }
     ]
@@ -246,102 +246,12 @@
             "id": "tunnel_metro_construction_scene_4",
             "src": "assets/images/chapitre_2/scene_4/tunnel_metro_construction_scene_4.webp",
             "alt": "Le tunnel du métro en construction de Montréal de la scène 4"
-          },
-          {
-            "id": "ensemble_roches_1_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_1_scene_4.webp",
-            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_2_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_2_scene_4.webp",
-            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_3_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_3_scene_4.webp",
-            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_4_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_4_scene_4.webp",
-            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_5_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_5_scene_4.webp",
-            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_6_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_6_scene_4.webp",
-            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_7_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_7_scene_4.webp",
-            "alt": "Le ensemble de roches 7 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_8_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_8_scene_4.webp",
-            "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_9_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_9_scene_4.webp",
-            "alt": "Le ensemble de roches 9 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_10_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_10_scene_4.webp",
-            "alt": "Le ensemble de roches 10 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_11_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_11_scene_4.webp",
-            "alt": "Le ensemble de roches 11 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_12_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_12_scene_4.webp",
-            "alt": "Le ensemble de roches 12 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_13_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_13_scene_4.webp",
-            "alt": "Le ensemble de roches 13 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_14_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_14_scene_4.webp",
-            "alt": "Le ensemble de roches 14 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_15_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_15_scene_4.webp",
-            "alt": "Le ensemble de roches 15 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_16_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_16_scene_4.webp",
-            "alt": "Le ensemble de roches 16 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_17_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_17_scene_4.webp",
-            "alt": "Le ensemble de roches 17 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_18_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_18_scene_4.webp",
-            "alt": "Le ensemble de roches 18 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
           "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
           "sousTitre": "Scène 04 : Les travaux du tunnel",
-          "description": "Dans les années 1960, d'immenses machines ont été déployées pour creuser les tunnels du métro. Ces engins titanesques ont percé le roc montréalais pour tracer le réseau initial. Cet exploit d'ingénierie a jeté les bases du transport souterrain de la métropole."
+          "description": "Dans les années 1960, d'immenses machines creusent la terre sous Montréal pour bâtir les tunnels du métro. Cet exploit d'ingénierie trace le premier réseau et pose les bases du grand transport souterrain de la métropole."
         }
       },
       {
@@ -396,102 +306,12 @@
             "id": "tunnel_metro_scene_5",
             "src": "assets/images/chapitre_2/scene_5/tunnel_metro_scene_5.webp",
             "alt": "Le tunnel du métro de Montréal de la scène 5"
-          },
-          {
-            "id": "ensemble_roches_1_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_1_scene_5.webp",
-            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_2_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_2_scene_5.webp",
-            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_3_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_3_scene_5.webp",
-            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_4_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_4_scene_5.webp",
-            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_5_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_5_scene_5.webp",
-            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_6_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_6_scene_5.webp",
-            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_7_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_7_scene_5.webp",
-            "alt": "Le ensemble de roches 7 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_8_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_8_scene_5.webp",
-            "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_9_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_9_scene_5.webp",
-            "alt": "Le ensemble de roches 9 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_10_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_10_scene_5.webp",
-            "alt": "Le ensemble de roches 10 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_11_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_11_scene_5.webp",
-            "alt": "Le ensemble de roches 11 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_12_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_12_scene_5.webp",
-            "alt": "Le ensemble de roches 12 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_13_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_13_scene_5.webp",
-            "alt": "Le ensemble de roches 13 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_14_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_14_scene_5.webp",
-            "alt": "Le ensemble de roches 14 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_15_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_15_scene_5.webp",
-            "alt": "Le ensemble de roches 15 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_16_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_16_scene_5.webp",
-            "alt": "Le ensemble de roches 16 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_17_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_17_scene_5.webp",
-            "alt": "Le ensemble de roches 17 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_18_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_18_scene_5.webp",
-            "alt": "Le ensemble de roches 18 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
           "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
           "sousTitre": "Scène 05 : L'inauguration des MR-63",
-          "description": "Mis en service en 2016, les trains AZUR modernisent le réseau en remplaçant les anciens modèles. Leur conception innovante à aire ouverte permet une circulation fluide d'un bout à l'autre de la rame. Ils offrent aujourd'hui aux usagers des déplacements plus spacieux, lumineux et confortables."
+          "description": "Inaugurés en 1966, les célèbres wagons MR-63 marquent l'ouverture du métro de Montréal. Reconnaissables à leur couleur bleue, ces trains ont circulé pendant plus de 50 ans et transporté des générations de voyageurs."
         }
       },
       {
@@ -546,102 +366,12 @@
             "id": "tunnel_metro_scene_6",
             "src": "assets/images/chapitre_2/scene_6/tunnel_metro_scene_6.webp",
             "alt": "Le tunnel du métro de Montréal de la scène 6"
-          },
-          {
-            "id": "ensemble_roches_1_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_1_scene_6.webp",
-            "alt": "Le ensemble de roches 1 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_2_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_2_scene_6.webp",
-            "alt": "Le ensemble de roches 2 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_3_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_3_scene_6.webp",
-            "alt": "Le ensemble de roches 3 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_4_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_4_scene_6.webp",
-            "alt": "Le ensemble de roches 4 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_5_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_5_scene_6.webp",
-            "alt": "Le ensemble de roches 5 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_6_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_6_scene_6.webp",
-            "alt": "Le ensemble de roches 6 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_7_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_7_scene_6.webp",
-            "alt": "Le ensemble de roches 7 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_8_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_8_scene_6.webp",
-            "alt": "Le ensemble de roches 8 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_9_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_9_scene_6.webp",
-            "alt": "Le ensemble de roches 9 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_10_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_10_scene_6.webp",
-            "alt": "Le ensemble de roches 10 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_11_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_11_scene_6.webp",
-            "alt": "Le ensemble de roches 11 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_12_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_12_scene_6.webp",
-            "alt": "Le ensemble de roches 12 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_13_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_13_scene_6.webp",
-            "alt": "Le ensemble de roches 13 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_14_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_14_scene_6.webp",
-            "alt": "Le ensemble de roches 14 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_15_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_15_scene_6.webp",
-            "alt": "Le ensemble de roches 15 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_16_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_16_scene_6.webp",
-            "alt": "Le ensemble de roches 16 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_17_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_17_scene_6.webp",
-            "alt": "Le ensemble de roches 17 du tunnel du métro de Montréal"
-          },
-          {
-            "id": "ensemble_roches_18_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_18_scene_6.webp",
-            "alt": "Le ensemble de roches 18 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
           "titre": "CHAPITRE 02 | LE MÉTRO DE MTL",
           "sousTitre": "Scène 06 : Les nouveaux wagons AZUR",
-          "description": "Mis en service en 2016, les trains AZUR modernisent le réseau en remplaçant les anciens modèles. Leur conception innovante à aire ouverte permet une circulation fluide d'un bout à l'autre de la rame. Ils offrent aujourd'hui aux usagers des déplacements plus spacieux, lumineux et confortables."
+          "description": "Mis en service en 2016, les trains AZUR modernisent le réseau en remplaçant les anciens modèles. Grâce à leur intérieur ouvert d'un bout à l'autre, ils offrent aux usagers des trajets plus spacieux, lumineux et confortables."
         }
       }
     ]
@@ -725,7 +455,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
           "sousTitre": "Scène 07 : L'ouverture festive",
-          "description": "Inaugurée pour l'Expo 67, La Ronde ouvre ses portes dans une ambiance très festive. Le public y découvre des classiques comme la Grande Roue et le petit train. Ce parc s'impose immédiatement comme le cœur du divertissement montréalais."
+          "description": "Inaugurée pour l'Expo 67, La Ronde ouvre ses portes dans une ambiance très festive. Le public y découvre des classiques comme la Grande Roue et le petit train. Ce parc devient vite le cœur du divertissement à Montréal."
         }
       },
       {
@@ -800,7 +530,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
           "sousTitre": "Scène 08 : L'arrivée des manèges géants",
-          "description": "Au fil des ans, La Ronde déploie de nouveaux manèges géants. L'arrivée des montagnes russes et du célèbre Bateau pirate ravit les amateurs d'adrénaline. Le parc s'impose alors comme la destination ultime des sensations fortes."
+          "description": "Au fil des ans, La Ronde ajoute de nouveaux manèges géants. L'arrivée des montagnes russes et du célèbre Bateau pirate ravit les amateurs d'adrénaline. Le parc devient alors la destination ultime des sensations fortes."
         }
       },
       {
@@ -855,7 +585,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 03 | LA RONDE (SIX FLAGS)",
           "sousTitre": "Scène 09 : Les manèges d'aujourd'hui",
-          "description": "Aujourd'hui, le parc propose des attractions extrêmes de calibre mondial. Des manèges colossaux comme le Goliath et le Titan dominent désormais le ciel. Ces impressionnantes structures modernes propulsent l'expérience des visiteurs vers de nouveaux sommets."
+          "description": "Aujourd'hui, le parc propose des attractions extrêmes de calibre mondial. Des manèges immenses comme le Goliath et le Titan dominent le ciel. Ces structures modernes offrent aux visiteurs des sensations inoubliables."
         }
       }
     ]
@@ -909,7 +639,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
           "sousTitre": "Scène 10 : L'assemblage de la structure",
-          "description": "Conçue pour l'Expo 67, la Biosphère a nécessité l'assemblage minutieux d'un immense dôme géodésique en acier. Ce chantier audacieux a représenté un véritable défi d'ingénierie pour l'époque. La structure novatrice est rapidement devenue un symbole architectural marquant de Montréal."
+          "description": "Conçue pour l'Expo 67, la Biosphère a demandé l'assemblage précis d'un immense dôme en acier. Ce chantier audacieux a été un vrai défi d'ingénierie et est vite devenu un symbole architectural de Montréal."
         }
       },
       {
@@ -954,7 +684,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
           "sousTitre": "Scène 11 : L'incendie de la structure",
-          "description": "En 1976, un spectaculaire incendie ravage la Biosphère de Montréal. Les flammes détruisent complètement son enveloppe d'acrylique transparente originale. Seul son majestueux squelette d'acier survit à ce puissant brasier."
+          "description": "En 1976, un violent incendie frappe la Biosphère de Montréal. Les flammes détruisent complètement ses panneaux en acrylique d'origine. Seule sa grande structure d'acier survit à ce terrible feu."
         }
       },
       {
@@ -1004,7 +734,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 04 | LA BIOSPHÈRE DE MTL",
           "sousTitre": "Scène 12 : La biosphère d'aujourd'hui",
-          "description": "Aujourd'hui, la Biosphère abrite un musée unique consacré à l'environnement. Son emblématique dôme d'acier se dresse toujours fièrement sur l'île Sainte-Hélène. À la nuit tombée, ses magnifiques illuminations subliment ce chef-d'œuvre architectural."
+          "description": "Aujourd'hui, la Biosphère accueille un musée unique consacré à l'environnement. Son célèbre dôme d'acier se dresse toujours sur l'île Sainte-Hélène. La nuit, ses illuminations mettent en valeur son architecture."
         }
       }
     ]
@@ -1063,7 +793,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
           "sousTitre": "Scène 13 : La construction du stade",
-          "description": "Lancé pour les Jeux de 1976, le chantier du stade fut d'une ampleur monumentale. L'assemblage de son impressionnante structure en béton a représenté un défi technique majeur. Cette œuvre audacieuse a définitivement transformé l'est de la ville."
+          "description": "Commencé pour les Jeux de 1976, le chantier du stade est d'une ampleur immense. L'assemblage de sa grande structure en béton représente un vrai défi technique. Ce projet audacieux transforme pour toujours l'est de la ville."
         }
       },
       {
@@ -1108,7 +838,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
           "sousTitre": "Scène 14 : L'inauguration du stade",
-          "description": "Inauguré en 1976, le stade ouvre officiellement ses portes pour les Jeux olympiques d'été. Des milliers d'athlètes et de spectateurs du monde entier s'y rassemblent pour célébrer. Cet événement grandiose marque à jamais l'histoire sportive de la métropole."
+          "description": "Inauguré en 1976, le stade ouvre ses portes pour les Jeux olympiques d'été. Des milliers d'athlètes et de spectateurs du monde entier s'y rassemblent pour célébrer. Cet événement marquant entre dans l'histoire de Montréal."
         }
       },
       {
@@ -1158,7 +888,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 05 | LA STADE OLYMPIQUE",
           "sousTitre": "Scène 15 : Le stade d'aujourd'hui",
-          "description": "Aujourd'hui, le Stade olympique demeure une icône incontournable de Montréal. Sa célèbre tour inclinée, la plus haute au monde, veille toujours sur la métropole. La nuit, ses magnifiques illuminations mettent en valeur son architecture unique."
+          "description": "Aujourd'hui, le Stade olympique reste un symbole incontournable de Montréal. Sa célèbre tour inclinée, la plus haute au monde, veille sur la ville. La nuit, son illumination met en valeur son architecture unique."
         }
       }
     ]
@@ -1212,7 +942,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 06 | LE 1000",
           "sousTitre": "Scène 16 : La construction de l'édifice",
-          "description": "Érigé au début des années 1990, le 1000 de La Gauchetière a redessiné le ciel du centre-ville. Sa construction a repoussé les limites pour atteindre la hauteur maximale permise par le mont Royal. Ce chantier colossal a ainsi donné naissance au plus haut gratte-ciel de la métropole."
+          "description": "Construit au début des années 1990, le 1000 de La Gauchetière a changé le ciel du centre-ville. Ce grand chantier a atteint la hauteur maximale permise par le mont Royal, créant le plus haut gratte-ciel de Montréal."
         }
       },
       {
@@ -1257,7 +987,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 06 | LE 1000",
           "sousTitre": "Scène 17 : L'inauguration de l'édifice",
-          "description": "Inauguré en 1992, le 1000 de La Gauchetière s'impose immédiatement au cœur du quartier des affaires. Le public y découvre son imposante architecture postmoderne et sa célèbre patinoire intérieure. Son ouverture couronne avec succès le plus haut sommet du ciel montréalais."
+          "description": "Inauguré en 1992, le 1000 de La Gauchetière s'impose vite au cœur du quartier des affaires. Le public y découvre son architecture moderne, sa célèbre patinoire intérieure et le plus haut sommet du ciel de Montréal."
         }
       },
       {
@@ -1302,7 +1032,7 @@
         "carte_texte": {
           "titre": "CHAPITRE 06 | LE 1000",
           "sousTitre": "Scène 18 : L'édifice d'aujourd'hui",
-          "description": "Le 1000 de La Gauchetière domine toujours le centre-ville de Montréal. Ce gratte-ciel emblématique demeure un carrefour essentiel pour les affaires et les transports. Sa silhouette unique reste un repère visuel incontournable."
+          "description": "Aujourd'hui, le 1000 de La Gauchetière domine toujours le centre-ville de Montréal. Ce gratte-ciel célèbre reste un carrefour essentiel pour les affaires et les transports, offrant une silhouette unique dans le paysage."
         }
       }
     ]

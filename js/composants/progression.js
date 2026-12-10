@@ -1,5 +1,5 @@
-// Fichier progression.js (fichier composant individuel):
-// Responsable(s): Nicolas cruz
+// FICHIER progression.js (FICHIER INDIVIDUEL - COMPOSANT):
+// RESPONSABLE(S): Nicolas cruz
 
 // Création du composant Vue pour la barre de progression.
 export function createProgressBar() {
