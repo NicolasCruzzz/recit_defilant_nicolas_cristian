@@ -246,11 +246,6 @@
             "id": "tunnel_metro_construction_scene_4",
             "src": "assets/images/chapitre_2/scene_4/tunnel_metro_construction_scene_4.webp",
             "alt": "Le tunnel du métro en construction de Montréal de la scène 4"
-          },
-          {
-            "id": "ensemble_roches_scene_4",
-            "src": "assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp",
-            "alt": "L'ensemble de roches de la scène 4 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
@@ -311,11 +306,6 @@
             "id": "tunnel_metro_scene_5",
             "src": "assets/images/chapitre_2/scene_5/tunnel_metro_scene_5.webp",
             "alt": "Le tunnel du métro de Montréal de la scène 5"
-          },
-          {
-            "id": "ensemble_roches_scene_5",
-            "src": "assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp",
-            "alt": "L'ensemble de roches de la scène 5 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
@@ -376,11 +366,6 @@
             "id": "tunnel_metro_scene_6",
             "src": "assets/images/chapitre_2/scene_6/tunnel_metro_scene_6.webp",
             "alt": "Le tunnel du métro de Montréal de la scène 6"
-          },
-          {
-            "id": "ensemble_roches_scene_6",
-            "src": "assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp",
-            "alt": "L'ensemble de roches de la scène 6 du tunnel du métro de Montréal"
           }
         ],
         "carte_texte": {
