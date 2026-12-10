@@ -1,34 +1,34 @@
 /* Fichier carte_texte.css (fichier commun): */
 /* Responsable(s): Christian Mendoza */
 
+/* CARTE DE TEXTE | FORMAT DESKTOP STANDARD : 1920 x 1080 */
+
 /* Styles du composant carte_texte */
 .carte-texte {
   position: absolute;
   z-index: 10;
   width: 44%;
-  padding: 30px;
-  border-radius: 15px;
+  padding: 2vw;
+  border-radius: 1vw;
   background: var(--fond-carte-texte);
   font-family: Raleway, sans-serif;
   text-align: justify;
 }
 
-/* Styles des titres et de la description à l’intérieur de la carte texte */
-
 /* Styles du titre de la carte texte */
 .carte-texte h3 {
-  margin: 0 0 6px;
+  margin: 0 0 0.4vw;
   color: var(--couleur-titre-carte-texte);
-  font-size: 20px;
+  font-size: 1.4vw;
   font-weight: 700;
   text-align: center;
 }
 
 /* Styles du sous-titre de la carte texte */
 .carte-texte h4 {
-  margin: 0 0 4px;
+  margin: 0 0 0.3vw;
   color: var(--couleur-sous-titre-carte-texte);
-  font-size: 18px;
+  font-size: 1.25vw;
   font-weight: 600;
 }
 
@@ -36,7 +36,33 @@
 .carte-texte p {
   margin: 0;
   color: var(--couleur-description-carte-texte);
-  font-size: 16px;
+  font-size: 1.1vw;
   font-weight: 400;
   line-height: 1.45;
+  text-align: justify;
+}
+
+/* CARTE DE TEXTE | FORMAT MOBILE | RESPONSIVE (JUSQU'À 768px) */
+/* (on revient en px fixes pour garder le texte lisible) */
+
+@media (max-width: 768px) {
+  .carte-texte {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .carte-texte h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+  }
+
+  .carte-texte h4 {
+    margin: 0 0 4px;
+    font-size: 16px;
+  }
+
+  .carte-texte p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
 }
