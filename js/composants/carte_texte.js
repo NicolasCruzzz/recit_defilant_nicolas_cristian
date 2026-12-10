@@ -1,5 +1,5 @@
-// Fichier carte_texte.js (fichier commun): 
-// Responsable(s): Christian Mendoza
+// FICHIER carte_texte.js (FICHIER COMMUN - COMPOSANT): 
+// RESPONSABLE(S): Christian Mendoza
 
 
 // main.js appelle cette fonction avec les données de la carte et l’identifiant de la scène.
