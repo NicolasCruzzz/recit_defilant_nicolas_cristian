@@ -1,6 +1,8 @@
 /* Fichier progression.css (fichier composant individuel): */
 /* Responsable(s): Nicolas Cruz */
 
+/* BARRE DE PROGRESSION | FORMAT DESKTOP STANDARD : 1920 x 1080 */
+
 /* Masquer la barre de progression tant que l'application n'est pas prête */
 #barre-progression[v-cloak] {
   display: none;
@@ -10,13 +12,21 @@
 .progression {
   position: fixed;
   inset: 0 auto auto 0;
-  z-index: 1;
-  height: 25px;
+  z-index: 10;
+  height: 1.75vw;
   background: var(--couleur-barre-progression);
   transform-origin: left;
   /* Je répète les fleurs de lys sur la partie remplie de la barre. */
-  background-image: url('../../assets/icones/fleur_de_lys.webp');
+  background-image: url('../../assets/images/icons/fleur_de_lys.webp');
   background-repeat: repeat-x;
   background-position: left center;
-  background-size: 20px 20px;
+  background-size: 1.4vw 1.4vw;
+}
+
+/* BARRE DE PROGRESSION | FORMAT MOBILE | RESPONSIVE (JUSQU'À 768px) */
+@media (max-width: 768px) {
+  .progression {
+    height: 28px;
+    background-size: 19px 19px;
+  }
 }
