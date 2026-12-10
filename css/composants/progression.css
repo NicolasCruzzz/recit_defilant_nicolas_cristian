@@ -17,7 +17,7 @@
   background: var(--couleur-barre-progression);
   transform-origin: left;
   /* Je répète les fleurs de lys sur la partie remplie de la barre. */
-  background-image: url('../../assets/images/icons/fleur_de_lys.webp');
+  background-image: url('../../assets/icones/fleur_de_lys.webp');
   background-repeat: repeat-x;
   background-position: left center;
   background-size: 1.4vw 1.4vw;
