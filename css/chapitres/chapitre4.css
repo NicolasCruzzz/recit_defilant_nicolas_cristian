@@ -72,36 +72,41 @@
   width: 100%;
   height: 10%;
   object-fit: fill;
-  z-index: 2;
+  z-index: 1;
 }
 
 /* LA BIOSPHÈRE DES SCÈNES 10, 11 ET 12 */
 
-/* Scène 10 | Le chantier avec la grue, plus large à cause de la grue à gauche */
-#contenu_scene_10 .chantier_biosphere {
-  left: 49%;
-  bottom: -12%;
-  height: 90%;
+/* Scène 10 | Le chantier avec la grue */
+#contenu_scene_10 .chantier_biosphere,
+#contenu_scene_11 .incendie_biosphere,
+#contenu_scene_12 .actuelle_biosphere,
+#contenu_scene_12 .actuelle_biosphere_illuminee {
+  left: 50%;
+  bottom: 4%;
+  height: 60%;
+  max-width: 80%;
+  object-fit: contain;
   transform: translateX(-50%);
-  z-index: 3;
+  z-index: 2;
 }
-
-/* Scène 11 | L'incendie, un peu à gauche du centre */
+/* Scène 11 | L'incendie */
 #contenu_scene_11 .incendie_biosphere {
-  left: 50.5%;
-  bottom: -2%;
-  height: 92%;
+  left: 50%;
+  bottom: 4%;
+  height: 76%;
   transform: translateX(-50%);
-  z-index: 3;
+  z-index: 2;
 }
 
 /* Scène 12 | La biosphère actuelle */
-#contenu_scene_12 .actuelle_biosphere {
-  left: 46.5%;
-  bottom: -13%;
-  height: 82%;
+#contenu_scene_12 .actuelle_biosphere,
+#contenu_scene_12 .actuelle_biosphere_illuminee {
+  left: 50%;
+  bottom: 4%;
+  height: 76%;
   transform: translateX(-50%);
-  z-index: 3;
+  z-index: 2;
 }
 
 /* Je cache par l'instant la version illuminée de la biosphère dans la scène 12. */
@@ -117,12 +122,12 @@
   bottom: 0;
   width: 100%;
   height: 30%;
-  object-fit: fill;
-  z-index: 1;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 3;
 }
 
 /* CARTES DE TEXTE DES SCÈNES 10, 11 ET 12 */
-
 #contenu_scene_10 .carte-texte,
 #contenu_scene_11 .carte-texte,
 #contenu_scene_12 .carte-texte {
@@ -187,10 +192,9 @@
 }
 
 /* CHAPITRE #4 (POSITIONNEMENT DES ÉLÉMENTS) | LA BIOSPHÈRE DE MTL */
-/* SCENE 10, SCÈNE 11 ET SCÈNE 12 */
-/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+/* FORMAT MOBILE ET TABLETTE (JUSQU'À 768px) */
 
-@media (max-width: 440px) {
+@media (max-width: 768px) {
   /* Les trois cartes sont centrées en haut de leur scène. */
   #contenu_scene_10 .carte-texte,
   #contenu_scene_11 .carte-texte,
@@ -203,26 +207,76 @@
     padding: 20px;
   }
 
-  /* Je réduis la taille du titre de la carte de texte. */
   #biosphere_de_mtl_chapitre_4 .carte-texte h3 {
     font-size: 18px;
   }
 
-  /* Je réduis la taille du sous-titre de la carte de texte. */
   #biosphere_de_mtl_chapitre_4 .carte-texte h4 {
     font-size: 16px;
   }
 
-  /* Je réduis la taille du texte description de la carte de texte. */
   #biosphere_de_mtl_chapitre_4 .carte-texte p {
     font-size: 14px;
     line-height: 1.5;
   }
 
-  /* DATAVIZ | LA BIOSPHÈRE DE MTL SCÈNE 12 */
-  /* (FORMAT MOBILE) */
-  /* Je l'ai placé au-dessus de la barre de navigation mobile en bas de l'écran. */
+  /* NUAGES (FORMAT MOBILE) — replacés sous la carte de texte */
+  #contenu_scene_10 .nuage_1_scene_10,
+  #contenu_scene_11 .nuage_1_scene_11,
+  #contenu_scene_12 .nuage_1_scene_12 {
+    top: 30%;
+    left: 6%;
+    width: 28%;
+  }
 
+  #contenu_scene_10 .nuage_2_scene_10,
+  #contenu_scene_11 .nuage_2_scene_11,
+  #contenu_scene_12 .nuage_2_scene_12 {
+    top: 42%;
+    left: 12%;
+    width: 26%;
+  }
+
+  #contenu_scene_10 .nuage_3_scene_10,
+  #contenu_scene_11 .nuage_3_scene_11,
+  #contenu_scene_12 .nuage_3_scene_12 {
+    top: 30%;
+    left: 60%;
+    width: 28%;
+  }
+
+  #contenu_scene_10 .nuage_4_scene_10,
+  #contenu_scene_11 .nuage_4_scene_11,
+  #contenu_scene_12 .nuage_4_scene_12 {
+    top: 42%;
+    right: 8%;
+    width: 22%;
+  }
+
+  #contenu_scene_10 .chantier_biosphere,
+  #contenu_scene_11 .incendie_biosphere,
+  #contenu_scene_12 .actuelle_biosphere,
+  #contenu_scene_12 .actuelle_biosphere_illuminee {
+    left: 50%;
+    bottom: 18%;
+    width: auto;
+    height: auto;
+    max-width: 55%;
+    max-height: 30%;
+    object-fit: contain;
+    transform: translateX(-50%);
+  }
+
+  /* FORÊT D'AUTOMNE (FORMAT MOBILE) */
+  #contenu_scene_10 .grand_panorama_foret_automne_scene_10,
+  #contenu_scene_11 .grand_panorama_foret_automne_scene_11,
+  #contenu_scene_12 .grand_panorama_foret_automne_scene_12 {
+    height: 22%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  /* DATAVIZ | SCÈNE 12 (FORMAT MOBILE) */
   #contenu_scene_12 .dataviz-biosphere {
     top: auto;
     bottom: 11%;
