@@ -118,7 +118,6 @@
   z-index: 2;
 }
 
-
 /* Scène 3 | L’Oratoire actuel illuminé (masqué, format desktop) */
 #contenu_scene_3 .actuel_oratoire_illumine {
   display: none;
@@ -236,5 +235,474 @@
     width: auto;
     height: 23.1%;
     max-width: 70%;
+  }
+}
+
+/* ANIMATIONS — KEYFRAMES (SCÈNES 1, 2 ET 3) | (FORMAT DESKTOP) */
+/* Déclarés à l'extérieur de @supports */
+
+/* SCÈNE 1 : LA PETITE CHAPELLE */
+/* PART ZOOMÉ, DÉZOOME POUR RÉVÉLER LE DÉCOR, PUIS REZOOME POUR LA TRANSITION */
+@keyframes dezoom-scene-1 {
+  0% {
+    /* Le décor commence zoomé sur le bâtiment */
+    transform: scale(var(--zoom-depart));
+  }
+  35%,
+  71% {
+    /* Le décor revient à sa taille normale */
+    transform: scale(1);
+  }
+  89%,
+  100% {
+    /* Le décor rezoome avant le passage à la scène 2 */
+    transform: scale(var(--zoom-depart));
+  }
+}
+
+/* SCÈNE 1 : LES NUAGES CACHENT LE BÂTIMENT, S'ÉCARTENT À LEUR PLACE, PUIS REVIENNENT */
+@keyframes nuages-scene-1 {
+  0% {
+    /* Les nuages sont agrandis et regroupés devant le bâtiment */
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+  35%,
+  71% {
+    /* Les nuages reprennent leur position et taille normales */
+    transform: translate(0, 0) scale(1);
+  }
+  89%,
+  100% {
+    /* Les nuages reviennent cacher le bâtiment avant la transition */
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+}
+
+/* SCÈNE 1 : LA CARTE DE TEXTE ENTRE PAR LA GAUCHE, RESTE VISIBLE, PUIS RESSORT À GAUCHE */
+@keyframes carte-gauche-scene-1 {
+  0%,
+  39% {
+    /* La carte est cachée hors écran à gauche */
+    transform: translateX(-100vw);
+    opacity: 0;
+  }
+  50%,
+  65% {
+    /* La carte est visible à sa position finale */
+    transform: translateX(0);
+    opacity: 1;
+  }
+  70%,
+  100% {
+    /* La carte repart hors écran à gauche */
+    transform: translateX(-100vw);
+    opacity: 0;
+  }
+}
+
+/* SCÈNE 2 : LE CHANTIER DE L'ORATOIRE */
+/* MÊME PRINCIPE QUE LA SCÈNE 1, AVEC UN DÉLAI (0% À 10%) LE TEMPS DU FONDU */
+@keyframes dezoom-scene-2 {
+  0%,
+  10% {
+    /* Le décor commence zoomé pendant le fondu d'entrée */
+    transform: scale(var(--zoom-depart));
+  }
+  45%,
+  71% {
+    /* Le décor revient à sa taille normale */
+    transform: scale(1);
+  }
+  89%,
+  100% {
+    /* Le décor rezoome avant le passage à la scène 3 */
+    transform: scale(var(--zoom-depart));
+  }
+}
+
+/* SCÈNE 2 : LES NUAGES CACHENT LE BÂTIMENT, S'ÉCARTENT À LEUR PLACE, PUIS REVIENNENT */
+@keyframes nuages-scene-2 {
+  0%,
+  10% {
+    /* Les nuages sont agrandis et regroupés devant le bâtiment */
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+  45%,
+  71% {
+    /* Les nuages reprennent leur position et taille normales */
+    transform: translate(0, 0) scale(1);
+  }
+  89%,
+  100% {
+    /* Les nuages reviennent cacher le bâtiment avant la transition */
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+}
+
+/* SCÈNE 2 : LA CARTE ENTRE ET SORT PAR LA DROITE (DESKTOP ET MOBILE) */
+@keyframes carte-droite-scene-2 {
+  0%,
+  49% {
+    /* La carte est cachée hors écran à droite */
+    transform: translateX(100vw);
+    opacity: 0;
+  }
+  56%,
+  65% {
+    /* La carte est visible à sa position finale */
+    transform: translateX(0);
+    opacity: 1;
+  }
+  70%,
+  100% {
+    /* La carte repart hors écran à droite */
+    transform: translateX(100vw);
+    opacity: 0;
+  }
+}
+
+/* SCÈNE 3 : L'ORATOIRE ACTUEL */
+/* DÉZOOM SIMPLE SANS RETOUR (FIN DU CHAPITRE) */
+@keyframes dezoom-scene-3 {
+  from {
+    /* Le décor commence zoomé sur le bâtiment */
+    transform: scale(var(--zoom-depart));
+  }
+  to {
+    /* Le décor revient à sa taille normale */
+    transform: scale(1);
+  }
+}
+
+/* SCÈNE 3 : LES NUAGES S'ÉCARTENT SANS REVENIR */
+@keyframes nuages-scene-3 {
+  from {
+    /* Les nuages sont agrandis et regroupés devant le bâtiment */
+    transform: translate(var(--nuage-x), var(--nuage-y))
+      scale(var(--nuage-taille));
+  }
+  to {
+    /* Les nuages reprennent leur position et taille normales */
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* SCÈNE 3 : LA CARTE ENTRE PAR LA GAUCHE ET RESTE VISIBLE */
+@keyframes carte-gauche-scene-3 {
+  from {
+    /* La carte est cachée hors écran à gauche */
+    transform: translateX(-100vw);
+    opacity: 0;
+  }
+  to {
+    /* La carte est visible à sa position finale */
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* TRANSITION EN FONDU (OPACITÉ) ENTRE DEUX SCÈNES */
+@keyframes fondu-entree-oratoire {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* STRUCTURE DU CONTENEUR .scene-illustration (FORMAT DESKTOP) */
+
+/* Conteneur créé par chapitre1.js pour regrouper et zoomer toutes les images de la scène ensemble (sans zoomer .carte-texte) */
+#recit #oratoire_chapitre_1 .scene-illustration {
+  /* Sert de référence pour le positionnement absolu des images à l'intérieur */
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Garde le positionnement absolu des images à l'intérieur du conteneur */
+#recit #oratoire_chapitre_1 .scene-illustration > img {
+  position: absolute;
+}
+
+/* ANIMATIONS AU DÉFILEMENT — CHAPITRE 1 (FORMAT DESKTOP) */
+
+/* Activation seulement si le navigateur supporte animation-timeline et si l'utilisateur accepte les animations */
+@supports (animation-timeline: scroll()) {
+  /* Respecte l'accessibilité : désactive les animations si l'utilisateur demande moins de mouvement */
+  @media (prefers-reduced-motion: no-preference) {
+    /* Hauteur de 500dvh pour donner de la distance de scroll et overflow: clip pour ne pas bloquer la timeline */
+    #recit #contenu_scene_1,
+    #recit #contenu_scene_2,
+    #recit #contenu_scene_3 {
+      height: 500dvh;
+      overflow: clip;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-rows: 1fr;
+      /* Variables de zoom initial et de point de transition vertical (desktop) */
+      --zoom-depart: 1.85;
+      --centre-oratoire-y: 31%;
+    }
+
+    /* Place le décor (.scene-illustration) et la carte de texte (.carte-texte) dans la même cellule de grille */
+    #recit #contenu_scene_1 > *,
+    #recit #contenu_scene_2 > *,
+    #recit #contenu_scene_3 > * {
+      grid-area: 1 / 1;
+    }
+
+    /* Fixe le décor à l'écran (100dvh) pendant que l'utilisateur fait défiler les 500dvh de la scène */
+    #recit #contenu_scene_1 > .scene-illustration,
+    #recit #contenu_scene_2 > .scene-illustration,
+    #recit #contenu_scene_3 > .scene-illustration {
+      position: sticky;
+      top: 0;
+      left: 0;
+      align-self: start;
+      width: 100%;
+      height: 100dvh;
+      /* Centre le zoom sur le batiment */
+      transform-origin: 50% var(--centre-oratoire-y);
+    }
+
+    /*TIMELINES NOMMÉES ET TRANSITIONS ENTRE SCÈNES (FORMAT DESKTOP) */
+
+    /* Crée la timeline nommée de la scène 1, suivie par tous ses éléments enfants */
+    #recit #contenu_scene_1 {
+      z-index: 1;
+      view-timeline-name: --scene-1;
+    }
+
+    /* Scène 2 : remonte sur la fin de la scène 1 (marge négative) et apparaît en fondu */
+    #recit #contenu_scene_2 {
+      z-index: 2;
+      margin-top: -140dvh;
+      view-timeline-name: --scene-2;
+      animation: fondu-entree-oratoire linear both;
+      /* Suit sa propre visibilité dans l'écran pour le fondu d'entrée */
+      animation-timeline: view();
+      animation-range: contain 0% contain 10%;
+    }
+
+    /* Scène 3 : remonte sur la fin de la scène 2 et apparaît en fondu */
+    #recit #contenu_scene_3 {
+      z-index: 3;
+      margin-top: -140dvh;
+      view-timeline-name: --scene-3;
+      animation: fondu-entree-oratoire linear both;
+      animation-timeline: view();
+      animation-range: contain 0% contain 10%;
+    }
+
+    /* POSITION ET TAILLE DE DÉPART DES 4 NUAGES DES SCÈNES 1, 2 ET 3 (FORMAT DESKTOP) */
+    /* Chaque nuage est déplacé (vw/dvh) et agrandi pour cacher le bâtiment au début de la scène */
+
+    /* Nuage 1 (haut gauche) : décalé vers la droite et le bas */
+    #contenu_scene_1 .nuage_1_scene_1,
+    #contenu_scene_2 .nuage_1_scene_2,
+    #contenu_scene_3 .nuage_1_scene_3 {
+      --nuage-x: 31vw;
+      --nuage-y: 10dvh;
+      --nuage-taille: 2.1;
+    }
+
+    /* Nuage 2 (bas gauche) : décalé vers la droite et le bas */
+    #contenu_scene_1 .nuage_2_scene_1,
+    #contenu_scene_2 .nuage_2_scene_2,
+    #contenu_scene_3 .nuage_2_scene_3 {
+      --nuage-x: 21vw;
+      --nuage-y: 10dvh;
+      --nuage-taille: 2.2;
+    }
+
+    /* Nuage 3 (haut droite) : décalé vers la gauche et le bas */
+    #contenu_scene_1 .nuage_3_scene_1,
+    #contenu_scene_2 .nuage_3_scene_2,
+    #contenu_scene_3 .nuage_3_scene_3 {
+      --nuage-x: -16vw;
+      --nuage-y: 10dvh;
+      --nuage-taille: 2.2;
+    }
+
+    /* Nuage 4 (bas droite) : décalé vers la gauche et le bas */
+    #contenu_scene_1 .nuage_4_scene_1,
+    #contenu_scene_2 .nuage_4_scene_2,
+    #contenu_scene_3 .nuage_4_scene_3 {
+      --nuage-x: -30vw;
+      --nuage-y: 5dvh;
+      --nuage-taille: 2.2;
+    }
+
+    /* POSITIONNEMENT FIXE/STICKY DES CARTES DE TEXTE (DESKTOP) */
+
+    /* Cartes des scènes 1 et 3 : fixées en bas à gauche pendant le défilement */
+    #recit #contenu_scene_1 > .carte-texte,
+    #recit #contenu_scene_3 > .carte-texte {
+      position: sticky;
+      bottom: 7dvh;
+      left: 4%;
+      align-self: end;
+      justify-self: start;
+      margin: 0 0 7dvh 4%;
+    }
+
+    /* Carte de la scène 2 : fixée en bas à droite pendant le défilement */
+    #recit #contenu_scene_2 > .carte-texte {
+      position: sticky;
+      bottom: 7dvh;
+      right: 4%;
+      align-self: end;
+      justify-self: end;
+      margin: 0 4% 7dvh 0;
+    }
+
+    /* APPLICATION DES ANIMATIONS PAR SCÈNE */
+    /* animation-timeline EST TOUJOURS PLACE APRÈS animation */
+
+    /* SCÈNE 1 : dézoom/rezoom du décor synchronisé sur toute la scène (0% à 100%) */
+    #recit #contenu_scene_1 > .scene-illustration {
+      animation: dezoom-scene-1 linear both;
+      animation-timeline: --scene-1;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 1 : Dispersion et retour des 4 nuages */
+    #contenu_scene_1 .nuage_1_scene_1,
+    #contenu_scene_1 .nuage_2_scene_1,
+    #contenu_scene_1 .nuage_3_scene_1,
+    #contenu_scene_1 .nuage_4_scene_1 {
+      animation: nuages-scene-1 linear both;
+      animation-timeline: --scene-1;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 1 : entrée et sortie de la carte de texte par la gauche */
+    #recit #contenu_scene_1 > .carte-texte {
+      animation: carte-gauche-scene-1 linear both;
+      animation-timeline: --scene-1;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 2 : dézoom/rezoom du décor synchronisé sur toute la scène */
+    #recit #contenu_scene_2 > .scene-illustration {
+      animation: dezoom-scene-2 linear both;
+      animation-timeline: --scene-2;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 2 : Dispersion et retour des 4 nuages */
+    #contenu_scene_2 .nuage_1_scene_2,
+    #contenu_scene_2 .nuage_2_scene_2,
+    #contenu_scene_2 .nuage_3_scene_2,
+    #contenu_scene_2 .nuage_4_scene_2 {
+      animation: nuages-scene-2 linear both;
+      animation-timeline: --scene-2;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 2 : entrée et sortie de la carte de texte par la droite */
+    #recit #contenu_scene_2 > .carte-texte {
+      animation: carte-droite-scene-2 linear both;
+      animation-timeline: --scene-2;
+      animation-range: contain 0% contain 100%;
+    }
+
+    /* SCÈNE 3 : dézoom simple sur une plage ciblée (de 10% à 62% du défilement) */
+    #recit #contenu_scene_3 > .scene-illustration {
+      animation: dezoom-scene-3 linear both;
+      animation-timeline: --scene-3;
+      animation-range: contain 10% contain 62%;
+    }
+
+    /* SCÈNE 3 : Dispersiondes 4 nuages sur la même plage que le dézoom */
+    #contenu_scene_3 .nuage_1_scene_3,
+    #contenu_scene_3 .nuage_2_scene_3,
+    #contenu_scene_3 .nuage_3_scene_3,
+    #contenu_scene_3 .nuage_4_scene_3 {
+      animation: nuages-scene-3 linear both;
+      animation-timeline: --scene-3;
+      animation-range: contain 10% contain 62%;
+    }
+
+    /* SCÈNE 3 : apparition de la carte de texte une fois le dézoom terminé (de 68% à 86%) */
+    #recit #contenu_scene_3 > .carte-texte {
+      animation: carte-gauche-scene-3 linear both;
+      animation-timeline: --scene-3;
+      animation-range: contain 68% contain 86%;
+    }
+
+    /* ANIMATIONS (FORMAT MOBILE) | (JUSQU'À 768px) */
+    @media (max-width: 768px) {
+      /* Zoom initial plus fort et recentré plus bas pour le format portrait du mobile. */
+      #recit #contenu_scene_1,
+      #recit #contenu_scene_2,
+      #recit #contenu_scene_3 {
+        --zoom-depart: 2.21;
+        --centre-oratoire-y: 60%;
+      }
+
+      /* POSITION ET TAILLE DE DÉPART DES 4 NUAGES (MOBILE) */
+      /* Recalcule du déplacement et l'agrandissement pour bien cacher les bâtiments sur un écran de type mobile. */
+
+      /* Nuage 1 (haut gauche) : décalé vers la droite et le bas */
+      #contenu_scene_1 .nuage_1_scene_1,
+      #contenu_scene_2 .nuage_1_scene_2,
+      #contenu_scene_3 .nuage_1_scene_3 {
+        --nuage-x: 20vw;
+        --nuage-y: 23dvh;
+        --nuage-taille: 2.5;
+      }
+
+      /* Nuage 2 (bas gauche) : décalé vers la droite et le bas */
+      #contenu_scene_1 .nuage_2_scene_1,
+      #contenu_scene_2 .nuage_2_scene_2,
+      #contenu_scene_3 .nuage_2_scene_3 {
+        --nuage-x: 8vw;
+        --nuage-y: 19dvh;
+        --nuage-taille: 2.6;
+      }
+
+      /* Nuage 3 (haut droite) : décalé vers la gauche et le bas */
+      #contenu_scene_1 .nuage_3_scene_1,
+      #contenu_scene_2 .nuage_3_scene_2,
+      #contenu_scene_3 .nuage_3_scene_3 {
+        --nuage-x: -5vw;
+        --nuage-y: 23dvh;
+        --nuage-taille: 2.8;
+      }
+
+      /* Nuage 4 (bas droite) : décalé vers la gauche et le bas */
+      #contenu_scene_1 .nuage_4_scene_1,
+      #contenu_scene_2 .nuage_4_scene_2,
+      #contenu_scene_3 .nuage_4_scene_3 {
+        --nuage-x: -21vw;
+        --nuage-y: 17dvh;
+        --nuage-taille: 2.5;
+      }
+
+      /* POSITIONNEMENT FIXE/STICKY DES CARTES DE TEXTE (MOBILE) */
+
+      /* Déplace les trois cartes en haut de l'écran (centrées à 88% de largeur) pour dégager les bâtiments en bas */
+      #recit #contenu_scene_1 > .carte-texte,
+      #recit #contenu_scene_2 > .carte-texte,
+      #recit #contenu_scene_3 > .carte-texte {
+        top: 3dvh;
+        bottom: auto;
+        left: 6%;
+        right: auto;
+        align-self: start;
+        justify-self: start;
+        width: 88%;
+        margin: 3dvh 0 0 6%;
+      }
+    }
   }
 }
