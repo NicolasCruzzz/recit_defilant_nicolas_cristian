@@ -638,5 +638,71 @@
       animation-timeline: --scene-3;
       animation-range: contain 68% contain 86%;
     }
+
+    /* ANIMATIONS (FORMAT MOBILE) | (JUSQU'À 768px) */
+    @media (max-width: 768px) {
+      /* Zoom initial plus fort et recentré plus bas pour le format portrait du mobile. */
+      #recit #contenu_scene_1,
+      #recit #contenu_scene_2,
+      #recit #contenu_scene_3 {
+        --zoom-depart: 2.21;
+        --centre-oratoire-y: 60%;
+      }
+
+      /* POSITION ET TAILLE DE DÉPART DES 4 NUAGES (MOBILE) */
+      /* Recalcule du déplacement et l'agrandissement pour bien cacher les bâtiments sur un écran de type mobile. */
+
+      /* Nuage 1 (haut gauche) : décalé vers la droite et le bas */
+      #contenu_scene_1 .nuage_1_scene_1,
+      #contenu_scene_2 .nuage_1_scene_2,
+      #contenu_scene_3 .nuage_1_scene_3 {
+        --nuage-x: 20vw;
+        --nuage-y: 23dvh;
+        --nuage-taille: 2.5;
+      }
+
+      /* Nuage 2 (bas gauche) : décalé vers la droite et le bas */
+      #contenu_scene_1 .nuage_2_scene_1,
+      #contenu_scene_2 .nuage_2_scene_2,
+      #contenu_scene_3 .nuage_2_scene_3 {
+        --nuage-x: 8vw;
+        --nuage-y: 19dvh;
+        --nuage-taille: 2.6;
+      }
+
+      /* Nuage 3 (haut droite) : décalé vers la gauche et le bas */
+      #contenu_scene_1 .nuage_3_scene_1,
+      #contenu_scene_2 .nuage_3_scene_2,
+      #contenu_scene_3 .nuage_3_scene_3 {
+        --nuage-x: -5vw;
+        --nuage-y: 23dvh;
+        --nuage-taille: 2.8;
+      }
+
+      /* Nuage 4 (bas droite) : décalé vers la gauche et le bas */
+      #contenu_scene_1 .nuage_4_scene_1,
+      #contenu_scene_2 .nuage_4_scene_2,
+      #contenu_scene_3 .nuage_4_scene_3 {
+        --nuage-x: -21vw;
+        --nuage-y: 17dvh;
+        --nuage-taille: 2.5;
+      }
+
+      /* POSITIONNEMENT FIXE/STICKY DES CARTES DE TEXTE (MOBILE) */
+
+      /* Déplace les trois cartes en haut de l'écran (centrées à 88% de largeur) pour dégager les bâtiments en bas */
+      #recit #contenu_scene_1 > .carte-texte,
+      #recit #contenu_scene_2 > .carte-texte,
+      #recit #contenu_scene_3 > .carte-texte {
+        top: 3dvh;
+        bottom: auto;
+        left: 6%;
+        right: auto;
+        align-self: start;
+        justify-self: start;
+        width: 88%;
+        margin: 3dvh 0 0 6%;
+      }
+    }
   }
 }
