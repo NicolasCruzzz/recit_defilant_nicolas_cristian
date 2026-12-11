@@ -143,6 +143,49 @@
   right: 4%;
 }
 
+/* DATAVIZ | LA BIOSPHÈRE DE MTL SCÈNE 12 */
+
+#contenu_scene_12 .dataviz-biosphere {
+  position: absolute;
+  top: 7%;
+  right: 4%;
+  z-index: 6;
+  width: 26%;
+  padding: 1.5vw;
+  border-radius: 1vw;
+  background: rgba(255, 255, 255, 0.85);
+  color: #000000;
+  font-family: Raleway, sans-serif;
+  text-align: center;
+}
+
+#contenu_scene_12 .dataviz-label {
+  margin: 0 0 0.4vw;
+  font-size: 0.95vw;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+}
+
+#contenu_scene_12 .dataviz-chiffre {
+  margin: 0;
+  font-size: 3vw;
+  font-weight: 700;
+  color: var(--couleur-barre-progression);
+}
+
+#contenu_scene_12 .dataviz-chute {
+  margin: 0.5vw 0;
+  font-size: 1vw;
+  line-height: 1.4;
+}
+
+#contenu_scene_12 .dataviz-source {
+  margin: 0;
+  font-size: 0.75vw;
+  opacity: 0.7;
+}
+
 /* CHAPITRE #4 (POSITIONNEMENT DES ÉLÉMENTS) | LA BIOSPHÈRE DE MTL */
 /* SCENE 10, SCÈNE 11 ET SCÈNE 12 */
 /* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
@@ -174,5 +217,35 @@
   #biosphere_de_mtl_chapitre_4 .carte-texte p {
     font-size: 14px;
     line-height: 1.5;
+  }
+
+  /* DATAVIZ | LA BIOSPHÈRE DE MTL SCÈNE 12 */
+  /* (FORMAT MOBILE) */
+  /* Je l'ai placé au-dessus de la barre de navigation mobile en bas de l'écran. */
+
+  #contenu_scene_12 .dataviz-biosphere {
+    top: auto;
+    bottom: 11%;
+    left: 6%;
+    right: 6%;
+    width: auto;
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  #contenu_scene_12 .dataviz-label {
+    font-size: 12px;
+  }
+
+  #contenu_scene_12 .dataviz-chiffre {
+    font-size: 40px;
+  }
+
+  #contenu_scene_12 .dataviz-chute {
+    font-size: 14px;
+  }
+
+  #contenu_scene_12 .dataviz-source {
+    font-size: 11px;
   }
 }
