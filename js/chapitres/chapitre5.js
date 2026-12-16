@@ -103,6 +103,30 @@ export function animate(section, chapter) {
       // Je sélectionne chaque décor pour pouvoir les manipuler plus facilement.
       const [decor13, decor14, decor15] = decors;
 
+      // Je crée un fond nocturne caché derrière le décor de la scène 15 pour faire un fondu fluide du ciel.
+      const fondNocturne15 = document.createElement("div");
+      fondNocturne15.className = "fond-nocturne-scene-15";
+      scene15.prepend(fondNocturne15);
+
+      gsap.set(fondNocturne15, {
+        position: "absolute",
+        top: 0,
+        left: 0,
+        width: "100%",
+        height: "100%",
+        background: "var(--fond-ciel-nocturne)",
+        opacity: 0,
+        zIndex: 0,
+      });
+
+      // Je sélectionne les deux versions du stade de la scène 13 (grise et couleur).
+      const stadeGris13 = scene13.querySelector(".construction_grise_stade_olympique");
+      const stadeCouleur13 = scene13.querySelector(".construction_couleur_stade_olympique");
+
+      // Je sélectionne les deux versions du stade de la scène 15 (jour et nuit).
+      const stadeNormal15 = scene15.querySelector(".actuel_stade_olympique");
+      const stadeIllumine15 = scene15.querySelector(".actuel_stade_olympique_illumine");
+
       // Valeurs de départ quand la scène est zoomée (différentes sur mobile et desktop)
       const zoomDepart = mobile ? 1.35 : 1.18;
 
@@ -186,16 +210,23 @@ export function animate(section, chapter) {
         },
       });
 
-      // SCÈNE 13 : La construction du stade. 
+      // SCÈNE 13 : La construction du stade.
 
       // Je dézoome, les nuages retournent à leur place et la forêt descend.
       tl.to(decor13, { scale: 1, duration: 3 })
         .to(el13.nuages, { x: 0, y: 0, scale: 1, duration: 3 }, "<")
         .to(el13.foret, { y: 0, duration: 3 }, "<")
 
-        // La carte de texte entre par la gauche, reste un moment, puis repart à gauche.
+        // La carte de texte entre par la gauche et reste fixe pendant le changement de couleur.
         .to(el13.carte, { x: 0, opacity: 1, duration: 1.5 })
-        .to({}, { duration: 2 })
+        .to({}, { duration: 1.5 })
+
+        // Le stade en construction passe de la version grise à la version couleur.
+        .to(stadeGris13, { opacity: 0, duration: 2 })
+        .to(stadeCouleur13, { opacity: 1, duration: 2 }, "<")
+
+        // Petite pause avant de faire sortir la carte de texte de la scène 13 vers la gauche.
+        .to({}, { duration: 1.5 })
         .to(el13.carte, { x: "-120vw", opacity: 0, duration: 1.5 })
 
         // Je rezoome, la forêt remonte et les nuages reviennent cacher le stade.
@@ -239,9 +270,20 @@ export function animate(section, chapter) {
         .to(el15.nuages, { x: 0, y: 0, scale: 1, duration: 3 }, "<")
         .to(el15.foret, { y: 0, duration: 3 }, "<")
 
-        // La carte de texte entre par la gauche et reste affichée à la fin.
+        // La carte de texte entre par la gauche et reste affichée pendant la lecture.
         .to(el15.carte, { x: 0, opacity: 1, duration: 1.5 })
-        .to({}, { duration: 2 });
+        .to({}, { duration: 2 })
+
+        // Passage à la nuit : le ciel devient nocturne et le stade illuminé remplace le stade normal.
+        .to(fondNocturne15, { opacity: 1, duration: 2 })
+        .to(stadeNormal15, { opacity: 0, duration: 2 }, "<")
+        .to(stadeIllumine15, { opacity: 1, duration: 2 }, "<")
+
+        // Petite pause pour admirer le stade illuminé.
+        .to({}, { duration: 2 })
+
+        // La carte de texte de la scène 15 repart vers la gauche avant de passer au chapitre 6.
+        .to(el15.carte, { x: "-120vw", opacity: 0, duration: 1.5 });
 
       // Je remets les scènes et les images à leur place d'origine si la taille d'écran change ou si le mouvement réduit est activé.
       return () => {
@@ -258,6 +300,7 @@ export function animate(section, chapter) {
             conteneurStade.parentNode.insertBefore(scene, conteneurStade);
           }
         });
+        fondNocturne15.remove();
         conteneurStade.remove();
       };
     }
