@@ -414,15 +414,25 @@
   }
 
   /* Tunnel du métro (format mobile) */
-  #contenu_scene_4 .tunnel_metro_construction_scene_4,
-  #contenu_scene_5 .tunnel_metro_scene_5,
-  #contenu_scene_6 .tunnel_metro_scene_6 {
-    left: 56.5%;
+  #contenu_scene_4 .tunnel_metro_construction_scene_4 {
+    left: -40.28%;
     bottom: 39.56%;
     margin-bottom: -5.5vw;
     width: 180%;
     height: auto;
-    transform: translateX(-50%);
+    transform: none;
+    object-fit: contain;
+  }
+
+  /* Tunnel du métro — Scènes 5 et 6 (format mobile) */
+  #contenu_scene_5 .tunnel_metro_scene_5,
+  #contenu_scene_6 .tunnel_metro_scene_6 {
+    left: -39.9%;
+    bottom: 39.56%;
+    margin-bottom: -7.75vw;
+    width: 193.8%;
+    height: auto;
+    transform: none;
     object-fit: contain;
   }
 
@@ -432,6 +442,7 @@
   #contenu_scene_6 .rails_metro_1_scene_6 {
     left: -26.8%;
     bottom: 39.56%;
+    margin-bottom: -1.6vw;
     width: 38.8%;
   }
 
@@ -440,6 +451,7 @@
   #contenu_scene_6 .rails_metro_2_scene_6 {
     left: 11.6%;
     bottom: 39.56%;
+    margin-bottom: -1.6vw;
     width: 38.8%;
   }
 
@@ -448,6 +460,7 @@
   #contenu_scene_6 .rails_metro_3_scene_6 {
     left: 50%;
     bottom: 39.56%;
+    margin-bottom: -1.6vw;
     width: 38.8%;
   }
 
@@ -456,6 +469,7 @@
   #contenu_scene_6 .rails_metro_4_scene_6 {
     left: 88.3%;
     bottom: 39.56%;
+    margin-bottom: -1.6vw;
     width: 38.8%;
   }
 
@@ -465,7 +479,7 @@
   #contenu_scene_4 .machine_tunnel {
     left: 50%;
     bottom: 39.56%;
-    margin-bottom: 5.13vw;
+    margin-bottom: 3.53vw;
     width: 95%;
   }
 
@@ -473,7 +487,7 @@
   #contenu_scene_4 .disque_machine {
     left: 87.53%;
     bottom: 39.56%;
-    margin-bottom: 5.21vw;
+    margin-bottom: 3.61vw;
     width: 18.68%;
   }
 
@@ -485,11 +499,11 @@
   #contenu_scene_4 .roue_machine_2_scene_4,
   #contenu_scene_4 .roue_machine_3_scene_4 {
     bottom: 39.56%;
-    margin-bottom: 8.42vw;
+    margin-bottom: 6.82vw;
     width: 4.23%;
     translate: -51% 60%;
   }
-  
+
   /* Grandes roues 10, 11, 12, 13 et 14 (milieu) de la machine à tunnel */
   #contenu_scene_4 .roue_machine_10_scene_4,
   #contenu_scene_4 .roue_machine_11_scene_4,
@@ -497,7 +511,7 @@
   #contenu_scene_4 .roue_machine_13_scene_4,
   #contenu_scene_4 .roue_machine_14_scene_4 {
     bottom: 39.56%;
-    margin-bottom: 8.42vw;
+    margin-bottom: 6.82vw;
     width: 4.23%;
     translate: -50% 55%;
   }
@@ -510,7 +524,7 @@
   #contenu_scene_4 .roue_machine_8_scene_4,
   #contenu_scene_4 .roue_machine_9_scene_4 {
     bottom: 39.56%;
-    margin-bottom: 8.27vw;
+    margin-bottom: 6.67vw;
     width: 5.07%;
     translate: -50% 50%;
   }
@@ -570,8 +584,8 @@
   /* Wagon MR-63 (format mobile) */
   #contenu_scene_5 .wagon_mr_63 {
     left: 50%;
-    bottom: 39.5%;
-    margin-bottom: 1.5vw;
+    bottom: 39.56%;
+    margin-bottom: -0.3vw;
     width: 95%;
     height: auto;
     max-height: none;
@@ -585,8 +599,8 @@
   #contenu_scene_5 .roue_wagon_mr_63_metro_2_scene_5,
   #contenu_scene_5 .roue_wagon_mr_63_metro_3_scene_5,
   #contenu_scene_5 .roue_wagon_mr_63_metro_4_scene_5 {
-    bottom: 39.7%;
-    margin-bottom: 8.8vw;
+    bottom: 39.56%;
+    margin-bottom: 7.6vw;
     width: 6.5%;
     translate: -50% 50%;
     scale: 1.4;
@@ -619,8 +633,8 @@
   /* Wagon AZUR (format mobile) */
   #contenu_scene_6 .wagon_azur {
     left: 50%;
-    bottom: 39.7%;
-    margin-bottom: 3vw;
+    bottom: 39.56%;
+    margin-bottom: 1.7vw;
     width: 95%;
     height: auto;
     max-height: none;
@@ -634,8 +648,8 @@
   #contenu_scene_6 .roue_wagon_azur_metro_2_scene_6,
   #contenu_scene_6 .roue_wagon_azur_metro_3_scene_6,
   #contenu_scene_6 .roue_wagon_azur_metro_4_scene_6 {
-    bottom: 39.8%;
-    margin-bottom: 8.8vw;
+    bottom: 39.56%;
+    margin-bottom: 7.5vw;
     width: 7%;
     translate: -50% 50%;
     scale: 1.4;
