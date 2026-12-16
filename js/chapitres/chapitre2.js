@@ -1,34 +1,34 @@
-// Fichier chapitre2.js (fichier individuel)
+// Fichier chapitre2.js (fichier individuel).
 // Chapitre 2 : Le métro de mtl.
 // Scènes : 4, 5 et 6.
-// Responsable(s) : Christian Mendoza
+// Responsable(s) : Christian Mendoza.
 
-// Appelée par main.js pendant la construction de la section.
-// Cette fonction transforme chaque texte du chapitre en paragraphe HTML.
+// Appelée par main.js pendant que je crée la section.
+// Cette fonction transforme chaque texte du chapitre 5 en paragraphe HTML.
 export function createMedia(chapter) {
   const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
   return `${paragraphs}`;
 }
 
-// Appelée par main.js, une fois tout le HTML dans la page.
-// section : l'élément <section> de ce chapitre.
+// Appelée par main.js une fois que le HTML est chargé dans la page.
+// section : l'élément <section> du chapitre 5.
 export function animate(section, chapter) {
   // Active le pluging ScrollTrigger de GSAP pour les animations liées au défilement.
   gsap.registerPlugin(ScrollTrigger);
 
-  // Permet de cibler uniquement les éléments à l'intérieur de la section du chapitre.
+  // Permet de chercher uniquement les éléments à l'intérieur de la section du chapitre 5.
   const q = gsap.utils.selector(section);
   // Permet de gérer les préférences d'accessibilité pour les animations (préférences de mouvement réduit).
   const mm = gsap.matchMedia();
 
-  // Accessibilité : si le mouvement réduit est actif, on s'assure que les cartes restent visibles (notamment sur mobile où le CSS les met à opacity: 0).
+  // Accessibilité : si l'utilisateur a activé le mouvement réduit, on ne joue pas les animations et on s'assure que les cartes de texte restent visibles (notamment sur mobile où le CSS les met à opacity: 0).
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.set(q(".carte-texte"), { opacity: 1 });
   });
 
   // Toutes les animations GSAP sont créées uniquement si le visiteur accepte le mouvement.
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // Sélectionner les scènes 4, 5 et 6 dans la section du chapitre 2.
+    // Je sélectionne les scènes 4, 5 et 6 dans la section du chapitre 2.
     const scene4 = section.querySelector("#contenu_scene_4");
     const scene5 = section.querySelector("#contenu_scene_5");
     const scene6 = section.querySelector("#contenu_scene_6");
@@ -108,7 +108,7 @@ export function animate(section, chapter) {
     // SCÈNE 4 : L'image du Tunnel, les images de rails et l'image de la machine cachés complètement à gauche.
     gsap.set([...ensembleTunnel4, ...ensembleMachine4], { x: "-160vw" });
 
-    // Rétablir les décalages CSS (translate) de la machine, du disque et des roues pour GSAP
+    // Là, je rétablis les décalages CSS (translate) de la machine, du disque et des roues pour GSAP
     gsap.set(machine4, { xPercent: -50 });
     gsap.set(disque4, { xPercent: -50, yPercent: 0 });
     gsap.set(
@@ -153,7 +153,7 @@ export function animate(section, chapter) {
       scrollTrigger: {
         trigger: conteneurHorizontal,
         start: "top top",
-        // Espace de défilement total pour scènes 4 et 5
+        // Espace de défilement total pour scènes 4 et 5.
         end: "+=1000%",
         pin: true,
         scrub: 1,
@@ -164,7 +164,7 @@ export function animate(section, chapter) {
 
     // SCÈNE 4.
 
-    // Tremblement souterrain des roches (début de la scène 4)
+    // Tremblement souterrain des roches (début de la scène 4).
     tl45
       .to(scene4, {
         backgroundPositionX: "6px",
@@ -362,7 +362,8 @@ export function animate(section, chapter) {
       .to(
         roues6,
         {
-          rotation: "-=1080", // Sens anti-horaire vers la gauche
+          // Sens anti-horaire vers la gauche
+          rotation: "-=1080",
           duration: 3,
         },
         "<"
