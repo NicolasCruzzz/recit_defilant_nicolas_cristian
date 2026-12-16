@@ -562,14 +562,9 @@
             "alt": "Le goliath de La Ronde"
           },
           {
-            "id": "disque_titan",
-            "src": "assets/images/chapitre_3/scene_9/disque_titan_scene_9.webp",
-            "alt": "Le disque du titan de La Ronde"
-          },
-          {
-            "id": "structure_titan",
-            "src": "assets/images/chapitre_3/scene_9/structure_titan_scene_9.webp",
-            "alt": "La structure du titan de La Ronde"
+            "id": "titan_scene_9",
+            "src": "assets/images/chapitre_3/scene_9/titan_scene_9.webp",
+            "alt": "Le titan de La Ronde"
           },
           {
             "id": "grand_panorama_foret_scene_9",
