@@ -115,13 +115,13 @@ export function animate(section, chapter) {
           // Tableau qui contient les tailles et positions des nuages pour mobile.
 
           // Nuage 1 (haut gauche)
-          { x: "20vw", y: "12vh", scale: 2.35 },
+          { x: "17.5vw", y: "21.8vh", scale: 2.35 },
           // Nuage 2 (bas gauche)
-          { x: "8vw", y: "11vh", scale: 2.35 },
+          { x: "4vw", y: "16.6vh", scale: 2.35 },
           // Nuage 3 (haut droit)
-          { x: "-5vw", y: "12vh", scale: 2.45 },
+          { x: "4vw", y: "23.6vh", scale: 2.45 },
           // Nuage 4 (bas droit)
-          { x: "-21vw", y: "10vh", scale: 2.35 },
+          { x: "-5.8vw", y: "20.1vh", scale: 2.35 },
         ]
         : [
           // Tableau qui contient les tailles et positions des nuages pour desktop.
