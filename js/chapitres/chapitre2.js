@@ -4,19 +4,19 @@
 // Responsable(s) : Christian Mendoza.
 
 // Appelée par main.js pendant que je crée la section.
-// Cette fonction transforme chaque texte du chapitre 5 en paragraphe HTML.
+// Cette fonction transforme chaque texte du chapitre 2 en paragraphe HTML.
 export function createMedia(chapter) {
   const paragraphs = chapter.texte.map((p) => `<p>${p}</p>`).join("");
   return `${paragraphs}`;
 }
 
 // Appelée par main.js une fois que le HTML est chargé dans la page.
-// section : l'élément <section> du chapitre 5.
+// section : l'élément <section> du chapitre 2.
 export function animate(section, chapter) {
-  // Active le pluging ScrollTrigger de GSAP pour les animations liées au défilement.
+  // Active le plugin ScrollTrigger de GSAP pour les animations liées au défilement.
   gsap.registerPlugin(ScrollTrigger);
 
-  // Permet de chercher uniquement les éléments à l'intérieur de la section du chapitre 5.
+  // Permet de chercher uniquement les éléments à l'intérieur de la section du chapitre 2.
   const q = gsap.utils.selector(section);
   // Permet de gérer les préférences d'accessibilité pour les animations (préférences de mouvement réduit).
   const mm = gsap.matchMedia();
@@ -47,7 +47,7 @@ export function animate(section, chapter) {
     const pisteHorizontale = document.createElement("div");
     pisteHorizontale.className = "piste-horizontale-ch2";
 
-    // j'insère le conteneur avant la scène 4, puis je glisse les scènes 4 et 5 à l'intérieur du conteneur horizontal.
+    // J'insère le conteneur avant la scène 4, puis je glisse les scènes 4 et 5 à l'intérieur du conteneur horizontal.
     scene4.parentNode.insertBefore(conteneurHorizontal, scene4);
     conteneurHorizontal.appendChild(pisteHorizontale);
     pisteHorizontale.appendChild(scene4);
@@ -87,7 +87,7 @@ export function animate(section, chapter) {
     const roues4 = scene4.querySelectorAll('[class*="roue_machine_"]');
     const carte4 = scene4.querySelector(".carte-texte");
 
-    // Je crée des tableaux pour déplacer plsuieurs éléments pour chaque scène en même temps.
+    // Je crée des tableaux pour déplacer plusieurs éléments pour chaque scène en même temps.
     const ensembleTunnel4 = [tunnel4, ...rails4];
     const ensembleMachine4 = [machine4, disque4, ...roues4];
 
@@ -105,7 +105,7 @@ export function animate(section, chapter) {
 
     // ÉTATS INITIAUX (AVANT LE DÉFILEMENT/SCROLL).
 
-    // SCÈNE 4 : L'image du Tunnel, les images de rails et l'image de la machine cachés complètement à gauche.
+    // SCÈNE 4 : L'image du Tunnel, les images de rails et l'image de la machine cachées complètement à gauche.
     gsap.set([...ensembleTunnel4, ...ensembleMachine4], { x: "-160vw" });
 
     // Là, je rétablis les décalages CSS (translate) de la machine, du disque et des roues pour GSAP
@@ -153,7 +153,7 @@ export function animate(section, chapter) {
       scrollTrigger: {
         trigger: conteneurHorizontal,
         start: "top top",
-        // Espace de défilement total pour scènes 4 et 5.
+        // Espace de défilement total pour les scènes 4 et 5.
         end: "+=1000%",
         pin: true,
         scrub: 1,
@@ -205,7 +205,7 @@ export function animate(section, chapter) {
         "<"
       )
 
-      // Je fais une legère pulsation (scale) du disque ovale de la machine à creuser pendant l'avancée dans le tunnel.
+      // Je fais une légère pulsation (scale) du disque ovale de la machine à creuser pendant l'avancée dans le tunnel.
       .to(
         disque4,
         {
