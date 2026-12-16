@@ -86,6 +86,21 @@
   z-index: 2;
 }
 
+/* Scène 13 | Le stade olympique en construction (format desktop) */
+#contenu_scene_13 .construction_couleur_stade_olympique {
+  bottom: 30.6%;
+  left: 50%;
+  width: 60%;
+  height: auto;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Stade en construction version couleur caché au départ avec opacity: 0 pour l'animation GSAP */
+#contenu_scene_13 .construction_couleur_stade_olympique {
+  opacity: 0;
+}
+
 /* Scène 14 | Le stade olympique inauguré (format desktop) */
 #contenu_scene_14 .inauguration_stade_olympique {
   bottom: 30.6%;
@@ -106,16 +121,6 @@
   z-index: 2;
 }
 
-/* Scène 13 | Le stade olympique en construction (format desktop) */
-#contenu_scene_13 .construction_couleur_stade_olympique {
-  bottom: 30.6%;
-  left: 50%;
-  width: 60%;
-  height: auto;
-  transform: translateX(-50%);
-  z-index: 2;
-}
-
 /* Scène 15 | L'actuel stade olympique illuminé (format desktop) */
 #contenu_scene_15 .actuel_stade_olympique_illumine {
   bottom: 30.6%;
@@ -126,10 +131,9 @@
   z-index: 2;
 }
 
-/* Version couleur et version illuminée masquées par défaut */
-#contenu_scene_13 .construction_couleur_stade_olympique,
+/* Actuel stade version illuminé caché au départ avec opacity: 0 pour l'animation GSAP */
 #contenu_scene_15 .actuel_stade_olympique_illumine {
-  display: none;
+  opacity: 0;
 }
 
 /* GRAND PANORAMA DE LA FORÊT DES SCÈNES 13, 14 ET 15 (FORMAT DESKTOP) */
@@ -243,8 +247,9 @@
 
   /* BÂTIMENTS DES SCÈNES 13, 14 ET 15 (FORMAT MOBILE) */
 
-  /* Scène 13 | Le stade olympique en construction grise (format mobile) */
-  #contenu_scene_13 .construction_grise_stade_olympique {
+  /* Scène 13 | Le stade olympique en construction grise et sa version couleur (format mobile) */
+  #contenu_scene_13 .construction_grise_stade_olympique,
+  #contenu_scene_13 .construction_couleur_stade_olympique {
     bottom: 26.5%;
     left: 50%;
     width: auto;
@@ -263,8 +268,9 @@
     transform: translateX(-50%);
   }
 
-  /* Scène 15 | L'actuel stade olympique (format mobile) */
-  #contenu_scene_15 .actuel_stade_olympique {
+  /* Scène 15 | L'actuel stade olympique et sa version illuminée (format mobile) */
+  #contenu_scene_15 .actuel_stade_olympique,
+  #contenu_scene_15 .actuel_stade_olympique_illumine {
     bottom: 26.5%;
     left: 50%;
     width: auto;
