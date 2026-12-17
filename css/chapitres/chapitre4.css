@@ -114,6 +114,7 @@
   height: auto;
   transform: translateX(-50%);
   z-index: 2;
+  opacity: 0;
 }
 
 /* GRAND PANORAMA DE LA FORÊT D'AUTOMNE DES SCÈNES 10, 11 ET 12 (FORMAT DESKTOP) */
