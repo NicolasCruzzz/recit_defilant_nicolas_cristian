@@ -71,3 +71,27 @@
 | `Inauguré en 1992, le 1000 de La Gauchetière s'impose vite au cœur du quartier des affaires. Le public y découvre son architecture moderne, sa célèbre patinoire intérieure et le plus haut sommet du ciel de Montréal.` | 6 | 17 | ChatGpt | N/A | N/A | Nicolas | Oui, pour de mots simples. |
 | `Aujourd'hui, le 1000 de La Gauchetière domine toujours le centre-ville de Montréal. Ce gratte-ciel célèbre reste un carrefour essentiel pour les affaires et les transports, offrant une silhouette unique dans le paysage.` | 6 | 18 | ChatGpt | N/A | N/A | Nicolas | Oui, pour de mots simples. |
 
+## Où trouver quoi
+| Élément | Chapitre | Fichier et ligne | Qui |
+|---|---|---|---|
+| La dataviz et l'appel à l'API | Chapitre 4 | chapitre4.js - ligne 6 à 61 | Nicolas |
+| L'extension GSAP | Chapitre 5 | chapitre5.js - ligne 15 à 315  | Cristian |
+| Le moment surprenant | Chapitre 2 | chapitre2.js - ligne 15 à 403 | Cristian |
+| Le navigateur de chapitres (Vue) | Dans tous les chapitres | navigation.js - ligne 5 à 50 | Cristian |
+| La barre de progression (Vue) | Dans tous les chapitres | progression.js - ligne 5 à 32 | Nicolas |
+| Le panneau de l'équipe (Vue, équipe de 3) | --- | --- | --- |
+| Le média animable de chacun | Chapitre 2 (SVG préparé pour GSAP) | chapitre2.js - ligne ligne 15 à 403 | Cristian |
+| Le média animable de chacun | Chapitre 3 (SVG préparé pour GSAP) | chapitre3.js - ligne 7 à 200 | Nicolas |
+
+Le mouvement réduit 
+
+(Activez le mouvement réduit dans votre navigateur :
+
+Chrome :
+outils de développement (F12), cliquez dans leur panneau, puis Ctrl+Shift+P, tapez « reduced motion », choisissez prefers-reduced-motion: reduce. Gardez les outils ouverts pendant tout le test.
+ou
+Sinon : [ ⋮ ] > More tools > Rendering > Emulate CSS media feature prefers-reduced-motion.
+Firefox : à l'adresse about:config, réglez ui.prefersReducedMotion à 1.
+Vérifiez que c'est actif : dans la console, matchMedia('(prefers-reduced-motion: reduce)').matches doit répondre true.
+
+Rechargez, puis parcourez tout votre récit, du début à la fin.)
