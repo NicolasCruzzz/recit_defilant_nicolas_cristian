@@ -90,20 +90,21 @@ export function animate(section, chapter) {
     //  SCÈNE 16 : Skyline + Chantier à Inauguration
     tl.fromTo(
       skyline16,
-      { xPercent: -50, scale: 1.35, transformOrigin: '50% 80%' },
-      { xPercent: -50, scale: 1, duration: 2 },
+      { x: 0, xPercent: -50, scale: 1.35, transformOrigin: '50% 80%' },
+      { x: 0, xPercent: -50, scale: 1, duration: 2 },
       0,
     )
       .fromTo(
         chantier16,
         {
+          x: 0,
           xPercent: -50,
           yPercent: 15,
           scale: 0.85,
           opacity: 0,
           transformOrigin: 'center bottom',
         },
-        { xPercent: -50, yPercent: 0, scale: 1, opacity: 1, duration: 2 },
+        { x: 0, xPercent: -50, yPercent: 0, scale: 1, opacity: 1, duration: 2 },
         0,
       )
       // Pause de 2 écrans sur le chantier
