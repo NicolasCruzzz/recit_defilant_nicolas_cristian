@@ -236,6 +236,7 @@ export function animate(section, chapter) {
           end: '+=1300%',
           pin: true,
           scrub: 1,
+          refreshPriority: 3,
         },
       });
 

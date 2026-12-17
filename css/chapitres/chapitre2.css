@@ -30,25 +30,25 @@
 /* Ensemble de roches des scènes 4 */
 #contenu_scene_4 {
   background-image:
-    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-    url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp");
+    url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+    url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+    url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp');
 }
 
 /* Ensemble de roches des scènes 5 */
 #contenu_scene_5 {
   background-image:
-    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-    url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp");
+    url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+    url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+    url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp');
 }
 
 /* Ensemble de roches des scènes 6 */
 #contenu_scene_6 {
   background-image:
-    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-    url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp");
+    url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+    url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+    url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp');
 }
 
 /* TUNNEL DU MÉTRO DES SCÈNES 4, 5 ET 6 (FORMAT DESKTOP) */
@@ -376,41 +376,41 @@
 
   #contenu_scene_4 {
     background-image:
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp"),
-      url("../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp");
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp'),
+      url('../../assets/images/chapitre_2/scene_4/ensemble_roches_scene_4.webp');
   }
 
   #contenu_scene_5 {
     background-image:
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp"),
-      url("../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp");
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp'),
+      url('../../assets/images/chapitre_2/scene_5/ensemble_roches_scene_5.webp');
   }
 
   #contenu_scene_6 {
     background-image:
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp"),
-      url("../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp");
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp'),
+      url('../../assets/images/chapitre_2/scene_6/ensemble_roches_scene_6.webp');
   }
 
   /* Tunnel du métro (format mobile) */

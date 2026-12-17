@@ -638,7 +638,7 @@
 
     /* SCÈNE 3 : fond nocturne superposé derrière le décor (apparaît en fondu). */
     #recit #contenu_scene_3::before {
-      content: "";
+      content: '';
       grid-area: 1 / 1;
       position: sticky;
       top: 0;
