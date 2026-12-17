@@ -30,7 +30,7 @@
   left: 5%;
   top: 9%;
   width: 18%;
-  z-index: 0;
+  z-index: 6;
 }
 
 /* Nuage 2 — en bas à gauche. */
@@ -40,7 +40,7 @@
   left: 16%;
   top: 30%;
   width: 19%;
-  z-index: 0;
+  z-index: 6;
 }
 
 /* Nuage 3 — en haut à droite. */
@@ -50,7 +50,7 @@
   left: 62%;
   top: 7%;
   width: 18%;
-  z-index: 0;
+  z-index: 6;
 }
 
 /* Nuage 4 — en bas, à droite. */
@@ -60,41 +60,38 @@
   right: 8%;
   top: 29%;
   width: 13%;
-  z-index: 0;
+  z-index: 6;
 }
 
 /* SOL DE LA RONDE DES SCÈNES 7, 8 ET 9 */
 
 /* Scène 7 | Le sol de l'ouverture */
 #contenu_scene_7 .sol_la_ronde_ouverture {
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 16%;
-  object-fit: fill;
+  top: 69.4%;
+  left: 50%;
+  width: 102%;
+  height: auto;
+  transform: translate(-50%, -24.4%);
   z-index: 1;
 }
 
 /* Scène 8 | Le sol de l'expansion, plus haut que dans les autres scènes */
 #contenu_scene_8 .sol_la_ronde_expansion {
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 29%;
-  object-fit: fill;
+  top: 69.4%;
+  left: 50%;
+  width: 102%;
+  height: auto;
+  transform: translate(-50%, -24.4%);
   z-index: 1;
 }
 
 /* Scène 9 | Le sol actuel */
 #contenu_scene_9 .sol_la_ronde_actuelle {
-  position: absolute;
-  left: -5%;
-  right: auto;
-  bottom: 0;
-  width: 110vw !important;
-  max-width: none !important;
-  height: 10%;
-  object-fit: cover;
+  top: 69.4%;
+  left: 50%;
+  width: 102%;
+  height: auto;
+  transform: translate(-50%, -24.4%);
   z-index: 1;
 }
 
@@ -103,7 +100,7 @@
 /* Scène 7 | La grande tour, à droite de la grande roue */
 #contenu_scene_7 .grande_tour {
   left: 63%;
-  bottom: 33%;
+  bottom: 40%;
   height: 47%;
   transform: translateX(-50%);
   z-index: 2;
@@ -112,7 +109,7 @@
 /* Scène 8 | La grande tour est plus petite et plus loin */
 #contenu_scene_8 .grande_tour {
   left: 47%;
-  bottom: 27%;
+  bottom: 20%;
   height: 35%;
   transform: translateX(-50%);
   z-index: 2;
@@ -122,11 +119,11 @@
 
 /* Scène 7 | La grande roue complète */
 #contenu_scene_7 .grande_roue_complete {
-  left: 38.5%;
-  bottom: 14%;
-  height: 63%;
-  transform: translateX(-50%);
-  z-index: 3;
+  left: 45%;
+  bottom: 25%;
+  height: 50%;
+  transform: translateX(-40%);
+  z-index: 2;
 }
 
 /* Scène 8 | La grande roue complète est plus petite */
@@ -150,12 +147,12 @@
 
 /* SCÈNE 7 | LE PETIT PANORAMA DE LA FORÊT */
 #contenu_scene_7 .petit_panorama_foret_scene_7 {
-  left: 0;
-  bottom: 10%;
-  width: 100%;
-  height: 30%;
-  object-fit: fill;
-  z-index: 1;
+  top: 61%;
+  left: 50%;
+  width: 120%;
+  height: auto;
+  transform: translateX(-50%);
+  z-index: 4;
 }
 
 /* SCÈNE 7 | LES RAILS ET LES WAGONS DU TRAIN */
@@ -165,7 +162,7 @@
   width: 100%;
   height: 59%;
   object-fit: fill;
-  z-index: 4;
+  z-index: 3;
 }
 
 #contenu_scene_7 .wagons_train {
@@ -173,7 +170,7 @@
   bottom: 20%;
   height: 42.5%;
   transform: translateX(-50%);
-  z-index: 5;
+  z-index: 4;
 }
 
 /* SCÈNE 8 | LA MONTAGNE RUSSE */
@@ -206,33 +203,32 @@
 
 /* SCÈNE 9 | LE GOLIATH */
 #contenu_scene_9 .goliath {
-  left: 0;
+  left: -5%;
   bottom: 0;
-  width: 100%;
-  height: auto;
-  z-index: 2;
+  width: 110%;
+  height: 50%;
+  z-index: 3;
 }
 
 /* SCÈNE 9 | LE TITAN */
 #contenu_scene_9 .titan_scene_9 {
-  left: 41%;
-  bottom: 0;
-  height: 70%;
+  left: 40%;
+  bottom: 20%;
+  height: 60%;
   width: auto;
-  transform: translateX(-50%);
-  z-index: 3;
+  transform: translateX(-30%);
+  z-index: 2;
 }
 
 /* SCÈNES 7, 8 ET 9 | LE GRAND PANORAMA DE LA FORÊT */
 #contenu_scene_7 .grand_panorama_foret_scene_7,
 #contenu_scene_8 .grand_panorama_foret_scene_8,
 #contenu_scene_9 .grand_panorama_foret_scene_9 {
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 30%;
-  object-fit: cover;
-  object-position: center top;
+  top: 61%;
+  left: 50%;
+  width: 120%;
+  height: auto;
+  transform: translateX(-50%);
   z-index: 4;
 }
 
