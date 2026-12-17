@@ -929,6 +929,11 @@
             "alt": "Le chantier de l'édifice le 1000 de la Gauchetière"
           },
           {
+            "id": "inauguration_le_1000_de_la_gauchetiere",
+            "src": "assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
+            "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
+          },
+          {
             "id": "sol_le_1000_construction",
             "src": "assets/images/chapitre_6/scene_16/sol_le_1000_construction.webp",
             "alt": "Le sol de l'édifice le 1000 de la Gauchetière en construction"
@@ -972,6 +977,11 @@
             "id": "inauguration_le_1000_de_la_gauchetiere",
             "src": "assets/images/chapitre_6/scene_17/inauguration_le_1000_de_la_gauchetiere_scene_17.webp",
             "alt": "L'inauguration de l'édifice le 1000 de la Gauchetière"
+          },
+          {
+            "id": "actuel_le_1000_de_la_gauchetiere",
+            "src": "assets/images/chapitre_6/scene_18/actuel_le_1000_de_la_gauchetiere_scene_18.webp",
+            "alt": "L'actuel édifice le 1000 de la Gauchetière"
           },
           {
             "id": "sol_le_1000_inauguration",
