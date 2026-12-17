@@ -157,6 +157,51 @@
   left: 4%;
 }
 
+/* ANIMATION CSS AU DÉFILEMENT : PARALLAXE DES NUAGES (CHAPITRE 6) */
+@keyframes glisser-nuages-droite {
+  from {
+    transform: translateX(-6vw);
+  }
+  to {
+    transform: translateX(6vw);
+  }
+}
+
+@keyframes glisser-nuages-gauche {
+  from {
+    transform: translateX(6vw);
+  }
+  to {
+    transform: translateX(-6vw);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    /* Nuages 1 et 3 : glissent lentement vers la droite au défilement */
+    #contenu_scene_16 .nuage_1_scene_16,
+    #contenu_scene_17 .nuage_1_scene_17,
+    #contenu_scene_18 .nuage_1_scene_18,
+    #contenu_scene_16 .nuage_3_scene_16,
+    #contenu_scene_17 .nuage_3_scene_17,
+    #contenu_scene_18 .nuage_3_scene_18 {
+      animation: glisser-nuages-droite linear both;
+      animation-timeline: scroll(root);
+    }
+
+    /* Nuages 2 et 4 : glissent lentement vers la gauche au défilement */
+    #contenu_scene_16 .nuage_2_scene_16,
+    #contenu_scene_17 .nuage_2_scene_17,
+    #contenu_scene_18 .nuage_2_scene_18,
+    #contenu_scene_16 .nuage_4_scene_16,
+    #contenu_scene_17 .nuage_4_scene_17,
+    #contenu_scene_18 .nuage_4_scene_18 {
+      animation: glisser-nuages-gauche linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
 /* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
 @media (max-width: 834px) {
 }
