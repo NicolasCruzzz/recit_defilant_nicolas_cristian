@@ -1,6 +1,7 @@
-// Fichier chapitre3.js (fichier individuel):
-// Chapitre 3 : La Ronde (Six Flags)
-// Responsable(s) : Nicolas Cruz
+// Fichier chapitre3.js (fichier individuel).
+// Chapitre 3 : La Ronde (Six Flags).
+// Scènes : 7, 8 et 9.
+// Responsable(s) : Nicolas Cruz.
 
 // SVG inline avec 3 groupes nommés (id) pour que GSAP puisse les animer séparément.
 const FEUX_ARTIFICE_SVG = `
@@ -51,37 +52,120 @@ export function createMedia(chapter) {
 
 // Appelée par main.js, une fois tout le HTML dans la page.
 export function animate(section, chapter) {
+  gsap.registerPlugin(ScrollTrigger);
+
   const q = gsap.utils.selector(section);
-
-  // 1. ANIMATION SIGNATURE : Fondu + glissement des 3 époques avec IntersectionObserver
-  const scenes = section.querySelectorAll('.scene');
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('est-visible');
-          observer.unobserve(entry.target); // Ne joue qu'une seule fois
-        }
-      });
-    },
-    { threshold: 0.25 }, // Déclenche quand 25 % de la scène est visible
-  );
-
-  scenes.forEach((scene) => observer.observe(scene));
-
-  // 2. MÉDIA ANIMABLE : Injecter le SVG de feux d'artifice dans la scène 9
-  const scene9 = section.querySelector('#contenu_scene_9');
-  if (!scene9) return;
-
-  scene9.insertAdjacentHTML('beforeend', FEUX_ARTIFICE_SVG);
-
-  // Animer les 3 groupes du SVG séparément avec GSAP (uniquement transform et opacity)
   const mm = gsap.matchMedia();
 
-  mm.add('(prefers-reduced-motion: no-preference)', () => {
-    const feux = ['#feu-gauche', '#feu-centre', '#feu-droite'];
+  // Injecter le SVG de feux d'artifice dans la scène 9 une seule fois
+  const scene9Initiale = section.querySelector('#contenu_scene_9');
+  if (scene9Initiale && !scene9Initiale.querySelector('.feux-artifice')) {
+    scene9Initiale.insertAdjacentHTML('beforeend', FEUX_ARTIFICE_SVG);
+  }
 
+  // Accessibilité : si le mouvement réduit est activé, on garde les cartes visibles sans animer.
+  mm.add('(prefers-reduced-motion: reduce)', () => {
+    gsap.set(q('.carte-texte'), { opacity: 1 });
+  });
+
+  mm.add('(prefers-reduced-motion: no-preference)', () => {
+    const scene7 = section.querySelector('#contenu_scene_7');
+    const scene8 = section.querySelector('#contenu_scene_8');
+    const scene9 = section.querySelector('#contenu_scene_9');
+
+    if (!scene7 || !scene8 || !scene9) return;
+
+    const scenes = [scene7, scene8, scene9];
+
+    // Conteneur qui superpose les 3 scènes (même principe que le chapitre 5)
+    const conteneurLaRonde = document.createElement('div');
+    conteneurLaRonde.className = 'conteneur-laronde-ch3';
+
+    scene7.parentNode.insertBefore(conteneurLaRonde, scene7);
+    scenes.forEach((scene) => conteneurLaRonde.appendChild(scene));
+
+    gsap.set(conteneurLaRonde, {
+      width: '100%',
+      height: '100vh',
+      overflow: 'hidden',
+      position: 'relative',
+    });
+
+    gsap.set(scenes, {
+      position: 'absolute',
+      top: 0,
+      left: 0,
+      width: '100%',
+      height: '100%',
+      overflow: 'hidden',
+    });
+
+    // Au départ : seule la scène 7 est visible, les scènes 8 et 9 sont cachées
+    gsap.set(scene7, { zIndex: 1, opacity: 1 });
+    gsap.set(scene8, { zIndex: 2, opacity: 0 });
+    gsap.set(scene9, { zIndex: 3, opacity: 0 });
+
+    // Sélection du train (scène 7) et du bateau pirate (scène 8)
+    const train7 = scene7.querySelector('.wagons_train');
+    const bateau8 = scene8.querySelector('.bateau_pirate');
+
+    // Aligne exactement le pivot du bateau (50% 7%) sur le sommet de sa structure (left: 81.5%)
+    if (bateau8) {
+      gsap.set(bateau8, {
+        xPercent: -50,
+        yPercent: 0,
+        scale: 0.85,
+        rotation: 65,
+        transformOrigin: '50% 7%',
+      });
+    }
+
+    // Timeline principale épinglée pour enchaîner les 3 scènes en fondu d'opacité
+    const tl = gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: {
+        trigger: conteneurLaRonde,
+        start: 'top top',
+        end: '+=1100%', // 11 écrans de scroll au total
+        pin: true,
+        scrub: 1,
+      },
+    });
+
+    // --- SCÈNE 7 : Le train traverse les rails puis fondu vers la scène 8 ---
+    if (train7) {
+      tl.fromTo(
+        train7,
+        { xPercent: -50, x: '-110vw' },
+        { xPercent: -50, x: '110vw', duration: 3 },
+      );
+    } else {
+      tl.to({}, { duration: 2 });
+    }
+
+    tl.to(scene7, { opacity: 0, duration: 1.5 }).to(
+      scene8,
+      { opacity: 1, duration: 1.5 },
+      '<',
+    );
+
+    // --- SCÈNE 8 : Balancement du bateau pirate au scroll puis fondu vers la scène 9 ---
+    if (bateau8) {
+      tl.to(bateau8, { rotation: -65, duration: 1.2, ease: 'sine.inOut' })
+        .to(bateau8, { rotation: 65, duration: 1.2, ease: 'sine.inOut' })
+        .to(bateau8, { rotation: -65, duration: 1.2, ease: 'sine.inOut' });
+    } else {
+      tl.to({}, { duration: 2 });
+    }
+
+    tl.to(scene8, { opacity: 0, duration: 1.5 })
+      .to(scene9, { opacity: 1, duration: 1.5 }, '<')
+
+      // --- SCÈNE 9 : Pause finale ---
+      .to({}, { duration: 2 });
+
+    // Animation des feux d'artifice dans la scène 9
+    const feux = ['#feu-gauche', '#feu-centre', '#feu-droite'];
     feux.forEach((idFeu, index) => {
       gsap.fromTo(
         q(idFeu),
@@ -94,12 +178,22 @@ export function animate(section, chapter) {
           scale: 1.15,
           opacity: 1,
           duration: 1.4,
-          delay: index * 0.5, // Décalage entre chaque explosion
+          delay: index * 0.5,
           ease: 'power2.out',
           repeat: -1,
           repeatDelay: 0.8,
         },
       );
     });
+
+    // Nettoyage propre si la taille d'écran change ou si prefers-reduced-motion est activé
+    return () => {
+      scenes.forEach((scene) => {
+        if (conteneurLaRonde.parentNode) {
+          conteneurLaRonde.parentNode.insertBefore(scene, conteneurLaRonde);
+        }
+      });
+      conteneurLaRonde.remove();
+    };
   });
 }
