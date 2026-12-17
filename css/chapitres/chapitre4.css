@@ -192,25 +192,6 @@
   opacity: 0.7;
 }
 
-/* ANIMATION CSS AU DÉFILEMENT : PARALLAXE DES NUAGES (CHAPITRE 4) */
-@keyframes glisser-nuages-ch4-droite {
-  from {
-    translate: -6vw 0;
-  }
-  to {
-    translate: 6vw 0;
-  }
-}
-
-@keyframes glisser-nuages-ch4-gauche {
-  from {
-    translate: 6vw 0;
-  }
-  to {
-    translate: -6vw 0;
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: scroll()) {
     /* Nuages 1 et 3 : glissent lentement vers la droite au défilement */
