@@ -80,8 +80,44 @@
 
 4. **_Quelle est ma prochaine étape concrète?_**
 
-   Finir le placement des images et de faire un animation par scène.s
+   Finir le placement des images et de faire un animation par scène.
 
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
    Non, mon coéquipier Cristian est responsable des médias générés par ChatGPT.
+
+## **_5 questions du premier bloc du projet 4/4_**
+
+1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
+
+   J'ai rien avancer. J'ai pris beaucoup de retard.
+
+2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
+
+   Aucune je n'ai pas avancer.
+
+3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
+
+   Rien.
+
+4. **_Quelle est ma prochaine étape concrète?_**
+
+   Finir le placement des images et de faire un animation par scène.
+
+5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
+
+   Non, mon coéquipier Cristian est responsable des médias générés par ChatGPT.
+
+## Bilan final
+
+1. **_Mon plus grand défi dans ce projet, et comment je l'ai surmonté._**
+   Comprendre la structure des animations GSAP rapidement et de les appliquer.
+
+2. **_Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi._**
+   La bon travail en équipe. La communication en équipe. Elle m'a permis de m'assurer que l'esthétique est cohérente avec celle de mon coéquipier Cristian.
+
+3. **_Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement._**
+   Ce qui a bien marché est la cohérence. Ce qui a moins bien marché est le temps de trop qu'on a pris pour concevoir le projet.
+
+4. **_Ce que j'ai appris dans ce projet et que je vais réutiliser._**
+   J'ai appris à bien séparer et organiser des blocs de textes. Les bouts de codes d'animations GSAP me serviront à faire d'autres projets animés.
