@@ -83,6 +83,7 @@ export function animate(section, chapter) {
         pin: true,
         anticipatePin: 1, // Empêche le flash/saut au moment où la scène s'épingle
         scrub: 1,
+        refreshPriority: 1,
       },
     });
 

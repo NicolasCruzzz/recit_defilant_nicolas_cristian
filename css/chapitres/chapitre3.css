@@ -255,10 +255,9 @@
 
 /* CHAPITRE #3 (POSITIONNEMENT DES ÉLÉMENTS) | LA RONDE */
 /* SCENE 7, SCÈNE 8 ET SCÈNE 9 */
-/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
-
-@media (max-width: 440px) {
-  /* Les trois cartes sont centrées en haut de leur scène. */
+/* FORMAT MOBILE | RESPONSIVE (JUSQU'À 768px / IPHONE 16 PRO MAX 440 x 956) */
+@media (max-width: 768px) {
+  /* Les trois cartes sont centrées en haut de leur scène */
   #contenu_scene_7 .carte-texte,
   #contenu_scene_8 .carte-texte,
   #contenu_scene_9 .carte-texte {
@@ -267,22 +266,176 @@
     left: 6%;
     right: auto;
     width: 88%;
-    padding: 20px;
+    padding: 16px 18px;
   }
 
-  /* Je réduis la taille du titre de la carte de texte. */
   #la_ronde_chapitre_3 .carte-texte h3 {
     font-size: 18px;
   }
 
-  /* Je réduis la taille du sous-titre de la carte de texte. */
   #la_ronde_chapitre_3 .carte-texte h4 {
     font-size: 16px;
   }
 
-  /* Je réduis la taille du texte description de la carte de texte. */
   #la_ronde_chapitre_3 .carte-texte p {
     font-size: 14px;
-    line-height: 1.5;
+    line-height: 1.45;
+  }
+
+  /* Nuages abaissés sous la carte de texte */
+  #contenu_scene_7 .nuage_1_scene_7,
+  #contenu_scene_8 .nuage_1_scene_8,
+  #contenu_scene_9 .nuage_1_scene_9 {
+    top: 28%;
+    left: 6%;
+    width: 26%;
+  }
+
+  #contenu_scene_7 .nuage_2_scene_7,
+  #contenu_scene_8 .nuage_2_scene_8,
+  #contenu_scene_9 .nuage_2_scene_9 {
+    top: 38%;
+    left: 18%;
+    width: 26%;
+  }
+
+  #contenu_scene_7 .nuage_3_scene_7,
+  #contenu_scene_8 .nuage_3_scene_8,
+  #contenu_scene_9 .nuage_3_scene_9 {
+    top: 27%;
+    left: 58%;
+    width: 26%;
+  }
+
+  #contenu_scene_7 .nuage_4_scene_7,
+  #contenu_scene_8 .nuage_4_scene_8,
+  #contenu_scene_9 .nuage_4_scene_9 {
+    top: 37%;
+    right: 6%;
+    width: 20%;
+  }
+
+  /* Sol : ancré en bas pour éliminer la bande vide sous la scène */
+  #contenu_scene_7 .sol_la_ronde_ouverture,
+  #contenu_scene_8 .sol_la_ronde_expansion,
+  #contenu_scene_9 .sol_la_ronde_actuelle {
+    top: auto;
+    bottom: -4%;
+    left: 50%;
+    width: auto;
+    min-width: 105%;
+    height: 46%;
+    object-fit: cover;
+    transform: translateX(-50%);
+  }
+
+  /* SCÈNE 7 : Grande roue, tour, rails, train et forêt */
+  #contenu_scene_7 .grande_roue_complete {
+    left: 42%;
+    bottom: 26%;
+    height: 31%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_7 .grande_tour {
+    left: 80%;
+    bottom: 26%;
+    height: 40%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_7 .rails_train {
+    left: -2%;
+    bottom: 8%;
+    width: 105%;
+    height: 34%;
+  }
+
+  #contenu_scene_7 .wagons_train {
+    left: 50%;
+    bottom: 21%;
+    height: 22%;
+  }
+
+  #contenu_scene_7 .petit_panorama_foret_scene_7 {
+    top: auto;
+    bottom: -2%;
+    left: 50%;
+    width: auto;
+    height: 28%;
+    transform: translateX(-50%);
+  }
+
+  /* SCÈNE 8 : Manèges redimensionnés pour éviter les chevauchements */
+  #contenu_scene_8 .grande_roue_complete {
+    left: 24%;
+    bottom: 24%;
+    height: 24%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_8 .grande_tour {
+    left: 65%;
+    bottom: 25%;
+    height: 30%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_8 .montagne_russe {
+    left: -4%;
+    bottom: 2%;
+    height: 24%;
+  }
+
+  #contenu_scene_8 .structure_bateau_pirate,
+  #contenu_scene_8 .bateau_pirate {
+    left: 72%;
+    bottom: 14%;
+    height: 28%;
+  }
+
+  /* SCÈNE 9 : Goliath, Titan et forêt */
+  #contenu_scene_9 .titan_scene_9 {
+    left: 54%;
+    bottom: 24%;
+    height: 38%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_9 .goliath {
+    left: 50%;
+    bottom: 8%;
+    width: auto;
+    min-width: 115%;
+    height: 34%;
+    transform: translateX(-50%);
+  }
+
+  #contenu_scene_9 .grand_panorama_foret_scene_9 {
+    top: auto;
+    bottom: -2%;
+    left: 50%;
+    width: auto;
+    height: 28%;
+    transform: translateX(-50%);
+  }
+
+  /* FEUX D'ARTIFICE SVG — SCÈNE 9 (FORMAT MOBILE / IPHONE 16 PRO MAX 440 x 956) */
+  #contenu_scene_9 .feux-artifice {
+    position: absolute;
+    top: 22%;
+    left: 50%;
+    width: 120%;
+    max-width: none;
+    height: auto;
+    transform: translateX(-50%);
+    z-index: 5;
+    pointer-events: none;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.85));
+  }
+
+  /* Traits plus épais pour qu'ils ressortent mieux sur petit écran */
+  #contenu_scene_9 .feux-artifice line {
+    stroke-width: 5.5;
   }
 }

@@ -129,6 +129,7 @@ export function animate(section, chapter) {
         end: '+=1100%', // 11 écrans de scroll au total
         pin: true,
         scrub: 1,
+        refreshPriority: 4,
       },
     });
 
