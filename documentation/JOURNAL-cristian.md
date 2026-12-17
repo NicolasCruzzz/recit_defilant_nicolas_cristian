@@ -119,3 +119,43 @@ Continuer à coder chacun de mes chapitres, finir les placements et tailles de m
 5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
 
 L'IA je l'ai utilisé pour continuer à faire d'autres modifications dans certaines images. 
+
+
+## **_5 questions du premier bloc du projet 4/4_**
+
+1. **_Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)_**
+
+
+
+2. **_Quelle a été ma principale difficulté et comment je l'ai surmontée?_**
+
+
+
+3. **_Qu'est-ce que j'ai appris que je ne savais pas avant?_**
+
+
+
+4. **_Quelle est ma prochaine étape concrète?_**
+
+
+
+5. **_Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?_**
+
+
+## Bilan final
+
+1. **_Mon plus grand défi dans ce projet, et comment je l'ai surmonté._**
+
+C'était la réalisation des animations des scènes 4, 5 et 6 du chapitre 2 (Le métro de Mtl) avec GSAP. Au départ, je ne savais pas vraiment comment structurer ce type d'animation au défilement. Je l'ai surmonté en découpant chaque scène étape par étape. J'ai appris à utiliser **ScrollTrigger** et les timelines GSAP, notamment pour la transition horizontale entre les scènes 4 et 5, puis j'ai testé et ajusté les paramètres jusqu'à obtenir un résultat fluide.
+
+2. **_Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code), et pourquoi._**
+
+C'était la cohérence esthétique et technique que j'ai réussi à atteindre, particulièrement sur les animations du chapitre 2 ou sur les transitions jour/nuit (comme celle de l'Oratoire en CSS et du Stade olympique avec GSAP). Parce que ces animations demandaient beaucoup de précision technique pour rester fluides sur ordinateur comme sur mobile.
+
+3. **_Notre collaboration : une chose qui a bien marché en équipe, et une chose que je ferais autrement._**
+
+Communication et la coherence qu'on faisait et qu'on voulait pour le projet. Ce que je ferais autrement lors d'un prochain projet, c'est de mieux répartir les charges de travail dès le début afin d'éviter de prendre du retard.
+
+4. **_Ce que j'ai appris dans ce projet et que je vais réutiliser._**
+
+J'ai appris à créer des animations liées au défilement autant en CSS natif **animation-timeline** qu'en JavaScript avec GSAP **ScrollTrigger** et **gsap.matchMedia()**. Je vais certainement réutiliser ces techniques dans mes futurs projets web, en particulier l'adaptation responsive des animations entre desktop et mobile ainsi que la prise en compte de l'accessibilité **prefers-reduced-motion**.
