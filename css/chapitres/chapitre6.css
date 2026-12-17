@@ -4,7 +4,7 @@
 /* SCENE 16, SCÈNE 17 ET SCÈNE 18 */
 /* FORMAT ORDINATEUR | DESKTOP STANDARD : 1440 × 1024 */
 
-/* ARRIÈRE-PLANE : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 16, 17 ET 18) */
+/* ARRIÈRE-PLAN : UN FOND DIFFÉRENT POUR CHAQUE SCÈNE (SCÈNES 16, 17 ET 18) */
 
 /* Le fond de la scène 16 est chaleureux. */
 #contenu_scene_16 {
@@ -79,7 +79,8 @@
 #contenu_scene_16 .skyline_montreal_scene_16,
 #contenu_scene_17 .skyline_montreal_scene_17,
 #contenu_scene_18 .skyline_montreal_scene_18 {
-  left: -5%;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 2.5%;
   width: 110%;
   height: 110%;
@@ -89,8 +90,9 @@
 
 /* L'ÉDIFICE LE 1000 DE LA GAUCHETIÈRE */
 
-/* Scène 16 | Le chantier de l'édifice */
-#contenu_scene_16 .chantier_le_1000_de_la_gauchetiere {
+/* Scène 16 | Le chantier de l'édifice et sa version inaugurée (superposés) */
+#contenu_scene_16 .chantier_le_1000_de_la_gauchetiere,
+#contenu_scene_16 .inauguration_le_1000_de_la_gauchetiere {
   left: 50%;
   bottom: 12%;
   height: 60%;
@@ -100,8 +102,14 @@
   z-index: 3;
 }
 
-/* Scène 17 | L'inauguration de l'édifice */
-#contenu_scene_17 .inauguration_le_1000_de_la_gauchetiere {
+/* Version inaugurée cachée au départ avec opacity: 0 pour l'animation GSAP */
+#contenu_scene_16 .inauguration_le_1000_de_la_gauchetiere {
+  opacity: 0;
+}
+
+/* Scène 17 | L'inauguration de l'édifice et sa version actuelle (superposés) */
+#contenu_scene_17 .inauguration_le_1000_de_la_gauchetiere,
+#contenu_scene_17 .actuel_le_1000_de_la_gauchetiere {
   left: 50%;
   bottom: 12%;
   height: 60%;
@@ -109,6 +117,11 @@
   object-fit: contain;
   transform: translateX(-50%);
   z-index: 3;
+}
+
+/* Version actuelle cachée au départ avec opacity: 0 pour l'animation GSAP */
+#contenu_scene_17 .actuel_le_1000_de_la_gauchetiere {
+  opacity: 0;
 }
 
 /* Scène 18 | L'édifice d'aujourd'hui */
@@ -130,7 +143,7 @@
   position: absolute;
   top: 7%;
   width: 44%;
-  z-index: 6;
+  z-index: 7;
 }
 
 /* Je positionne la carte de texte de la scène 16 et 18 à droite */
@@ -144,10 +157,11 @@
   left: 4%;
 }
 
-/* CHAPITRE #6 (POSITIONNEMENT DES ÉLÉMENTS) | LE 1000 DE LA GAUCHETIÈRE */
-/* SCENE 16, SCÈNE 17 ET SCÈNE 18 */
-/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
+/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
+@media (max-width: 834px) {
+}
 
+/* FORMAT MOBILE | RESPONSIVE IPHONE 18 PRO MAX 440 x 956 */
 @media (max-width: 440px) {
   /* Les trois cartes sont centrées en haut de leur scène. */
   #contenu_scene_16 .carte-texte,
@@ -176,10 +190,6 @@
     font-size: 14px;
     line-height: 1.5;
   }
-}
-
-/* FORMAT TABLETTE — IPAD PRO 11" : 834 × 1194 */
-@media (max-width: 834px) {
 }
 
 /* FORMAT MOBILE — IPHONE 18 PRO : 402 × 874 */
